@@ -254,6 +254,19 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     }
 
 
+    protected bool IsOutputSource(Thing item, Thing current)
+    {
+        if (item == null || item.Destroyed || item.stackCount <= 0 || ReferenceEquals(item, current))
+            return false;
+        if (!settings.AllowedToAccept(item) || item.ParentHolder is Pawn_CarryTracker) return false;
+
+        // Mass storage keeps its stacks on the map. Other backends (notably
+        // Building_ColdStorage) may legitimately contain unspawned things.
+        if (boundStorageUnit is not Building_MassStorageUnit store) return true;
+        return item.Spawned && item.Map == Map && store.Map == Map &&
+               (item.Position == store.Position || store.HoldsPos(item.Position));
+    }
+
     protected virtual void RefreshOutput() //
     {
         if (!PowerTrader.PowerOn) return;
@@ -263,11 +276,14 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         if (boundStorageUnit is not { CanReceiveIO: true }) return;
         if (storageSlotAvailable)
         {
-            var itemCandidates = new List<Thing>(from Thing t in boundStorageUnit.StoredItems where settings.AllowedToAccept(t) select t); // ToList very important - evaluates enumerable
+            var itemCandidates = boundStorageUnit.StoredItems
+                .Where(t => IsOutputSource(t, currentItem)).ToList();
             if (ItemsThatSatisfyMin(ref itemCandidates, currentItem))
             {
                 foreach (var item in itemCandidates)
                 {
+                    // Earlier changes to the map can invalidate a snapshot entry.
+                    if (!IsOutputSource(item, currentItem)) continue;
                     if (currentItem != null)
                     {
                         if (currentItem.CanStackWith(item))

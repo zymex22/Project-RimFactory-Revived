@@ -91,12 +91,15 @@ namespace ProjectRimFactory.Storage
             if (boundStorageUnit is not { CanReceiveIO: true }) return;
             if (storageSlotAvailable)
             {
-                var itemCandidates = new List<Thing>(from Thing t in boundStorageUnit.StoredItems where settings.AllowedToAccept(t) select t); // ToList very important - evaluates enumerable
+                var itemCandidates = boundStorageUnit.StoredItems
+                    .Where(t => IsOutputSource(t, currentItem)).ToList();
                 //ItemsThatSatisfyMin somtimes spikes to 0.1 but it is mostly an none issue
                 if (ItemsThatSatisfyMin(ref itemCandidates, currentItem))
                 {
                     foreach (var item in itemCandidates)
                     {
+                        // Earlier changes to the map can invalidate a snapshot entry.
+                        if (!IsOutputSource(item, currentItem)) continue;
                         if (currentItem != null)
                         {
                             if (currentItem.CanStackWith(item))

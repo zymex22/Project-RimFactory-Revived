@@ -155,13 +155,15 @@ namespace ProjectRimFactory.Storage
             //Add a new stack of a thing
             if (newItem.Destroyed) return;
             
+            // A powered DSU uses StoredItems.Count for capacity. Decide before
+            // publishing the new stack, including the last slot (511 -> 512).
+            bool moveToCenter = CanStoreMoreItems;
             if (!StoredItems.Contains(newItem))
             {
                 StoredItems.Add(newItem);
             }
             
-            //What happens if its full?
-            if (CanStoreMoreItems) newItem.Position = Position;
+            if (moveToCenter) newItem.Position = Position;
             if (!newItem.Spawned) newItem.SpawnSetup(Map, false);
         }
 
@@ -307,6 +309,9 @@ namespace ProjectRimFactory.Storage
         /// <param name="item"></param>
         public void HandleNewItem(Thing item)
         {
+            // A rejected, already spawned stack must stay visible at its source.
+            if (item.Spawned && (item.Map != Map ||
+                (item.Position != Position && !HoldsPos(item.Position) && !CanStoreMoreItems))) return;
             RegisterNewItem(item);
             DeregisterDrawItem(item);
         }
