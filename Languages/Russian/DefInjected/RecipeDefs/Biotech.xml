@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRF_Destroy_Wastepack.label>уничтожить мешок отходов</PRF_Destroy_Wastepack.label>
-  <PRF_Destroy_Wastepack.description>Уничтожить мешок отходов.</PRF_Destroy_Wastepack.description>
-  <PRF_Destroy_Wastepack.jobString>Измельчает мешок отходов.</PRF_Destroy_Wastepack.jobString>
-</LanguageData>

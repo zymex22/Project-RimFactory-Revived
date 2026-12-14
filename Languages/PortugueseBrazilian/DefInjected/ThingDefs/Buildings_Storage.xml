@@ -3,8 +3,6 @@
 
 
   
-  <IndustrialStorageUnit.label>Armazenamento industrial (legado)</IndustrialStorageUnit.label>
-  <IndustrialStorageUnit.description>Este edifício ficará obsoleto no lançamento. Use uma plataforma de carregamento.</IndustrialStorageUnit.description>
   
 
   <PRF_ColdStorageUnit_I.label>unidade de armazenamento de arquivo</PRF_ColdStorageUnit_I.label>

@@ -18,11 +18,11 @@
   <PRF_DroneModule.label>無人機模塊</PRF_DroneModule.label>
   <PRF_DroneModule.description>能夠在低空飛行的四槳無人機框架。</PRF_DroneModule.description>
 
-  <Paperclip.label>迴紋針</Paperclip.label>
-  <Paperclip.description>重量僅為1克的小金屬物體。迴紋針是原子和分子重組的理想中間資源。</Paperclip.description>
+  
+  
 
-  <PRFComputronium.label>超級計算機</PRFComputronium.label>
-  <PRFComputronium.description>一種電子集群，能夠每秒執行並行浮點運算的多個運算。它本身不包含AI，可能是為了容納超級人工智能而設計的。</PRFComputronium.description>
+  
+  
   <PRF_ElectronicChip_II.label>進階 AI 核心</PRF_ElectronicChip_II.label>
   <PRF_ElectronicChip_II.description>內含高階 AI 的先進處理單元，用於製造高階機器及機器人。</PRF_ElectronicChip_II.description>
   <PRF_ElectronicChip_III.label>量子位元處理器</PRF_ElectronicChip_III.label>

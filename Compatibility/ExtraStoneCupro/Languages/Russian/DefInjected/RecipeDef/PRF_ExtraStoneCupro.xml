@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>добывать голубой сланец</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>Добыча голубого сланца.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>Добыча голубого сланца.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>добывать мрамор Creole</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>Добыча мрамора Creole.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>Добыча мрамора Creole.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>добывать мрамор Emperador Dark</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>добывать мрамор Etowah</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>Добыча мрамора Etowah.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>Добыча мрамора Etowah.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>добывать зелёный сланец</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>Добыча зелёного сланца.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>Добыча зелёного сланца.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>добывать тёмный андезит</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>Добыча тёмного андезита.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>Добыча тёмного андезита.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>добывать зелёное габбро</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>Добыча зелёного габбро.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>Добыча зелёного габбро.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>добывать яркий дунит</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>Добыча яркого дунита.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>Добыча яркого дунита.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

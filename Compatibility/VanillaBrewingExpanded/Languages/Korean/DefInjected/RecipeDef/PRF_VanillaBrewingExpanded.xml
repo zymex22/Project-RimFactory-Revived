@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>진 발효 x10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>진 발효 x10</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>진 발효 중.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Tequila.label>테킬라 발효 x10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>테킬라 발효 x10</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>테킬라 발효 중.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>보드카 발효 x10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>보드카 발효 x10</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>보드카 발효 중.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>위스키 발효 x10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>위스키 발효 x10</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>위스키 발효 중.</Brew_VBE_Whiskey.jobString>
+  <Brew_VBE_Soda.label>소다수 혼합 x10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>소다수 혼합 x10</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>소다수 혼합 중.</Brew_VBE_Soda.jobString>
+</LanguageData>

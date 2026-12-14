@@ -19,11 +19,7 @@
   <PRF_DroneModule.label>无人机模块</PRF_DroneModule.label>
   <PRF_DroneModule.description>处于休眠状态的四轴飞行器，能够进行低空飞行。</PRF_DroneModule.description>
 
-  <Paperclip.label>回形针</Paperclip.label>
-  <Paperclip.description>一个重量仅有1克的微型金属物体。回形针是理想的原子和分子重组的中间资源。</Paperclip.description>
 
-  <PRFComputronium.label>计算质</PRFComputronium.label>
-  <PRFComputronium.description>一个集成化电子设备，每秒可进‘10的63次方’次的并行浮点运算。它本身并没有AI，可能是为了容纳超人工智能而制造的。</PRFComputronium.description>
 
 
   <PRF_ElectronicChip_II.label>高级 AI 核心</PRF_ElectronicChip_II.label>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>Computador quântico</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Requerido para pesquisa de automação de nível 3 - aumenta a velocidade de pesquisa em 75%. Deve ser colocado próximo à mesa de pesquisa de IA. Consome energia significativa. Uma mesa de pesquisa só pode ser associada a um computador quântico.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>Fábrica de clipes de papel</PaperclipFactory.label>
+  <PaperclipFactory.description>Uma máquina que transforma clipes de papel de qualquer matéria-prima nela inserida - metal, planta ou cadáver.</PaperclipFactory.description>
+  <AtomicReconstructor.label>Reconstrutor Atômico</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Converte clipes de papel em algo mais útil.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>Mega Capacitor</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Uma bateria que pode armazenar 1.000.000 watts de energia. Tem 100% de eficiência. Também é à prova d'água.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>Hex-Capacitor</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Uma bateria que usa células hexadecimais para armazenar 16 milhões de watts de energia. Tem 100% de eficiência. Também é à prova d'água.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>Duplicador de grampos</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>O duplicador Banach-Tarski deve duplicar clipes de papel. O número de clipes de papel aumenta 5% todos os dias. Qualquer tentativa de adulterar o clipe duplicador destruirá todos os clipes armazenados.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>Grampo</Paperclip.label>
+  <Paperclip.description>Pequeno objeto de metal pesando exatamente 1 grama. Os clipes de papel são ideais como um recurso intermediário para recombinação atômica e molecular.</Paperclip.description>
+  <PRFComputronium.label>Computronium</PRFComputronium.label>
+  <PRFComputronium.description>Um cluster de eletrônicos capaz de realizar várias operações paralelas de ponto flutuante por segundo. Não contendo IA por si só, provavelmente é feito para abrigar superinteligência artificial.</PRFComputronium.description>
+  <PRFXComposite.label>X-Composite</PRFXComposite.label>
+  <PRFXComposite.description>Material muito bom e macio. Sua estrutura molecular única permite que funcione tanto como tecido quanto como metal.</PRFXComposite.description>
+  <PRFYComposite.label>Y-Composite</PRFYComposite.label>
+  <PRFYComposite.description>Material muito durável e resistente. Tem quatro vezes mais pontos de vida do que Plastal. Armas feitas de Y-Composite reduziram drasticamente o tempo de recarga.</PRFYComposite.description>
+  <PRFZComposite.label>Z-Composite</PRFZComposite.label>
+  <PRFZComposite.description>Um material exótico que pode ter quase qualquer propriedade emergente nas condições certas. Funções como madeira, metal, pedra ou tecido. É resistente, mas fácil de dobrar, afiado, mas fácil de moldar.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>Pedaço de volátil</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Este item não pode ser usado como material. É utilizado na fabricação de vanometria. É tão volátil que se desintegra após 24 horas.</PRFVolatiteChunk.description>
+</LanguageData>

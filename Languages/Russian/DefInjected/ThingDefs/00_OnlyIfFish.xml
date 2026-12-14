@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRF_T1_Aquaculture.label>автоматическая рыбная ферма (пресная вода)</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Автоматическая установка для выращивания пресноводной рыбы. Добавьте задание, чтобы запустить её.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>автоматическая рыбная ферма (морская вода)</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Автоматическая установка для выращивания морской рыбы. Добавьте задание, чтобы запустить её.</PRF_T2_Aquaculture.description>
-  <PRF_FishFood.label>корм для рыб</PRF_FishFood.label>
-  <PRF_FishFood.description>Смесь мяса и растений для кормления рыбы в резервуарах. Не предназначена для гуманоидов.</PRF_FishFood.description>
-</LanguageData>

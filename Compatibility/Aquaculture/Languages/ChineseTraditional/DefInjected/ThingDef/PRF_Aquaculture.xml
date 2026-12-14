@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_T1_Aquaculture.label>自動養魚場（淡水）</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>自動養殖淡水魚的設備。新增工作清單即可開始養殖。</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>自動養魚場（海水）</PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>自動養殖海水魚的設備。新增工作清單即可開始養殖。</PRF_T2_Aquaculture.description>
+  <PRF_FishFood.label>魚飼料</PRF_FishFood.label>
+  <PRF_FishFood.description>肉類與植物混合製成的飼料，用來餵養水槽裡的魚。人形生物不應食用。</PRF_FishFood.description>
+</LanguageData>

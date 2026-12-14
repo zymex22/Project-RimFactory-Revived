@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Granite.label>푸른 화강암 채굴</PRF_Excavate_Blue_Granite.label>
+  <PRF_Excavate_Blue_Granite.description>푸른 화강암을(를) 채굴합니다.</PRF_Excavate_Blue_Granite.description>
+  <PRF_Excavate_Blue_Granite.jobString>푸른 화강암 채굴 중.</PRF_Excavate_Blue_Granite.jobString>
+  <PRF_Excavate_Green_Marble.label>녹색 대리석 채굴</PRF_Excavate_Green_Marble.label>
+  <PRF_Excavate_Green_Marble.description>녹색 대리석을(를) 채굴합니다.</PRF_Excavate_Green_Marble.description>
+  <PRF_Excavate_Green_Marble.jobString>녹색 대리석 채굴 중.</PRF_Excavate_Green_Marble.jobString>
+  <PRF_Excavate_Pink_Marble.label>분홍색 대리석 채굴</PRF_Excavate_Pink_Marble.label>
+  <PRF_Excavate_Pink_Marble.description>분홍색 대리석을(를) 채굴합니다.</PRF_Excavate_Pink_Marble.description>
+  <PRF_Excavate_Pink_Marble.jobString>분홍색 대리석 채굴 중.</PRF_Excavate_Pink_Marble.jobString>
+</LanguageData>

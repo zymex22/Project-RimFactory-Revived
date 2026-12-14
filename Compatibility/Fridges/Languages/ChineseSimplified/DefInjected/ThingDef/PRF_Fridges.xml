@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_IOPort_IFridge.label>冷藏 I/O 端口</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>数字存储单元的高级端口，可与地图上的存储单元远程交换物品，并兼容配套制冷设备。</PRF_IOPort_IFridge.description>
+  <PRFCoolDSU.label>冷藏数字存储单元</PRFCoolDSU.label>
+  <PRFCoolDSU.description>带制冷功能的数字存储单元，最多可储存 512 堆食物，每堆耗电 10 瓦。断电时已存入的物品仍会保留，但无法继续存入。</PRFCoolDSU.description>
+</LanguageData>

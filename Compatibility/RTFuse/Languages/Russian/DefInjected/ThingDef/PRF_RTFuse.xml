@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Building_RTCircuitBreaker_30k.label>автоматический выключатель (30k)</Building_RTCircuitBreaker_30k.label>
+  <Building_RTCircuitBreaker_30k.description>Блок автоматических выключателей выдерживает разряд до 30 000 ватт-суток и размыкает цепь при срабатывании.</Building_RTCircuitBreaker_30k.description>
+  <Building_RTCircuitBreaker_300k.label>автоматический выключатель (300k)</Building_RTCircuitBreaker_300k.label>
+  <Building_RTCircuitBreaker_300k.description>Блок автоматических выключателей выдерживает разряд до 300 000 ватт-суток и размыкает цепь при срабатывании.</Building_RTCircuitBreaker_300k.description>
+</LanguageData>

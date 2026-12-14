@@ -2,28 +2,161 @@
   <v1.1>
     <li>/</li>
     <li>1.2</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingLegacy</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.1>
   <v1.2>
     <li>/</li>
     <li>1.2</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingLegacy</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.2>
   <v1.3>
     <li>/</li>
 	<li>1.3</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingLegacy</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.3>
   <v1.4>
     <li>/</li>
 	  <li>1.4</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingLegacy</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.4>
   <v1.5>
 	  <li>/</li>
     <li>1.5</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingLegacy</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.5>
   <v1.6>
     <li>/</li>
     <li>1.6</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingCurrent</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.6>
   <v1.7>
     <li>/</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey,VanillaExpanded.VCEF,Rikiki.FishIndustry,pyrce.thanks.for.all.the.fish">Compatibility/Aquaculture</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/Biotech</li>
+    <li IfModActive="cucumpear.stonetweaks">Compatibility/CCPStoneTweaks</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones,Kura.ExtraStone">Compatibility/CuproOrExtraStone</li>
+    <li IfModActive="Ogliss.Cupro.CuprosStones">Compatibility/CuprosStones</li>
+    <li IfModActive="spdskatr.projectrimfactory.drones">Compatibility/Drones</li>
+    <li IfModActive="Kura.ExtraStone">Compatibility/ExtraStone</li>
+    <li IfModActive="Kura.ExtraStoneCupro">Compatibility/ExtraStoneCupro</li>
+    <li IfModActive="Kura.ExtraStone,Kura.ExtraStoneCupro">Compatibility/ExtraStoneShared</li>
+    <li IfModActive="rimfridge.kv.rw,Owlchemist.FridgeUtilities">Compatibility/Fridges</li>
+    <li IfModActive="com.spdskatr.projectrimfactory.insanity">Compatibility/Insanity</li>
+    <li IfModActive="ratys.rtfuse">Compatibility/RTFuse</li>
+    <li IfModActive="Dubwise.Rimatomics">Compatibility/RimAtomics</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.MedievalModule">Compatibility/VFEMedieval</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">Compatibility/VFEVikings</li>
+    <li IfModActiveAll="VanillaExpanded.VBrewE,VanillaExpanded.VPlantsE">Compatibility/VanillaBrewingAndPlants</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingCurrent</li>
+    <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">Compatibility/VanillaFishingExpanded</li>
   </v1.7>
 </loadFolders>

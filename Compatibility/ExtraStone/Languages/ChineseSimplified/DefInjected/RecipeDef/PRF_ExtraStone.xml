@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Schist.label>开采蓝片岩</PRF_Excavate_Blue_Schist.label>
+  <PRF_Excavate_Blue_Schist.description>开采蓝片岩。</PRF_Excavate_Blue_Schist.description>
+  <PRF_Excavate_Blue_Schist.jobString>正在开采蓝片岩。</PRF_Excavate_Blue_Schist.jobString>
+  <PRF_Excavate_Creole_Marble.label>开采Creole 大理石</PRF_Excavate_Creole_Marble.label>
+  <PRF_Excavate_Creole_Marble.description>开采Creole 大理石。</PRF_Excavate_Creole_Marble.description>
+  <PRF_Excavate_Creole_Marble.jobString>正在开采Creole 大理石。</PRF_Excavate_Creole_Marble.jobString>
+  <PRF_Excavate_Emperador_Dark.label>开采Emperador Dark 大理石</PRF_Excavate_Emperador_Dark.label>
+  <PRF_Excavate_Emperador_Dark.description>开采Emperador Dark 大理石。</PRF_Excavate_Emperador_Dark.description>
+  <PRF_Excavate_Emperador_Dark.jobString>正在开采Emperador Dark 大理石。</PRF_Excavate_Emperador_Dark.jobString>
+  <PRF_Excavate_Etowah_Marble.label>开采Etowah 大理石</PRF_Excavate_Etowah_Marble.label>
+  <PRF_Excavate_Etowah_Marble.description>开采Etowah 大理石。</PRF_Excavate_Etowah_Marble.description>
+  <PRF_Excavate_Etowah_Marble.jobString>正在开采Etowah 大理石。</PRF_Excavate_Etowah_Marble.jobString>
+  <PRF_Excavate_Green_Schist.label>开采绿片岩</PRF_Excavate_Green_Schist.label>
+  <PRF_Excavate_Green_Schist.description>开采绿片岩。</PRF_Excavate_Green_Schist.description>
+  <PRF_Excavate_Green_Schist.jobString>正在开采绿片岩。</PRF_Excavate_Green_Schist.jobString>
+</LanguageData>

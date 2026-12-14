@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>안산암 채굴</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>안산암을(를) 채굴합니다.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>안산암 채굴 중.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>듀나이트 채굴</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>듀나이트을(를) 채굴합니다.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>듀나이트 채굴 중.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>반려암 채굴</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>반려암을(를) 채굴합니다.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>반려암 채굴 중.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

@@ -3,15 +3,9 @@
 
   <PRF_DeepQuarry_mkII.label>脈衝鑽機 Mk.I</PRF_DeepQuarry_mkII.label>
   <PRF_DeepQuarry_mkII.description>自動採礦設備，會持續從地下開採岩塊、原料或元件。約每 3 小時產出一項隨機資源。\n\n警告：自動採礦可能引來蟲族！</PRF_DeepQuarry_mkII.description>
-  <PRF_DeepQuarry_Blueprint.label>深礦機（藍圖）</PRF_DeepQuarry_Blueprint.label>
-  <PRF_DeepQuarry_Frame.label>深礦機（建造中）</PRF_DeepQuarry_Frame.label>
-  <PRF_DeepQuarry_Frame.description>自動採礦機，不斷從地下挖掘礦物，包括石塊、原材料等。每6小時生產一次隨機資源。</PRF_DeepQuarry_Frame.description>
 
   <PRF_FuelingMachine.label>燃料補充機</PRF_FuelingMachine.label>
   <PRF_FuelingMachine.description>裝了機械手臂的機器，可以自動為建築物供料.</PRF_FuelingMachine.description>
-  <PRF_FuelingMachine_Blueprint.label>燃料補充機（藍圖）</PRF_FuelingMachine_Blueprint.label>
-  <PRF_FuelingMachine_Frame.label>燃料補充機（建造中）</PRF_FuelingMachine_Frame.label>
-  <PRF_FuelingMachine_Frame.description>裝了機械手臂的機器，可以自動為建築物供料.</PRF_FuelingMachine_Frame.description>
 
   <PRF_FurnaceI.label>高爐</PRF_FurnaceI.label>
   <PRF_FurnaceI.description>簡單的早期熔爐，可焚燒多餘衣物，並把原料熔煉成可用材料。\n\n自動從周圍一格的白色區域取得物品，並將成品送到指定的黃色輸出格。請及時清空輸出格，以免堵住。\n以木材為燃料。</PRF_FurnaceI.description>

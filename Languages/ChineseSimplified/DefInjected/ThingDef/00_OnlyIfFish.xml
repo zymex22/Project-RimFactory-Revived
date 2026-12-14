@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRF_T1_Aquaculture.label>自动养鱼场（淡水）</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>自动养殖淡水鱼的设备。添加工作清单即可开始养殖。</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>自动养鱼场（海水）</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>自动养殖海水鱼的设备。添加工作清单即可开始养殖。</PRF_T2_Aquaculture.description>
-  <PRF_FishFood.label>鱼饲料</PRF_FishFood.label>
-  <PRF_FishFood.description>混合肉类和植物制成的饲料，用于喂养鱼缸中的鱼。不能作为人形生物的食物。</PRF_FishFood.description>
-</LanguageData>

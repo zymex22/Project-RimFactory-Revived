@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRFCoolDSU.label>охлаждаемое цифровое хранилище</PRFCoolDSU.label>
-  <PRFCoolDSU.description>Цифровое хранилище с охлаждением вмещает до 512 стопок еды и потребляет 10 Вт на стопку. При отключении питания предметы внутри сохраняются, но добавлять новые нельзя.</PRFCoolDSU.description>
-  <PRF_IOPort_IFridge.label>охлаждаемый порт ввода-вывода</PRF_IOPort_IFridge.label>
-  <PRF_IOPort_IFridge.description>Продвинутый порт для удалённого обмена предметами с цифровыми хранилищами на карте. Совместим с холодильными установками подключённого мода.</PRF_IOPort_IFridge.description>
-</LanguageData>

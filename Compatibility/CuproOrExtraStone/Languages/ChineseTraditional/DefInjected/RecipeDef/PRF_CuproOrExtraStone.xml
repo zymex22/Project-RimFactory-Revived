@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>開採安山岩</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>開採安山岩。</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>正在開採安山岩。</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>開採純橄欖岩</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>開採純橄欖岩。</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>正在開採純橄欖岩。</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>開採輝長岩</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>開採輝長岩。</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>正在開採輝長岩。</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

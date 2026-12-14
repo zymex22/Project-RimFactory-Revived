@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniHelperAtomic.label>小型 RimAtomics 無人機站</PRF_MiniHelperAtomic.label>
+  <PRF_MiniHelperAtomic.description>RimAtomics 反應爐的小型助手。它能操作開關、搬運物品、維護反應爐、補充燃料並滅火。</PRF_MiniHelperAtomic.description>
+</LanguageData>

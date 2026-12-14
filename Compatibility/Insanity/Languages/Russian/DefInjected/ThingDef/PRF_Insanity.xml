@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>Квантовый компьютер</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>Требуется для исследований автоматизации уровня 3 - увеличивает скорость исследования на 75%. Нужно размещаться вблизи иследовательского стола с ИИ. Потребляет значительную энергию. Один исследовательский стол может быть связан только с одним квантовым компьютером.</PRFQuantumComputer.description>
+  <PaperclipFactory.label>Завод скрепки</PaperclipFactory.label>
+  <PaperclipFactory.description>Машина, которая превращает скрепки из любого сырого материала, вставленного в нее - металл, растение или труп.</PaperclipFactory.description>
+  <AtomicReconstructor.label>Атомный реконструктор</AtomicReconstructor.label>
+  <AtomicReconstructor.description>Преобразует скрепки в нечто более полезное.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>Мега-Конденсатор</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>Аккумулятор, который может хранить 1000000 Вт энергии. Имеет 100% эффективность. Он также водонепроницаем.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>Хекс-Конденсатор</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>Аккумулятор, который использует шестнадцатеричные ячейки для хранения энергии в 16 миллионов ватт. Имеет 100% эффективность. Он также водонепроницаем.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>Дубликатор скрепки</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>Дупликатор Банаха-Тарского должен дублировать скрепки. Ежедневно количество скрепки увеличивается на 5%. Любые попытки вмешаться с дубликатором скрепки уничтожают все сохраненные скрепки.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>Скрепка</Paperclip.label>
+  <Paperclip.description>Маленький металлический предмет весом ровно 1 грамм. Скрепки идеально подходят как промежуточный ресурс для атомной и молекулярной рекомбинации.</Paperclip.description>
+  <PRFComputronium.label>Компьютрониум</PRFComputronium.label>
+  <PRFComputronium.description>Кластер электроники, способный выполнять несколько операций параллельной операции с плавающей запятой в секунду. Не содержащий ИИ сам по себе, он, вероятно, изготовлен для размещения искусственного суперинтеллекта.</PRFComputronium.description>
+  <PRFXComposite.label>X-Композит</PRFXComposite.label>
+  <PRFXComposite.description>Очень красивый и мягкий материал. Его уникальная молекулярная структура позволяет ему функционировать как ткань, так и металл.</PRFXComposite.description>
+  <PRFYComposite.label>Y-Композит</PRFYComposite.label>
+  <PRFYComposite.description>Очень прочный и жесткий материал. Имеет в четыре раза больше хитпойнтов чем пласталь. Оружие, сделанное из Y-Композита, резко сократило время перезарядки.</PRFYComposite.description>
+  <PRFZComposite.label>Z-Композит</PRFZComposite.label>
+  <PRFZComposite.description>Экзотический материал, который может обладать практически любым возникающим свойством при правильных условиях. Функции как у дерева, металла, каменя или ткани. Оно жесткое, но легко согнуть, острое, но легко формовать.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>Кусок волатита</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>Этот предмет нельзя использовать в качестве материала. Он используется в производстве ванометриков. Он настолько летучий, что он распадается через 24 часа.</PRFVolatiteChunk.description>
+</LanguageData>

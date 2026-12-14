@@ -9,11 +9,7 @@
     <PRF_DeepQuarry_mkII.label>Broca de pulso (T2)</PRF_DeepQuarry_mkII.label>
     <PRF_DeepQuarry_mkII.description>Uma pedreira automatizada que extrai recursos continuamente do solo, incluindo pedaços de rocha, materiais e componentes. Produz um recurso aleatório aproximadamente uma vez a cada 3 horas. (Pode causar infestação)</PRF_DeepQuarry_mkII.description>
 
-    <PRF_PortableMinerMkI.label>Minerador Portavel MkI</PRF_PortableMinerMkI.label>
-    <PRF_PortableMinerMkI.description>Este é um mineiro Drone portátil mkI. Ele funciona da mesma forma que um Cultivador e pode ser retirado e carregado quando você estiver viajando ao redor da borda para suas operações de mineração remotas. Também é excelente para escavar para sua nova base.\n Tem um nível de mineração de base de 10, mas pode ser atualizado com pesquisas de drones.\nFará pausas para não superaquecer e funcionará apenas em turnos de 1 hora.</PRF_PortableMinerMkI.description>
 
-    <PRF_PortableMinerMkII.label>Minerador Portavel MkII</PRF_PortableMinerMkII.label>
-    <PRF_PortableMinerMkII.description>Este é um mineiro Drone portátil mkI. Ele funciona da mesma forma que um Cultivador e pode ser retirado e carregado quando você estiver viajando ao redor da borda para suas operações de mineração remotas. Também é excelente para escavar para sua nova base.\n Tem um nível de mineração de base de 10, mas pode ser atualizado com pesquisas de drones.\nFará pausas para não superaquecer e funcionará apenas em turnos de 1 hora.</PRF_PortableMinerMkII.description>
 
     <PRF_DeepQuarry_mkIII.label>broca de pulso aleatório (T3)</PRF_DeepQuarry_mkIII.label>
     <PRF_DeepQuarry_mkIII.description>Esta é a pedreira de mineração de minério aleatória de último nível, não criará infestação e apenas minerará minérios raros, sem pedras.</PRF_DeepQuarry_mkIII.description>

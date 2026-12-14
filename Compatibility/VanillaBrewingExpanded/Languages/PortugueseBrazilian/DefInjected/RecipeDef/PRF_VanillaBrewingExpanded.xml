@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>produzir gim ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Produza 10 unidades de gim.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Produzindo gim.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>produzir refrigerante ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Produza 10 unidades de refrigerante.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Produzindo refrigerante.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>produzir tequila ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Produza 10 unidades de tequila.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Produzindo tequila.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>produzir vodca ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Produza 10 unidades de vodca.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Produzindo vodca.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>produzir uísque ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Produza 10 unidades de uísque.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Produzindo uísque.</Brew_VBE_Whiskey.jobString>
+</LanguageData>

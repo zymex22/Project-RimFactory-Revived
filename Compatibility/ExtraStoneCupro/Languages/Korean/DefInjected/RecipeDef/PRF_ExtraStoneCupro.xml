@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>청색편암 채굴</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>청색편암을(를) 채굴합니다.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>청색편암 채굴 중.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>크리올 대리석 채굴</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>크리올 대리석을(를) 채굴합니다.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>크리올 대리석 채굴 중.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>엠페라도르 다크 대리석 채굴</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>엠페라도르 다크 대리석을(를) 채굴합니다.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>엠페라도르 다크 대리석 채굴 중.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>이토와 대리석 채굴</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>이토와 대리석을(를) 채굴합니다.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>이토와 대리석 채굴 중.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>녹색편암 채굴</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>녹색편암을(를) 채굴합니다.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>녹색편암 채굴 중.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>어두운 안산암 채굴</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>어두운 안산암을(를) 채굴합니다.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>어두운 안산암 채굴 중.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>녹색 반려암 채굴</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>녹색 반려암을(를) 채굴합니다.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>녹색 반려암 채굴 중.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>선명한 듀나이트 채굴</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>선명한 듀나이트을(를) 채굴합니다.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>선명한 듀나이트 채굴 중.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>minerar andesito</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Minere andesito.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Minerando andesito.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>minerar dunito</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Minere dunito.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Minerando dunito.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>minerar gabro</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Minere gabro.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Minerando gabro.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

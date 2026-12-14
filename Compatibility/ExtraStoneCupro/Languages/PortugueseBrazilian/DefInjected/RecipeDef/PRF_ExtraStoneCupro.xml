@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blueschist.label>minerar xisto azul</PRF_Excavate_Blueschist.label>
+  <PRF_Excavate_Blueschist.description>Minere xisto azul.</PRF_Excavate_Blueschist.description>
+  <PRF_Excavate_Blueschist.jobString>Minerando xisto azul.</PRF_Excavate_Blueschist.jobString>
+  <PRF_Excavate_CreoleMarble.label>minerar mármore Creole</PRF_Excavate_CreoleMarble.label>
+  <PRF_Excavate_CreoleMarble.description>Minere mármore Creole.</PRF_Excavate_CreoleMarble.description>
+  <PRF_Excavate_CreoleMarble.jobString>Minerando mármore Creole.</PRF_Excavate_CreoleMarble.jobString>
+  <PRF_Excavate_Emperadordark.label>minerar mármore Emperador Dark</PRF_Excavate_Emperadordark.label>
+  <PRF_Excavate_Emperadordark.description>Minere mármore Emperador Dark.</PRF_Excavate_Emperadordark.description>
+  <PRF_Excavate_Emperadordark.jobString>Minerando mármore Emperador Dark.</PRF_Excavate_Emperadordark.jobString>
+  <PRF_Excavate_EtowahMarble.label>minerar mármore Etowah</PRF_Excavate_EtowahMarble.label>
+  <PRF_Excavate_EtowahMarble.description>Minere mármore Etowah.</PRF_Excavate_EtowahMarble.description>
+  <PRF_Excavate_EtowahMarble.jobString>Minerando mármore Etowah.</PRF_Excavate_EtowahMarble.jobString>
+  <PRF_Excavate_GreenSchist.label>minerar xisto verde</PRF_Excavate_GreenSchist.label>
+  <PRF_Excavate_GreenSchist.description>Minere xisto verde.</PRF_Excavate_GreenSchist.description>
+  <PRF_Excavate_GreenSchist.jobString>Minerando xisto verde.</PRF_Excavate_GreenSchist.jobString>
+  <PRF_Excavate_DarkAndesite.label>minerar andesito escuro</PRF_Excavate_DarkAndesite.label>
+  <PRF_Excavate_DarkAndesite.description>Minere andesito escuro.</PRF_Excavate_DarkAndesite.description>
+  <PRF_Excavate_DarkAndesite.jobString>Minerando andesito escuro.</PRF_Excavate_DarkAndesite.jobString>
+  <PRF_Excavate_GreenGabbro.label>minerar gabro verde</PRF_Excavate_GreenGabbro.label>
+  <PRF_Excavate_GreenGabbro.description>Minere gabro verde.</PRF_Excavate_GreenGabbro.description>
+  <PRF_Excavate_GreenGabbro.jobString>Minerando gabro verde.</PRF_Excavate_GreenGabbro.jobString>
+  <PRF_Excavate_VibrantDunite.label>minerar dunito de cor viva</PRF_Excavate_VibrantDunite.label>
+  <PRF_Excavate_VibrantDunite.description>Minere dunito de cor viva.</PRF_Excavate_VibrantDunite.description>
+  <PRF_Excavate_VibrantDunite.jobString>Minerando dunito de cor viva.</PRF_Excavate_VibrantDunite.jobString>
+</LanguageData>

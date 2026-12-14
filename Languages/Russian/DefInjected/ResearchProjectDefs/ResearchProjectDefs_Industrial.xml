@@ -4,16 +4,8 @@
   <PRF_AutonomousMining.label>автоматические карьеры</PRF_AutonomousMining.label>
   <PRF_AutonomousMining.description>Позволяет строить установки, которые извлекают из глубин случайные минералы и породы. Большинство автоматических добытчиков могут привлечь насекомых.</PRF_AutonomousMining.description>
 
-  <PaperclipProduction.label>Производство скрепок</PaperclipProduction.label>
-  <PaperclipProduction.description>Позволяет колонистам строить фабрику, которая создает скрепки из любой материи, и машину, которая генерирует энергию из скрепки.</PaperclipProduction.description>
 
-  <PaperclipGeneratorSelfImprovement.label>Генератор на скрепках: самосовершенствование</PaperclipGeneratorSelfImprovement.label>
-  <PaperclipGeneratorSelfImprovement.description>Генератор на скрепках постепенно медленно увеличивает мощность на скрепку (до 500%), если только не прекращается подача топлива.</PaperclipGeneratorSelfImprovement.description>
 
-  <PaperclipGeneratorKugelblitz.label>Генератор на скрепках: кугельблитц</PaperclipGeneratorKugelblitz.label>
-  <PaperclipGeneratorKugelblitz.description>Максимальный КПД генератора на скрепках увеличился до 1000%.</PaperclipGeneratorKugelblitz.description>
 
-  <PaperclipGeneratorQuantumFoamManipulation.label>Генератор на скрепках: манипуляция с квантовой пеной</PaperclipGeneratorQuantumFoamManipulation.label>
-  <PaperclipGeneratorQuantumFoamManipulation.description>Максимальный КПД генератора на скрепках увеличился до 2500%.</PaperclipGeneratorQuantumFoamManipulation.description>
 
 </LanguageData>

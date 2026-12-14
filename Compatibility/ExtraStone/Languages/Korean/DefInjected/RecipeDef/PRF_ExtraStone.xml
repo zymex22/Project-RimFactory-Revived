@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Schist.label>청색편암 채굴</PRF_Excavate_Blue_Schist.label>
+  <PRF_Excavate_Blue_Schist.description>청색편암을(를) 채굴합니다.</PRF_Excavate_Blue_Schist.description>
+  <PRF_Excavate_Blue_Schist.jobString>청색편암 채굴 중.</PRF_Excavate_Blue_Schist.jobString>
+  <PRF_Excavate_Creole_Marble.label>크리올 대리석 채굴</PRF_Excavate_Creole_Marble.label>
+  <PRF_Excavate_Creole_Marble.description>크리올 대리석을(를) 채굴합니다.</PRF_Excavate_Creole_Marble.description>
+  <PRF_Excavate_Creole_Marble.jobString>크리올 대리석 채굴 중.</PRF_Excavate_Creole_Marble.jobString>
+  <PRF_Excavate_Emperador_Dark.label>엠페라도르 다크 대리석 채굴</PRF_Excavate_Emperador_Dark.label>
+  <PRF_Excavate_Emperador_Dark.description>엠페라도르 다크 대리석을(를) 채굴합니다.</PRF_Excavate_Emperador_Dark.description>
+  <PRF_Excavate_Emperador_Dark.jobString>엠페라도르 다크 대리석 채굴 중.</PRF_Excavate_Emperador_Dark.jobString>
+  <PRF_Excavate_Etowah_Marble.label>이토와 대리석 채굴</PRF_Excavate_Etowah_Marble.label>
+  <PRF_Excavate_Etowah_Marble.description>이토와 대리석을(를) 채굴합니다.</PRF_Excavate_Etowah_Marble.description>
+  <PRF_Excavate_Etowah_Marble.jobString>이토와 대리석 채굴 중.</PRF_Excavate_Etowah_Marble.jobString>
+  <PRF_Excavate_Green_Schist.label>녹색편암 채굴</PRF_Excavate_Green_Schist.label>
+  <PRF_Excavate_Green_Schist.description>녹색편암을(를) 채굴합니다.</PRF_Excavate_Green_Schist.description>
+  <PRF_Excavate_Green_Schist.jobString>녹색편암 채굴 중.</PRF_Excavate_Green_Schist.jobString>
+</LanguageData>

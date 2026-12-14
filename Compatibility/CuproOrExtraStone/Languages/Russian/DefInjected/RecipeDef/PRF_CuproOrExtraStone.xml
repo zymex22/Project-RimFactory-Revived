@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>добывать андезит</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Добыча андезита.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Добыча андезита.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Dunite.label>добывать дунит</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Добыча дунита.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Добыча дунита.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>добывать габбро</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Добыча габбро.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Добыча габбро.</PRF_Excavate_Gabbro.jobString>
+</LanguageData>

@@ -17,9 +17,6 @@
   <MakePaperclipsTake75Items.description>制作回形针，一次处理75个物品（小体积材料，比如黄金消耗X750）。</MakePaperclipsTake75Items.description>
   <MakePaperclipsTake75Items.jobString>正在制作回形针。</MakePaperclipsTake75Items.jobString> -->
 
-  <MakeAIPersonaCoreFromWeakAIChips.label>制作AI伪人格核心</MakeAIPersonaCoreFromWeakAIChips.label>
-  <MakeAIPersonaCoreFromWeakAIChips.description>融合10个弱AI芯片来制作AI伪人格核心。</MakeAIPersonaCoreFromWeakAIChips.description>
-  <MakeAIPersonaCoreFromWeakAIChips.jobString>正在制作AI伪人格核心。</MakeAIPersonaCoreFromWeakAIChips.jobString>
 
   <MakeSmallFrame.label>制作机械框架（小）</MakeSmallFrame.label>
   <MakeSmallFrame.description>制作机械框架（小）。</MakeSmallFrame.description>

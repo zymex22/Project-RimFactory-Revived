@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_T1_Aquaculture.label>자동화 담수 양식장</PRF_T1_Aquaculture.label>
+  <PRF_T1_Aquaculture.description>민물고기를 길러내는 자동화된 양식 시설입니다.</PRF_T1_Aquaculture.description>
+  <PRF_T2_Aquaculture.label>자동화 해수 양식장 </PRF_T2_Aquaculture.label>
+  <PRF_T2_Aquaculture.description>바닷물고기를 길러내는 자동화된 양식 시설입니다.</PRF_T2_Aquaculture.description>
+  <PRF_FishFood.label>물고기 사료</PRF_FishFood.label>
+  <PRF_FishFood.description>고기와 식물을 섞어 만든 사료입니다. 수조의 물고기에게 먹이며 사람은 먹지 않는 것이 좋습니다.</PRF_FishFood.description>
+</LanguageData>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Building_RTCircuitBreaker_30k.label>disjuntor (30k)</Building_RTCircuitBreaker_30k.label>
-  <Building_RTCircuitBreaker_30k.description>Conjunto de disjuntores automáticos que suporta uma descarga de até 30.000 Wd e interrompe o circuito quando acionado.</Building_RTCircuitBreaker_30k.description>
-  <Building_RTCircuitBreaker_300k.label>disjuntor (300k)</Building_RTCircuitBreaker_300k.label>
-  <Building_RTCircuitBreaker_300k.description>Conjunto de disjuntores automáticos que suporta uma descarga de até 300.000 Wd e interrompe o circuito quando acionado.</Building_RTCircuitBreaker_300k.description>
-</LanguageData>

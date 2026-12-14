@@ -7,8 +7,6 @@
   <PRF_SteelCrate_II.label>большой стальной ящик</PRF_SteelCrate_II.label>
   <PRF_SteelCrate_II.description>Гигантский ящик, который может хранить 64 стаков. Предметы, хранящиеся в ящике, не ухудшаются.</PRF_SteelCrate_II.description>
   
-  <IndustrialStorageUnit.label>Промышленное хранилище (устаревшее)</IndustrialStorageUnit.label>
-  <IndustrialStorageUnit.description>Это здание будет устаревшим в релизе. Пожалуйста, используйте грузовую платформу.</IndustrialStorageUnit.description>
   
   <PRF_DigitalStorageUnit_I.label>цифровое хранилище</PRF_DigitalStorageUnit_I.label>
   <PRF_DigitalStorageUnit_I.description>Хранилище на основе преобразования вещества и энергии. Вмещает по умолчанию 768 стопок и потребляет 10 Вт на стопку. При отключении питания предметы внутри сохранятся, но добавлять новые будет нельзя. Берегите установку.</PRF_DigitalStorageUnit_I.description>

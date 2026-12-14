@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <Building_RTCircuitBreaker_30k.label>斷路器（30k）</Building_RTCircuitBreaker_30k.label>
-  <Building_RTCircuitBreaker_30k.description>一組自動斷路器，可承受最高 30,000 瓦日的放電。觸發時自動切斷電路。</Building_RTCircuitBreaker_30k.description>
-  <Building_RTCircuitBreaker_300k.label>斷路器（300k）</Building_RTCircuitBreaker_300k.label>
-  <Building_RTCircuitBreaker_300k.description>一組自動斷路器，可承受最高 300,000 瓦日的放電。觸發時自動切斷電路。</Building_RTCircuitBreaker_300k.description>
-</LanguageData>

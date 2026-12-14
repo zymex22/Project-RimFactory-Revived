@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Blue_Schist.label>добывать голубой сланец</PRF_Excavate_Blue_Schist.label>
+  <PRF_Excavate_Blue_Schist.description>Добыча голубого сланца.</PRF_Excavate_Blue_Schist.description>
+  <PRF_Excavate_Blue_Schist.jobString>Добыча голубого сланца.</PRF_Excavate_Blue_Schist.jobString>
+  <PRF_Excavate_Creole_Marble.label>добывать мрамор Creole</PRF_Excavate_Creole_Marble.label>
+  <PRF_Excavate_Creole_Marble.description>Добыча мрамора Creole.</PRF_Excavate_Creole_Marble.description>
+  <PRF_Excavate_Creole_Marble.jobString>Добыча мрамора Creole.</PRF_Excavate_Creole_Marble.jobString>
+  <PRF_Excavate_Emperador_Dark.label>добывать мрамор Emperador Dark</PRF_Excavate_Emperador_Dark.label>
+  <PRF_Excavate_Emperador_Dark.description>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperador_Dark.description>
+  <PRF_Excavate_Emperador_Dark.jobString>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperador_Dark.jobString>
+  <PRF_Excavate_Etowah_Marble.label>добывать мрамор Etowah</PRF_Excavate_Etowah_Marble.label>
+  <PRF_Excavate_Etowah_Marble.description>Добыча мрамора Etowah.</PRF_Excavate_Etowah_Marble.description>
+  <PRF_Excavate_Etowah_Marble.jobString>Добыча мрамора Etowah.</PRF_Excavate_Etowah_Marble.jobString>
+  <PRF_Excavate_Green_Schist.label>добывать зелёный сланец</PRF_Excavate_Green_Schist.label>
+  <PRF_Excavate_Green_Schist.description>Добыча зелёного сланца.</PRF_Excavate_Green_Schist.description>
+  <PRF_Excavate_Green_Schist.jobString>Добыча зелёного сланца.</PRF_Excavate_Green_Schist.jobString>
+</LanguageData>

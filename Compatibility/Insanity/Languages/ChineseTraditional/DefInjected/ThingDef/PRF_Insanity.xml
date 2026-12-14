@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFQuantumComputer.label>量子電腦</PRFQuantumComputer.label>
+  <PRFQuantumComputer.description>3級自動化研究所需的-將研究速度提高75％。需要與AI放在研究桌附近。消耗大量能量。一個研究台只能連接到一台量子計算機。</PRFQuantumComputer.description>
+  <PaperclipFactory.label>迴紋針工廠</PaperclipFactory.label>
+  <PaperclipFactory.description>用於生產迴紋針的機器。</PaperclipFactory.description>
+  <AtomicReconstructor.label>原子重構器</AtomicReconstructor.label>
+  <AtomicReconstructor.description>使用迴紋針來重構成其他物質的機器.</AtomicReconstructor.description>
+  <PRFMegaCapacitor.label>百萬級電池</PRFMegaCapacitor.label>
+  <PRFMegaCapacitor.description>可以儲存100萬Wd 能量的電池,且效率100%,另外具有防水功能.</PRFMegaCapacitor.description>
+  <PRFHexCapacitor.label>蜂巢電池</PRFHexCapacitor.label>
+  <PRFHexCapacitor.description>利用蜂巢狀的多個電池為核心,可以儲存1600萬Wd,同樣也是100%效率,並且擁有防水功能.</PRFHexCapacitor.description>
+  <PRFPaperclipDuplicator.label>迴紋針列印機</PRFPaperclipDuplicator.label>
+  <PRFPaperclipDuplicator.description>專門複製迴紋針用的機器。 每天存儲的迴紋針數量會原儲存量的5％成長。 任何更動迴紋針列印機的操作都會破壞所有存儲的迴紋針.</PRFPaperclipDuplicator.description>
+  <Paperclip.label>迴紋針</Paperclip.label>
+  <Paperclip.description>重量僅為1克的小金屬物體。迴紋針是原子和分子重組的理想中間資源。</Paperclip.description>
+  <PRFComputronium.label>超級計算機</PRFComputronium.label>
+  <PRFComputronium.description>一種電子集群，能夠每秒執行並行浮點運算的多個運算。它本身不包含AI，可能是為了容納超級人工智能而設計的。</PRFComputronium.description>
+  <PRFXComposite.label>X-複合塊</PRFXComposite.label>
+  <PRFXComposite.description>非常漂亮和柔軟的材料.</PRFXComposite.description>
+  <PRFYComposite.label>Y-複合塊</PRFYComposite.label>
+  <PRFYComposite.description>非常堅固的材料。它的生命力是彈藥的四倍。由Y-複合塊製成的武器可大大減少裝彈時間.</PRFYComposite.description>
+  <PRFZComposite.label>Z-複合塊</PRFZComposite.label>
+  <PRFZComposite.description>在適當的條件下幾乎可以具有任何新興屬性的奇特材料。功能如木材，金屬，石材或織物。它很堅韌，但容易彎曲，鋒利，但易於塑造.</PRFZComposite.description>
+  <PRFVolatiteChunk.label>揮發性物質</PRFVolatiteChunk.label>
+  <PRFVolatiteChunk.description>此項不能用作材料。它用於製造計量學。它非常易揮發，以至於24小時後會崩解.</PRFVolatiteChunk.description>
+</LanguageData>

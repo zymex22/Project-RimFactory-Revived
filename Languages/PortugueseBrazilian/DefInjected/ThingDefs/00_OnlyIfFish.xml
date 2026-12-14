@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <PRF_T1_Aquaculture.label>viveiro automático (água doce)</PRF_T1_Aquaculture.label>
-  <PRF_T1_Aquaculture.description>Equipamento que cria peixes de água doce automaticamente. Adicione uma ordem para iniciar a criação.</PRF_T1_Aquaculture.description>
-  <PRF_T2_Aquaculture.label>viveiro automático (água salgada)</PRF_T2_Aquaculture.label>
-  <PRF_T2_Aquaculture.description>Equipamento que cria peixes de água salgada automaticamente. Adicione uma ordem para iniciar a criação.</PRF_T2_Aquaculture.description>
-  <PRF_FishFood.label>ração para peixes</PRF_FishFood.label>
-  <PRF_FishFood.description>Ração de carne e vegetais para alimentar peixes em tanques. Não deve ser consumida por humanoides.</PRF_FishFood.description>
-</LanguageData>
