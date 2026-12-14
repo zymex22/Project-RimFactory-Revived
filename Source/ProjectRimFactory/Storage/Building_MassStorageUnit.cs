@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.Common.HarmonyPatches;
 using ProjectRimFactory.Storage.Editables;
 using ProjectRimFactory.Storage.UI;
@@ -37,6 +37,14 @@ namespace ProjectRimFactory.Storage
         public List<Thing> StoredItems { get; } = [];
 
         public int StoredItemsCount => StoredItems.Count;
+        private readonly StorageStackIndex<Thing, ThingDef> outputIndex = new();
+        private int outputRevision;
+
+        internal StorageStackIndex<Thing, ThingDef> OutputIndex()
+        {
+            outputIndex.Refresh(StoredItems, item => item.def, outputRevision, Find.TickManager.TicksGame);
+            return outputIndex;
+        }
         
         public virtual bool CanReceiveIO => true;
         public virtual bool Powered => true;
@@ -72,7 +80,7 @@ namespace ProjectRimFactory.Storage
         public override void Notify_LostThing(Thing newItem)
         {
             base.Notify_LostThing(newItem);
-            StoredItems.Remove(newItem);
+            if (StoredItems.Remove(newItem)) outputRevision++;
             ItemCountsRemoved(newItem.def, newItem.stackCount);
             RefreshStorage();
         }
@@ -158,6 +166,7 @@ namespace ProjectRimFactory.Storage
             if (!StoredItems.Contains(newItem))
             {
                 StoredItems.Add(newItem);
+                outputRevision++;
             }
             
             //What happens if its full?
@@ -247,7 +256,11 @@ namespace ProjectRimFactory.Storage
         //TODO Why do we need to clear Items here?
         public void RefreshStorage(bool fullRefresh = false)
         {
-            if (fullRefresh) StoredItems.Clear();
+            if (fullRefresh)
+            {
+                StoredItems.Clear();
+                outputRevision++;
+            }
             // We certainly need it after Load to fill items initially
             // But we might not need it afterwards
             if (StoredItems.Count > 0) return;
@@ -279,6 +292,7 @@ namespace ProjectRimFactory.Storage
                     {
                         if (!distinct.Add(item)) continue;
                         StoredItems.Add(item);
+                        outputRevision++;
                         ItemCountsAdded(item.def, item.stackCount);
                         DeregisterDrawItem(item);
                     }

@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -91,12 +91,12 @@ namespace ProjectRimFactory.Storage
             if (boundStorageUnit is not { CanReceiveIO: true }) return;
             if (storageSlotAvailable)
             {
-                var itemCandidates = new List<Thing>(from Thing t in boundStorageUnit.StoredItems where settings.AllowedToAccept(t) select t); // ToList very important - evaluates enumerable
-                //ItemsThatSatisfyMin somtimes spikes to 0.1 but it is mostly an none issue
+                var itemCandidates = LiveOutputCandidates(currentItem);
                 if (ItemsThatSatisfyMin(ref itemCandidates, currentItem))
                 {
                     foreach (var item in itemCandidates)
                     {
+                        if (!IsLiveOutputStack(item, currentItem)) continue;
                         if (currentItem != null)
                         {
                             if (currentItem.CanStackWith(item))

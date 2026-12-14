@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using ProjectRimFactory.Common.HarmonyPatches;
@@ -24,6 +24,8 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     protected virtual IntVec3 WorkPosition => Position;
 
     protected CompPowerTrader PowerTrader;
+    private int lastOutputTick = -1;
+    private bool refreshingOutput;
 
     protected abstract bool IsAdvancedPort { get; }
 
@@ -168,7 +170,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
                 RefreshInput();
                 break;
             case StorageIOMode.Output:
-                RefreshOutput();
+                RefreshOutputOnce();
                 break;
         }
     }
@@ -187,7 +189,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         base.Notify_LostThing(newItem);
         if (Mode == StorageIOMode.Output)
         {
-            RefreshOutput();
+            RefreshOutputOnce();
         }
     }
 
@@ -196,9 +198,24 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
     {
         base.Tick();
         if (!Spawned) return;
-        if (this.IsHashIntervalTick(10))
+        if (this.IsHashIntervalTick(10) && (Mode != StorageIOMode.Output || lastOutputTick != Find.TickManager.TicksGame))
         {
             Notify_NeedRefresh();
+        }
+    }
+
+    private void RefreshOutputOnce()
+    {
+        if (!Spawned || refreshingOutput) return;
+        lastOutputTick = Find.TickManager.TicksGame;
+        refreshingOutput = true;
+        try
+        {
+            RefreshOutput();
+        }
+        finally
+        {
+            refreshingOutput = false;
         }
     }
 
@@ -248,11 +265,47 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
             }
             return OutputSettings.SatisfiesMin(count);
         }
-        //I wonder if GroupBy is beneficial or not
+        if (!OutputSettings.UseMin) return itemCandidates.Count != 0;
         return itemCandidates.GroupBy(t => t.def)
             .FirstOrDefault(g => OutputSettings.SatisfiesMin(g.Sum(t => t.stackCount)))?.Any() ?? false;
     }
 
+
+    protected bool IsLiveOutputStack(Thing item, Thing current)
+    {
+        if (item == null || item.Destroyed || item.stackCount <= 0 || item == current || !settings.AllowedToAccept(item))
+            return false;
+        if (item.ParentHolder is Pawn_CarryTracker) return false;
+        if (boundStorageUnit is Building_MassStorageUnit massStorage)
+            return item.Spawned && item.Map == Map && massStorage.Map == Map
+                && (item.Position == massStorage.Position || massStorage.HoldsPos(item.Position));
+        if (boundStorageUnit is Building_ColdStorage coldStorage)
+            return item.ParentHolder == coldStorage;
+        return true;
+    }
+
+    protected List<Thing> LiveOutputCandidates(Thing current)
+    {
+        IEnumerable<Thing> candidates = boundStorageUnit.StoredItems;
+        var index = (boundStorageUnit as Building_MassStorageUnit)?.OutputIndex();
+        if (index != null)
+        {
+            if (current != null) candidates = index.OfDef(current.def);
+            else if (index.Definitions.Any(definition => settings.filter.Allows(definition))) candidates = index.Ordered;
+            else return [];
+        }
+
+        if (current != null) return candidates.Where(item => IsLiveOutputStack(item, current) && current.CanStackWith(item)).ToList();
+        if (OutputSettings.UseMin) return candidates.Where(item => IsLiveOutputStack(item, null)).ToList();
+
+        // Once the first stack is placed, only stacks of its type can top it up.
+        var first = index == null
+            ? candidates.FirstOrDefault(item => IsLiveOutputStack(item, null))
+            : index.First(def => settings.filter.Allows(def), item => IsLiveOutputStack(item, null));
+        if (first == null) return [];
+        IEnumerable<Thing> sameDef = index?.OfDef(first.def) ?? candidates.Where(item => item?.def == first.def);
+        return sameDef.Where(item => IsLiveOutputStack(item, null)).ToList();
+    }
 
     protected virtual void RefreshOutput() //
     {
@@ -263,11 +316,12 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
         if (boundStorageUnit is not { CanReceiveIO: true }) return;
         if (storageSlotAvailable)
         {
-            var itemCandidates = new List<Thing>(from Thing t in boundStorageUnit.StoredItems where settings.AllowedToAccept(t) select t); // ToList very important - evaluates enumerable
+            var itemCandidates = LiveOutputCandidates(currentItem);
             if (ItemsThatSatisfyMin(ref itemCandidates, currentItem))
             {
                 foreach (var item in itemCandidates)
                 {
+                    if (!IsLiveOutputStack(item, currentItem)) continue;
                     if (currentItem != null)
                     {
                         if (currentItem.CanStackWith(item))
@@ -277,7 +331,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
                             if (count > 0)
                             {
                                 var thingToRemove = item.SplitOff(count);
-                                if (item.stackCount <= 0) boundStorageUnit.HandleMoveItem(item);
+                                if (item.stackCount <= 0 || thingToRemove == item) boundStorageUnit.HandleMoveItem(item);
                                 currentItem.TryAbsorbStack(thingToRemove, true);
                             }
                         }
@@ -288,7 +342,7 @@ public abstract class Building_StorageUnitIOBase : Building_Storage, IForbidPawn
                         if (count > 0)
                         {
                             var thingToRemove = item.SplitOff(count);
-                            if (item.stackCount <= 0) boundStorageUnit.HandleMoveItem(item);
+                            if (item.stackCount <= 0 || thingToRemove == item) boundStorageUnit.HandleMoveItem(item);
                             currentItem = GenSpawn.Spawn(thingToRemove, WorkPosition, Map);
                         }
                     }
