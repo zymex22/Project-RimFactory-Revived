@@ -48,4 +48,25 @@ public class StorageStackIndexTests
         Assert.Empty(index.OfDef(5));
         Assert.Equal(2, Assert.Single(index.OfDef(6)).Id);
     }
+
+    [Fact]
+    public void IntakeAndRemovalKeepTheWarmIndexCurrentEvenAtTheSameTick()
+    {
+        var index = new StorageStackIndex<Stack, int>();
+        Stack first = new(1, 5);
+        Stack second = new(2, 7);
+        Stack third = new(3, 5);
+        index.Refresh([first, second, third], stack => stack.Def, 1, 20);
+        index.Append(new(4, 7), 7);
+        index.Remove(first);
+        index.Remove(third);
+        index.Append(new(5, 5), 5);
+
+        // A second port sees the live updates without enumerating the storage.
+        index.Refresh([], _ => throw new System.InvalidOperationException(), 1, 20);
+        Assert.Equal(new[] { 2, 4, 5 }, index.Ordered.Select(stack => stack.Id));
+        Assert.Equal(2, index.First(_ => true, _ => true).Id);
+        Assert.Equal(5, Assert.Single(index.OfDef(5)).Id);
+        Assert.Equal(new[] { 2, 4 }, index.OfDef(7).Select(stack => stack.Id));
+    }
 }

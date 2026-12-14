@@ -80,7 +80,7 @@ namespace ProjectRimFactory.Storage
         public override void Notify_LostThing(Thing newItem)
         {
             base.Notify_LostThing(newItem);
-            if (StoredItems.Remove(newItem)) outputRevision++;
+            if (StoredItems.Remove(newItem)) outputIndex.Remove(newItem);
             ItemCountsRemoved(newItem.def, newItem.stackCount);
             RefreshStorage();
         }
@@ -166,7 +166,7 @@ namespace ProjectRimFactory.Storage
             if (!StoredItems.Contains(newItem))
             {
                 StoredItems.Add(newItem);
-                outputRevision++;
+                outputIndex.Append(newItem, newItem.def);
             }
             
             //What happens if its full?
@@ -256,16 +256,13 @@ namespace ProjectRimFactory.Storage
         //TODO Why do we need to clear Items here?
         public void RefreshStorage(bool fullRefresh = false)
         {
-            if (fullRefresh)
-            {
-                StoredItems.Clear();
-                outputRevision++;
-            }
+            if (fullRefresh) StoredItems.Clear();
             // We certainly need it after Load to fill items initially
             // But we might not need it afterwards
             if (StoredItems.Count > 0) return;
             
             StoredItems.Clear();
+            outputRevision++;
             itemCounts.Clear();
             var thisPos = Position;
             var thisMap = Map;
@@ -292,7 +289,7 @@ namespace ProjectRimFactory.Storage
                     {
                         if (!distinct.Add(item)) continue;
                         StoredItems.Add(item);
-                        outputRevision++;
+                        outputIndex.Append(item, item.def);
                         ItemCountsAdded(item.def, item.stackCount);
                         DeregisterDrawItem(item);
                     }
