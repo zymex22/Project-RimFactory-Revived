@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.SAL3;
+using ProjectRimFactory.SAL3;
 using RimWorld;
 using System;
 using System.Collections.Generic;
@@ -224,6 +224,8 @@ namespace ProjectRimFactory.Common
             var f = (powerForRange) / (MaxPowerForRange);
             return Mathf.Lerp(Props.floatrange_Range.min, Props.floatrange_Range.max, f);
         }
+
+        internal IRangeCells RangeShape => rangeCells ??= (IRangeCells)Activator.CreateInstance(Props.rangeType);
 
         public virtual IEnumerable<IntVec3> GetRangeCells()
         {

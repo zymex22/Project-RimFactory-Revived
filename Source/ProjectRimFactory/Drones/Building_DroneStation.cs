@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.AutoMachineTool;
 using ProjectRimFactory.Common;
 using RimWorld;
 using System;
@@ -50,56 +50,66 @@ namespace ProjectRimFactory.Drones
                 return this.OccupiedRect().ExpandedBy(DroneRange).Cells;
             }
         }
-        private IEnumerable<IntVec3> stationRangeCellsOld;
+        private readonly record struct CoverageKey(CellRect Footprint, int FixedRange, float Range, Rot4 Direction, IRangeCells Shape);
+        private readonly GeometryCache<CoverageKey, IntVec3> coverage = new();
 
         protected List<IntVec3> CashedGetCoverageCells;
+        internal int CoverageVersion { get; private set; }
 
-        //DroneAllowedArea Loaded on Spawn | this is the zone where the DronePawns are allowed to move in
-        //This needs to be "Area" as one can cast "DroneArea" to "Area" but not the other way around
-        //That feature is needed to assign vanilla Allowed Areas
-        //Please note that for Area Null is a valid Value. it stands for unrestricted
+        // Null represents an unrestricted drone.
         public Area DroneAllowedArea;
 
-        private DroneArea GetDroneAllowedArea
+        protected void RefreshCoverage()
         {
-            get
+            float range = compPowerWorkSetting?.GetRange() ?? 0;
+            var shape = compPowerWorkSetting is { RangeSetting: true } ? compPowerWorkSetting.RangeShape : null;
+            var key = new CoverageKey(this.OccupiedRect(), DroneRange, range, compPowerWorkSetting?.RangeTypeRot ?? Rotation, shape);
+            bool builtInShape = shape == null || shape.GetType() == typeof(RectRange)
+                || shape.GetType() == typeof(CircleRange) || shape.GetType() == typeof(FacingRectRange);
+            if (builtInShape && coverage.Matches(key)) return;
+
+            bool firstRefresh = coverage.Cells == null;
+            bool changed = coverage.Set(key, StationRangeCells.Where(cell => cell.InBounds(Map)));
+            CashedGetCoverageCells = coverage.Cells;
+            if (!changed && (DroneAllowedArea is DroneArea) == (DroneRange > 0)) return;
+            CoverageVersion++;
+
+            if (DroneRange <= 0)
             {
-                if (DroneRange <= 0) return null;
-                var droneArea = new DroneArea(Map.areaManager);
-                //Need to set the Area to a size
-
-                foreach (var cell in StationRangeCells)
-                {
-                    if (cell.InBounds(Map)) droneArea[cell] = true;
-                }
-
-                //Not sure if I need that but just to be sure
-                droneArea[Position] = true;
-                Map.areaManager.AllAreas.Add(droneArea);
-
-                return droneArea;
+                if (DroneAllowedArea is DroneArea) SetDroneArea(null);
+                return;
             }
+            if (DroneAllowedArea != null && DroneAllowedArea is not DroneArea) return;
+
+            // Keep a saved area and its pawn references if the saved geometry is current.
+            if (firstRefresh && DroneAllowedArea is DroneArea saved && saved.Map == Map
+                && saved[Position]
+                && saved.TrueCount == coverage.Cells.Count + (coverage.Cells.Contains(Position) ? 0 : 1)
+                && coverage.Cells.All(cell => saved[cell]))
+            {
+                return;
+            }
+            var area = new DroneArea(Map.areaManager);
+            foreach (var cell in coverage.Cells) area[cell] = true;
+            area[Position] = true;
+            Map.areaManager.AllAreas.Add(area);
+            SetDroneArea(area);
         }
 
-        //This function can be used to Update the Allowed area for all Drones (Active and future)
-        //Just need to auto call tha on Change from CompPowerWorkSetting
-        private void Update_droneAllowedArea_forDrones(Area dr)
+        private void SetDroneArea(Area area)
         {
-            //Refresh area if current is null
-            DroneAllowedArea = dr ?? GetDroneAllowedArea;
-
-            if (!stationRangeCellsOld.SequenceEqual(StationRangeCells))
+            if (DroneAllowedArea == area) return;
+            var previous = DroneAllowedArea as DroneArea;
+            DroneAllowedArea = area;
+            CoverageVersion++;
+            foreach (var drone in SpawnedDrones)
             {
-                ((DroneArea)DroneAllowedArea).SetMutable(true);
-                DroneAllowedArea.Delete();
-
-                DroneAllowedArea = GetDroneAllowedArea;
-                stationRangeCellsOld = StationRangeCells;
+                drone.playerSettings.AreaRestrictionInPawnCurrentMap = area;
             }
-
-            for (var i = 0; i < SpawnedDrones.Count; i++)
+            if (previous != null)
             {
-                SpawnedDrones[i].playerSettings.AreaRestrictionInPawnCurrentMap = DroneAllowedArea;
+                previous.SetMutable(true);
+                previous.Delete();
             }
         }
 
@@ -153,19 +163,11 @@ namespace ProjectRimFactory.Drones
             DefModExtensionDroneStation = def.GetModExtension<DefModExtension_DroneStation>();
             ModExtensionDroneSkills = def.GetModExtension<ModExtension_Skills>();
             compPowerWorkSetting = GetComp<CompPowerWorkSetting>();
-            stationRangeCellsOld = StationRangeCells;
-            //Setup Allowed Area
-            //Ensuring that Update_droneAllowedArea_forDrones() is run resolves #224 (May need to add a different check)
-            if (DroneAllowedArea == null)
-            {
-                //Log.Message("droneAllowedArea was null");
-                Update_droneAllowedArea_forDrones(DroneAllowedArea);
-            }
+            RefreshCoverage();
             //Load the SleepTimes from XML
             CachedSleepTimeList = DefModExtensionDroneStation.GetSleepTimesInt();
             GetSleepTimeList = DefModExtensionDroneStation.GetSleepTimesString();
 
-            CashedGetCoverageCells = StationRangeCells.ToList();
 
             //Check for missing WorkTypeDef
             foreach (var workTypeDef in DefModExtensionDroneStation.workTypes.Except(WorkSettings.Keys).ToList())
@@ -234,6 +236,8 @@ namespace ProjectRimFactory.Drones
                 droneArea.Delete();
             }
             DroneAllowedArea = null;
+            coverage.Clear();
+            CashedGetCoverageCells = null;
         }
 
         protected virtual void DrawDormantDrones()
@@ -279,14 +283,7 @@ namespace ProjectRimFactory.Drones
                 return;
             }
             
-            //Update the Allowed Area
-            if (this.IsHashIntervalTick(60))
-            {
-                //Update the Range
-                Update_droneAllowedArea_forDrones(DroneAllowedArea);
-                
-                CashedGetCoverageCells = StationRangeCells.ToList();
-            }
+            if (this.IsHashIntervalTick(60)) RefreshCoverage();
 
             //Check if we should search for a Job
             if (!this.IsHashIntervalTick(60 + additionJobSearchTickDelay) || DronesLeft <= 0 || lockdown || compPowerTrader?.PowerOn == false) return;
@@ -395,7 +392,6 @@ namespace ProjectRimFactory.Drones
             WorkSettings ??= new Dictionary<WorkTypeDef, bool>();
             //init RefuelableComp after a Load
             RefuelableComp ??= GetComp<CompRefuelable>();
-            stationRangeCellsOld ??= StationRangeCells;
         }
 
 
@@ -461,7 +457,7 @@ namespace ProjectRimFactory.Drones
                     defaultLabel = droneAreaSelectorLabel,
                     SelectAction = (a) =>
                     {
-                        Update_droneAllowedArea_forDrones(a);
+                        SetDroneArea(a);
                         update_droneAreaSelectorLabel(a);
 
                     }
