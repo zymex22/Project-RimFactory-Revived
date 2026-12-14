@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Storage.Editables;
+using ProjectRimFactory.Storage.Editables;
 using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
@@ -45,8 +45,7 @@ namespace ProjectRimFactory.Storage
             {
                 UpdatePowerConsumption();
             }
-            //ThingOwnerTick
-            thingOwner.DoTick();
+            // Verse.Thing.DoTick ticks the contents through IThingHolder after this method.
         }
 
         public override void PostMapInit()
