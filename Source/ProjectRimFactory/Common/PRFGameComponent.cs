@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.Common.HarmonyPatches;
 using RimWorld;
 using System.Collections.Generic;
@@ -13,6 +13,13 @@ namespace ProjectRimFactory
     {
         public List<SpecialSculpture> specialScupltures;  // currently in game
         public List<IAssemblerQueue> AssemblerQueue = [];
+        internal TickWorkQueue DeferredSearch { get; } = new();
+
+        public override void GameComponentTick()
+        {
+            DeferredSearch.Run(Find.TickManager.TicksGame,
+                exception => Log.Error($"Project RimFactory deferred search: {exception}"));
+        }
 
         public static Pawn PRF_StaticPawn;
         public static Job PRF_StaticJob;
