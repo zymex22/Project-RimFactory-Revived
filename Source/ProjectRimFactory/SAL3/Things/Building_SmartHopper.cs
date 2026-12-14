@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.AutoMachineTool;
 using ProjectRimFactory.Common;
 using ProjectRimFactory.Storage;
 using ProjectRimFactory.Storage.UI;
@@ -53,7 +53,7 @@ namespace ProjectRimFactory.SAL3.Things
         {
             get
             {
-                if (Find.TickManager.TicksGame % 50 != 0 && !cachedDetectorCellsDirty)
+                if (!TickPhase.IsDue(Find.TickManager.TicksGame, thingIDNumber, 50) && !cachedDetectorCellsDirty)
                 {
                     return cachedDetectorCells;
                 }
@@ -192,7 +192,7 @@ namespace ProjectRimFactory.SAL3.Things
         {
             base.Tick();
             if (!Spawned) return;
-            if (Find.TickManager.TicksGame % 35 != 0 || !GetComp<CompPowerTrader>().PowerOn) return;
+            if (!TickPhase.IsDue(Find.TickManager.TicksGame, thingIDNumber, 35) || !GetComp<CompPowerTrader>().PowerOn) return;
             foreach (var element in ThingsToSelect)
             {
                 var withinLimits = true;

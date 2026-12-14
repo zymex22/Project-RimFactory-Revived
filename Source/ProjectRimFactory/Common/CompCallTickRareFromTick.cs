@@ -1,4 +1,4 @@
-﻿using Verse;
+using Verse;
 
 namespace ProjectRimFactory.Common
 {
@@ -8,9 +8,9 @@ namespace ProjectRimFactory.Common
         public override void CompTick()
         {
             base.CompTick();
-            if (Find.TickManager.TicksGame % 250 == 0)
+            if (parent != null && TickPhase.IsDue(Find.TickManager.TicksGame, parent.thingIDNumber, 250))
             {
-                parent?.TickRare();
+                parent.TickRare();
             }
         }
     }

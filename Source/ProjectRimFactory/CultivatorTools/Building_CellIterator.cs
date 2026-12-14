@@ -1,4 +1,5 @@
-﻿using RimWorld;
+using ProjectRimFactory.Common;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -64,7 +65,7 @@ namespace ProjectRimFactory.CultivatorTools
         {
             base.Tick();
             if (!Spawned) return;
-            if (Find.TickManager.TicksGame % TickRate == 0 && Powered && Fueled) DoTickerWork();
+            if (TickPhase.IsDue(Find.TickManager.TicksGame, thingIDNumber, TickRate) && Powered && Fueled) DoTickerWork();
         }
 
         private void MoveNextInternal()
