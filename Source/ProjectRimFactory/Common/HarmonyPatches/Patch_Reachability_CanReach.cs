@@ -1,4 +1,3 @@
-﻿using System.Linq;
 using Verse;
 using Verse.AI;
 
@@ -62,13 +61,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
             //TODO: Rework that -> This includes items in PRF Crates & Excludes items from Cold Storage(Note they currently have bigger issues)
             if (!mapComp.ShouldHideItemsAtPos(thingPos)) return false;
 
-            var advancedIOLocations = mapComp.GetAdvancedIOLocations;
-            var cnt = advancedIOLocations.Count;
-            //Check Every Advanced IO Port
-            for (int i = 0; i < cnt; i++)
+            foreach (var current in mapComp.GetAdvancedIOLocations)
             {
-                var current = advancedIOLocations.ElementAt(i);
-
                 //Check if that Port has access to the Item
                 //TODO: Rework that -> Is the Use of the Position really best?
                 if (current.Value.boundStorageUnit?.GetPosition == thingPos)

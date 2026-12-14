@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Storage;
+using ProjectRimFactory.Storage;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
@@ -17,29 +17,10 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         private static IEnumerable<KeyValuePair<IntVec3, Building_AdvancedStorageUnitIOPort>> GetAdvancedIOPorts(Map map)
         {
             var ports = PatchStorageUtil.GetPRFMapComponent(map).
-                GetAdvancedIOLocations.Where(l => 
+                GetAdvancedIOLocations.Where(l =>
                     (l.Value.boundStorageUnit?.Powered ?? false) && l.Value.CanGetNewItem);
             return ports;
         }
-
-        /// <summary>
-        /// Orders IO Ports by Distance to an referencePos
-        /// </summary>
-        /// <param name="map"></param>
-        /// <param name="referencePos"></param>
-        /// <returns></returns>
-        private static List<KeyValuePair<float, Building_AdvancedStorageUnitIOPort>> GetOrderedAdvancedIOPorts(Map map, IntVec3 referencePos)
-        {
-            var dictIOPorts = GetAdvancedIOPorts(map);
-            var ports = new List<KeyValuePair<float, Building_AdvancedStorageUnitIOPort>>();
-            foreach (var pair in dictIOPorts)
-            {
-                var distance = pair.Key.DistanceTo(referencePos);
-                ports.Add(new KeyValuePair<float, Building_AdvancedStorageUnitIOPort>(distance, pair.Value));
-            }
-            return ports.OrderBy(i => i.Key).ToList();
-        }
-
 
         public static List<KeyValuePair<float, Building_AdvancedStorageUnitIOPort>> GetOrderedAdvancedIOPorts(Map map,
             IntVec3 pawnPos, IntVec3 targetPos)
@@ -64,7 +45,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         /// <returns></returns>
         public static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(Map map, IntVec3 referencePos)
         {
-            return GetOrderedAdvancedIOPorts(map, referencePos).FirstOrDefault();
+            return ClosestCandidate.Find(GetAdvancedIOPorts(map), port => port.Key.DistanceTo(referencePos),
+                _ => true, port => port.Value, float.PositiveInfinity);
         }
 
         /// <summary>
@@ -80,8 +62,8 @@ namespace ProjectRimFactory.Common.HarmonyPatches
         public static KeyValuePair<float, Building_AdvancedStorageUnitIOPort> GetClosestPort(Map map, IntVec3 pawnPos,
             IntVec3 targetPos, Thing thing, float maxDistance)
         {
-            return GetOrderedAdvancedIOPorts(map, pawnPos, targetPos)
-                .FirstOrDefault(p => p.Key < maxDistance && CanMoveItem(p.Value, thing));
+            return ClosestCandidate.Find(GetAdvancedIOPorts(map), port => CalculatePath(pawnPos, port.Key, targetPos),
+                port => CanMoveItem(port.Value, thing), port => port.Value, maxDistance);
         }
 
 
