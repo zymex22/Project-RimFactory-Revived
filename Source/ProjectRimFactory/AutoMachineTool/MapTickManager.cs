@@ -1,9 +1,12 @@
-﻿using RimWorld;
+using RimWorld;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
 using static ProjectRimFactory.AutoMachineTool.Ops;
+#if DEBUG
+using System.Text;
+#endif
 
 namespace ProjectRimFactory.AutoMachineTool
 {
@@ -18,10 +21,14 @@ namespace ProjectRimFactory.AutoMachineTool
         {
             base.MapComponentTick();
 
-            var removeSet = eachTickActions.ToList().Where(Exec).ToHashSet();
-
-            
-            removeSet.ForEach(r => eachTickActions.Remove(r));
+            eachTickSnapshot.AddRange(eachTickActions);
+            foreach (var action in eachTickSnapshot)
+            {
+                if (Exec(action)) completedEachTick.Add(action);
+            }
+            foreach (var action in completedEachTick) eachTickActions.Remove(action);
+            eachTickSnapshot.Clear();
+            completedEachTick.Clear();
 #if DEBUG
             if ((Debug.activeFlags & Debug.Flag.Benchmark) > 0) {
                 System.Diagnostics.Stopwatch sw = new System.Diagnostics.Stopwatch();
@@ -30,9 +37,9 @@ namespace ProjectRimFactory.AutoMachineTool
                 var beforeCount = GC.CollectionCount(0);
 
                 StringBuilder b = new StringBuilder();
-                var tickers = this.tickActionsDict.GetOption(Find.TickManager.TicksGame);
-                if (tickers.HasValue) {
-                    foreach (var a in tickers.Value.ToList()) {
+                var tickers = scheduled.AtTick(Find.TickManager.TicksGame);
+                if (tickers != null) {
+                    foreach (var a in tickers.ToList()) {
                         System.Diagnostics.Stopwatch sw2 = new System.Diagnostics.Stopwatch();
                         sw2.Start();
                         Exec(a);
@@ -54,16 +61,16 @@ namespace ProjectRimFactory.AutoMachineTool
                     }
                 }
             } else { // debug flag off:
-                this.tickActionsDict.GetOption(Find.TickManager.TicksGame).ForEach(s => s.ToList().ForEach(Exec));
+                scheduled.AtTick(Find.TickManager.TicksGame)?.ToList().ForEach(Exec);
             }
 #else
 
             // Need ToList() b/c the list of tickActions can change
             //Execute the Action Associated with the Current Tick
-            tickActionsDict.GetOption(Find.TickManager.TicksGame).ForEach(s => s.ToList().ForEach(Exec));
+            scheduled.AtTick(Find.TickManager.TicksGame)?.ToList().ForEach(Exec);
 
 #endif
-            tickActionsDict.Remove(Find.TickManager.TicksGame);
+            scheduled.Complete(Find.TickManager.TicksGame);
         }
 
         public void HandleTimeSkip(int newCurrentTick)
@@ -72,14 +79,7 @@ namespace ProjectRimFactory.AutoMachineTool
             var currentTick = Find.TickManager.TicksGame;
             var offset = newCurrentTick - currentTick;
 
-            var oldTickActionsDict = tickActionsDict.ToDictionary(entry => entry.Key,
-                                                   entry => entry.Value);
-
-            tickActionsDict.Clear();
-            foreach (var old in oldTickActionsDict)
-            {
-                tickActionsDict[old.Key + offset] = old.Value;
-            }
+            scheduled.Shift(offset);
         }
 
         private static void Exec(Action act)
@@ -131,7 +131,9 @@ namespace ProjectRimFactory.AutoMachineTool
         }
 
 
-        private readonly Dictionary<int, HashSet<Action>> tickActionsDict = new();
+        private readonly ScheduledActions<Action> scheduled = new();
+        private readonly List<Func<bool>> eachTickSnapshot = new();
+        private readonly List<Func<bool>> completedEachTick = new();
 
         private readonly HashSet<Func<bool>> eachTickActions = [];
 
@@ -145,16 +147,9 @@ namespace ProjectRimFactory.AutoMachineTool
 
             //Register a Given Action to an Expected Completion Tick
             var executionTick = Find.TickManager.TicksGame + ticks;
-            if (!tickActionsDict.TryGetValue(executionTick, out var set))
-            {
-                set = [];
-                tickActionsDict[executionTick] = set;
-            }
-
-            set.Add(act);
+            scheduled.Add(executionTick, act);
         }
 
-        //Register an Action for the Next Tick
         public void NextAction(Action act)
         {
             AfterAction(1, act);
@@ -167,7 +162,7 @@ namespace ProjectRimFactory.AutoMachineTool
 
         public void RemoveAfterAction(Action act)
         {
-            tickActionsDict.ForEach(kv => kv.Value.Remove(act));
+            scheduled.Cancel(act);
         }
 
         public void RemoveEachTickAction(Func<bool> act)
@@ -177,7 +172,7 @@ namespace ProjectRimFactory.AutoMachineTool
 
         public bool IsExecutingThisTick(Action act)
         {
-            return tickActionsDict.GetOption(Find.TickManager.TicksGame).Select(l => l.Contains(act)).GetOrDefault(false);
+            return scheduled.AtTick(Find.TickManager.TicksGame)?.Contains(act) ?? false;
         }
 
         //      private ThingLister thingsList;
