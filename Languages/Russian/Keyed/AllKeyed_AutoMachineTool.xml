@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Adult>взрослых</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>Добыча: {0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>высокий</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>низкий</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>обычный</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>очень высокий</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Выберите источник фильтра</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Настройте фильтр предметов для выбранного направления выгрузки.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Фильтр</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.CountZone>В какой зоне считать?</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.EntierMap>Без зоны (вся карта)</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.Female>самок</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.Male>самцов</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.MustInWall>Устанавливается в стену.</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.None>любого пола</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>Автомат нужно ставить на рабочую клетку лицом к верстаку.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>Размещение: {0}.</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Включить ограничение</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Обработка останавливается при достижении лимита. Можно выбрать зону подсчёта. Убедитесь, что в неё можно выгружать продукцию.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>Считать стопки</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Считать стопки вместо общего количества предметов этого вида.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Выберите зону подсчёта. Без выбранной зоны учитываются предметы по всей карте.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Лимит</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Задайте максимальное число предметов или стопок.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>Включить или отключить извлечение предметов.</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>Переключить извлечение</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>Изменить сторону выгрузки предметов.</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>Сменить сторону выгрузки</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.RaceName>Вид животного</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>Разрешить забой животных, привязанных к колонистам?</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>Выберите животных, которых машина может отправлять на забой.</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>Разрешить машине забивать животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>Сколько животных оставить без забоя: {0}, {1}.</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>Разрешить забой беременных животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>Разрешить забой обученных животных?</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.StatPlacing>Выгрузка. Ожидает размещения: {0}.</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.StatReady>Готово.</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.StatWorking>В работе. [{0} / {1} ({2}%)]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>В работе.</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} Вт]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Общая мощность:\nБазовая [{0}] + Скорость работы [{1}] + Радиус [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>Клеток: {0}</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Текущий радиус работы: {0} кл.</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Текущая скорость работы: {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.Description>Увеличивает скорость работы за счёт дополнительной мощности.</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Увеличивает радиус работы за счёт дополнительной мощности.</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>Солнечная лампа (мощность: 2000 Вт)</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.TabName>Разгон</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Доп. мощность для увеличения радиуса ({0} Вт)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Доп. мощность для увеличения скорости ({0} Вт)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} Вт</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.Young>молодых</PRF.AutoMachineTool.Young>
+  <PRF.Conveyor.IsAtEndOfLine>Конец конвейера</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>Удерживать предметы на ленте</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Включите на конце конвейера или при подаче в сборщик. Предметы останутся на ленте, пока их не заберут. Если выключить, они перейдут на следующую ленту или выгрузятся на землю, если есть место.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>У разветвителя должен быть хотя бы один активный выход!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.NeedToTurnOnPuller>Извлекатель не работает, пока его не включат.</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.TakeForbiddenItems>Забирать запрещённые предметы</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>Если включено, извлекатель будет забирать и запрещённые предметы. Со всех забранных предметов запрет снимается автоматически. Настройка задаётся для каждого извлекателя.</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsDesc>Если включено, извлекатель берёт по одному предмету за раз. Если выключено, он забирает целые стопки. Настройка задаётся для каждого извлекателя.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Забирать по одному предмету</PRF.Puller.takeSingleItemsHmm>
+  <PRF_DropFromConveyorDesc>Выгружает предмет с конвейера на землю за пределами конвейера. Работает и на подземных лентах, чтобы можно было достать застрявший предмет.</PRF_DropFromConveyorDesc>
+  <PRF.AutoMachineTool.ProductLimitation.Description>Обработка останавливается при достижении лимита. Можно выбрать зону подсчёта. Убедитесь, что в неё можно выгружать продукцию.</PRF.AutoMachineTool.ProductLimitation.Description>
+</LanguageData>

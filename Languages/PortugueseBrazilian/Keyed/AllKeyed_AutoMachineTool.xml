@@ -34,11 +34,11 @@ Mesmo que o destino de saída esteja na zona de armazenamento, o produto acabado
   
   <!-- LimitationTab -->
   <PRF.AutoMachineTool.ProductLimitation.TabName>Configurações</PRF.AutoMachineTool.ProductLimitation.TabName>
-  <PRF.AutoMachineTool.ProductLimitation.Description>O processamento é interrompido quando o número de produtos e itens excede o valor limite. Você pode especificar a zona. verifique se ele pode ser colocado nessa zona.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.ProductLimitation.Description>A produção para quando a quantidade atinge o limite. Você pode escolher a área de contagem. Confira se os produtos podem ser colocados nela.</PRF.AutoMachineTool.ProductLimitation.Description>
   <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Valor limite</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Limite de ativação</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Pilhas de contagem</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.EntierMap>Sem zona - FAÇA SEMPRE</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.EntierMap>Sem zona (mapa inteiro)</PRF.AutoMachineTool.EntierMap>
   <PRF.AutoMachineTool.CountZone>Para qual zona?</PRF.AutoMachineTool.CountZone>
   
   <!-- Slaughterhouse SettingTab -->
@@ -82,4 +82,27 @@ Mesmo que o destino de saída esteja na zona de armazenamento, o produto acabado
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Desconectado)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
   <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Selecione a cópia de</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
   
+  <PRF.AutoMachineTool.None>Qualquer sexo</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>O equipamento automático deve ficar no local de trabalho, voltado para a bancada.</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>Colocando {0}.</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>A produção para quando a quantidade de produtos ou itens atinge o limite. Você pode definir a zona de contagem. Confira se os produtos podem ser colocados nela.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Conta as pilhas de itens em vez do total de unidades.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Selecione a zona de contagem. Sem uma zona, a contagem inclui todos os itens do mapa.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Defina o número máximo de itens ou pilhas.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} W]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>Consumo total de energia:\nBase [{0}] + Velocidade de trabalho [{1}] + Alcance [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} células</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>Raio atual de trabalho: {0} células</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>Velocidade atual de trabalho: {0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} W</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.Conveyor.IsAtEndOfLine>Fim da esteira</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>Esteira de retenção</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>Ative se esta for a última esteira da linha ou se ela alimentar uma montadora. Os itens ficam na esteira até serem retirados. Com a opção desativada, seguem para a próxima esteira ou são largados no chão, se houver espaço.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>O divisor precisa de pelo menos uma saída ativa!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.NeedToTurnOnPuller>O extrator fica inativo até ser ligado.</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.takeSingleItemsDesc>Se ativado, extrai um item por vez. Se desativado, extrai pilhas inteiras. Cada extrator tem sua própria configuração.</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>Extrair um item por vez</PRF.Puller.takeSingleItemsHmm>
+  <PRF_DropFromConveyorDesc>Derruba no chão, fora da esteira, o item que está sobre ela. Também funciona com esteiras subterrâneas para liberar itens presos.</PRF_DropFromConveyorDesc>
 </LanguageData>

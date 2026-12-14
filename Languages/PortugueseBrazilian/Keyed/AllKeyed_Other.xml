@@ -43,7 +43,7 @@
   <AtomicReconstructionTab_Progress>Progresso:</AtomicReconstructionTab_Progress>
   <AtomicReconstructionTab_Speed>Multiplicador de velocidade: {0} (Modificador de consumo de clipe de papel: {1}x)</AtomicReconstructionTab_Speed>
   
-  <PRF_ArchoCipher_BankOverflow>O chip AI do seu duplicador de clipes de papel enviou uma mensagem para você: \n\ Parabéns! Você atingiu o limite máximo de clipes de papel em seu duplicador. A verdadeira questão é: o que você vai fazer com todos esses clipes de papel?</PRF_ArchoCipher_BankOverflow>
+  <PRF_ArchoCipher_BankOverflow>O chip AI do seu duplicador de clipes de papel enviou uma mensagem para você: \n Parabéns! Você atingiu o limite máximo de clipes de papel em seu duplicador. A verdadeira questão é: o que você vai fazer com todos esses clipes de papel?</PRF_ArchoCipher_BankOverflow>
   
   <PRF_TimeLeftToDisintegrate>Tempo restante até a desintegração: {0}</PRF_TimeLeftToDisintegrate>
   <PRF_DisintegrationMessage>{0} se desintegrou.</PRF_DisintegrationMessage>
@@ -94,4 +94,42 @@
   <PRF_Yellow>amarelo</PRF_Yellow>
   <PRF_Magenta>magenta</PRF_Magenta>
   <PRF_None>Nenhum</PRF_None>
+  <IOPort_Maximum>Máximo atual: {0}</IOPort_Maximum>
+  <IOPort_Minimum>Mínimo atual: {0}</IOPort_Minimum>
+  <PRF.Common.ObeysStorageFilters>Respeitar filtros de armazenamento</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Se ativado, a máquina respeita o filtro da área de estoque e segura a produção até encontrar um espaço permitido. Se desativado, pode colocar produtos mesmo que a área não os aceite.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRF.Common.OutputToStockpile>Permitir saída em toda a área de estoque</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>Permite que a máquina descarregue em qualquer célula da área de estoque, em vez de usar só a célula à frente. Útil para braços robóticos longos, extratores que acumulam escória e esteiras que empilham carvão. Áreas muito grandes podem tornar a colocação um pouco mais lenta.</PRF.Common.OutputToStockpileDesc>
+  <PRFBlockedBy>Bloqueado por {0}</PRFBlockedBy>
+  <PRFDroneStationLiftLockdownAllDesc>Reativa todas as estações de drones no mapa.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationUnrestricted>Sem restrições</PRFDroneStationUnrestricted>
+  <PRFItemsTabLabel_Empty>Nenhum item armazenado.</PRFItemsTabLabel_Empty>
+  <PRFSettingsTab>Configurações</PRFSettingsTab>
+  <PRFSlaughterhouseTab>Abate</PRFSlaughterhouseTab>
+  <PRF_CouldNotPlaceThing>Nenhum local válido para colocar {0}.</PRF_CouldNotPlaceThing>
+  <PRF_DescriptionUpdate_CanMine>Pode minerar:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_DropThing>Derrubar {0}</PRF_DropThing>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Configurações de saída:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Limite de produção:&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_MakeStockpileZoneLabel>Criar área de estoque</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>{0}% de chance de obter também:\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>Chance:</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>{0}% de chance de substituir por:\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_GrowZonePuller>A célula de entrada deve tocar uma zona de cultivo.</PRF_PlaceWorker_GrowZonePuller>
+  <PRF_PlaceWorker_ItemSlide_Denied>Não é possível instalar ao lado de outra calha de itens.</PRF_PlaceWorker_ItemSlide_Denied>
+  <PRF_PlaceWorker_NaturalWall_denied>Deve ser instalado em rocha natural ou alisada.</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_RecipeTab_Button_Abort>({0}) Interromper</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>Cancelar</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Learn>Aprender</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>Mostrar receitas disponíveis</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Mostrar receitas na fila</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Mostrar receitas salvas</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>Banco de receitas</PRF_RecipeTab_TabName>
+  <PRF_SettingsITab_TipSignal_RotInputRange>Girar a área de entrada no sentido horário</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_SettingsTab_RangeType_CircleRange>Círculo</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>Retângulo à frente</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>Alterar formato da área</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_RectRange>Quadrado centralizado</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_Toggle_ForbidOnPlacement>Alternar a proibição ao colocar</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>Define se os itens serão proibidos depois de colocados.</PRF_Toggle_ForbidOnPlacementDesc>
 </LanguageData>

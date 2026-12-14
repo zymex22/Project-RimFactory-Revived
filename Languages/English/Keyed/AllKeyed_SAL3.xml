@@ -42,4 +42,5 @@
 
   <!--Mod settings-->
   <ProjectRimFactoryModName>Project RimFactory</ProjectRimFactoryModName>
+  <SmartHopper_PickupFromGround>Pickup from ground</SmartHopper_PickupFromGround>
 </LanguageData>

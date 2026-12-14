@@ -27,7 +27,7 @@
   <PRF.Settings.StorageMessage>Storage Settings</PRF.Settings.StorageMessage>
 
   <PRF.Settings.TurnOffHelpButton.Label>Disable "Help" button</PRF.Settings.TurnOffHelpButton.Label>
-  <PRF.Settings.TurnOffHelpButton.Desc>Disabling this will remove the "Help" button that appears along the bottom when you have a PRF machine selected.</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffHelpButton.Desc>Enable this to hide the Help button in the command bar of PRF machines.</PRF.Settings.TurnOffHelpButton.Desc>
 
   <PRF.Settings.TurnOffPulseGlowerEffect.Label>Enable pulse glower effect</PRF.Settings.TurnOffPulseGlowerEffect.Label>
   <PRF.Settings.TurnOffPulseGlowerEffect.Desc>Enable pulse glower effect</PRF.Settings.TurnOffPulseGlowerEffect.Desc>
@@ -42,10 +42,10 @@
   <PRF.Settings.TurnOffDoEffect.Desc>Disables sounds and drawings of things like animated food particles over machines while working.</PRF.Settings.TurnOffDoEffect.Desc>
 
   <PRF.Settings.TurnOffStorageDefault.Label>Disable default storage settings</PRF.Settings.TurnOffStorageDefault.Label>
-  <PRF.Settings.TurnOffStorageDefault.Desc>If disabled, crates and other storage items will allow any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffStorageDefault.Desc>Enable this to let crates and other storage buildings accept any item by default.</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>Disable loss of items on DSU deconstruction</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>When deconstructed manually, any items in the DSU are lost. Turning off this setting will cause them to be returned normally.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Keep items when deconstructing the DSU</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Enable this to drop the stored items when you manually deconstruct the digital storage unit.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>Override DSU storage limit</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Check this to enable the override slider on the right.</PRF.Settings.DsuLimit.Desc>
@@ -68,4 +68,6 @@
   <PRF.Settings.TurnOffCoalGen.Label>Disable natural coal generation</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Disable natural coal generation.</PRF.Settings.TurnOffCoalGen.Desc>
 
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Include cold storage in the colony wealth calculation</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Enable to include items kept in cold storage when the game calculates colony wealth.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 </LanguageData>

@@ -34,11 +34,11 @@
   
   <!-- LimitationTab -->
   <PRF.AutoMachineTool.ProductLimitation.TabName>设置</PRF.AutoMachineTool.ProductLimitation.TabName>
-  <PRF.AutoMachineTool.ProductLimitation.Description>当产品和项目的数量超过限制值时，处理将停止。 您可以指定区域。 请检查是否可以将其放在该区域中。</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.ProductLimitation.Description>产品数量达到上限时停止加工。可以选择统计区域。请确认产物能放进该区域。</PRF.AutoMachineTool.ProductLimitation.Description>
   <PRF.AutoMachineTool.ProductLimitation.ValueLabel>极限值</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>激活限制</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>堆叠数量</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.EntierMap>无区域 - 不工作</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.EntierMap>不限区域（整张地图）</PRF.AutoMachineTool.EntierMap>
   <PRF.AutoMachineTool.CountZone>存放区域?</PRF.AutoMachineTool.CountZone>
   
   <!-- Slaughterhouse SettingTab -->
@@ -81,4 +81,27 @@
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(断开的)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
   <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>从中选择副本</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
   
+  <PRF.AutoMachineTool.None>不限性别</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>自动设备必须朝向工作台，并放在操作位置。</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>正在放置{0}。</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>产品或物品的数量达到上限时停止加工。可以指定统计区域，请确认产物能放进该区域。</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>按物品堆叠数计数，不按物品总数计数。</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>选择统计区域。选择“不限区域”会统计整张地图上的物品。</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>设置物品或堆叠的数量上限。</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} 瓦]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>总功耗：\n基础功耗 [{0}] + 工作速度 [{1}] + 工作范围 [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} 格</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>当前工作半径：{0} 格</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>当前工作速度：{0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} 瓦</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.Conveyor.IsAtEndOfLine>传送带末端</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>停留传送带</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>当此传送带位于末端或向组装机供料时，启用此项可将物品留在带上，直到被取走。关闭后，物品会送往下一段传送带；若没有后续传送带且地面有空位，则放到地上。</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>分流器至少需要一个启用的输出端！</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.NeedToTurnOnPuller>提取器在开启前不会工作。</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.takeSingleItemsDesc>启用后，每次只提取一个物品。关闭后，每次提取整堆物品。每台提取器可单独设置。</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>每次提取一个物品</PRF.Puller.takeSingleItemsHmm>
+  <PRF_DropFromConveyorDesc>将传送带上的物品卸到传送带以外的地面上。此功能也适用于地下传送带，以便取出卡住的物品。</PRF_DropFromConveyorDesc>
 </LanguageData>

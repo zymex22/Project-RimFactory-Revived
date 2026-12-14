@@ -33,5 +33,17 @@
   <!--Mod settings-->
   <ProjectRimFactoryModName>邊緣工廠</ProjectRimFactoryModName>
 
+  <AssemblerNoBills>等待指令</AssemblerNoBills>
+  <PRF.SmartHopper.ITab.AllowBelt>輸送帶</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowForbidden>允許撿取被禁用的物品</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowGround>地面</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>儲存區</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>儲存設施</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.Description>撿取設定：</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.Name>撿取</PRF.SmartHopper.ITab.Name>
+  <PRF_CantCreateStockpile>無法建立儲存區（沒有空格）。</PRF_CantCreateStockpile>
+  <PRF_OutputBufferWarning>輸出暫存區已滿</PRF_OutputBufferWarning>
+  <SwitchedOff>已關閉</SwitchedOff>
+  <SmartHopper_PickupFromGround>從地面撿取</SmartHopper_PickupFromGround>
 </LanguageData>
 

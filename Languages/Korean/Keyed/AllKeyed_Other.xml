@@ -6,10 +6,10 @@
 
   <PRF_SettingsITab_TipSignal_RotInputRange>Rotate the Input Range Clockwise</PRF_SettingsITab_TipSignal_RotInputRange>
   <PRF_DropThing>{0} 바닥에 내려놓기</PRF_DropThing>
-  <PRF_CouldNotPlaceThing>No valid place found to place {0}.</PRF_CouldNotPlaceThing>
-  <PRFBlockedBy>Blocked by {0}</PRFBlockedBy>  <!-- Cannot be placed b/c of, etc -->
+  <PRF_CouldNotPlaceThing>{0}을(를) 놓을 자리가 없습니다.</PRF_CouldNotPlaceThing>
+  <PRFBlockedBy>막고 있는 대상: {0}</PRFBlockedBy>  <!-- Cannot be placed b/c of, etc -->
   <!-- Some languages are RtoL, and might want "(default) {0}" -->
-  <PRF_Default_Tag>{0} (default)</PRF_Default_Tag>
+  <PRF_Default_Tag>{0} (기본값)</PRF_Default_Tag>
   <PRF_TotalStacksNum>저장된 물품: {0}개 품목</PRF_TotalStacksNum>
   <PRFItemsTab>아이템</PRFItemsTab>
   <PRFSettingsTab>설정</PRFSettingsTab>
@@ -18,14 +18,14 @@
   <PRF.Common.ObeysStorageFilters>저장구역 필터 적용</PRF.Common.ObeysStorageFilters>
   <PRF.Common.ObeysStorageFiltersDesc>저장구역으로 물건을 옮길 때 행동 양식을 설정합니다.\n\n체크하면 저장구역의 필터 설정에 따라 물건을 옮길지, 또는 멈출지 여부를 판단합니다.\n해제하면 저장구역의 필터 설정은 신경쓰지 않고 물건을 마구잡이로 넘겨버립니다.</PRF.Common.ObeysStorageFiltersDesc>
   <PRFStorageBuildingGainsName>이제 이 저장소를 {0}라고 부릅니다.</PRFStorageBuildingGainsName>
-  <PRFItemsTabLabel>{0} stacks total, showing {1} result(s)</PRFItemsTabLabel>
+  <PRFItemsTabLabel>총 {0}더미, 검색 결과 {1}개</PRFItemsTabLabel>
   <PRFItemsTabLabel_Crate>저장된 품목 : {0}/{1} ({2}개 품목 표시 중)</PRFItemsTabLabel_Crate>
   <PRFItemsTabLabel_Empty>저장된 물품이 없습니다.</PRFItemsTabLabel_Empty>
   <PRFRenameMassStorageUnitLabel>저장구역 이름 변경</PRFRenameMassStorageUnitLabel>
   <PRFRenameMassStorageUnitDesc>저장구역으로써 참조되는 이름을 바꿉니다.</PRFRenameMassStorageUnitDesc>
-  <PRFMassStorageUIThingLabel>{0} stacks</PRFMassStorageUIThingLabel>
-  <PRFCrateUIThingLabel>{0}/{1} stacks</PRFCrateUIThingLabel>
-  <PRFMassStorageRightClickSelectPawn>Select colonist...</PRFMassStorageRightClickSelectPawn>
+  <PRFMassStorageUIThingLabel>{0}더미</PRFMassStorageUIThingLabel>
+  <PRFCrateUIThingLabel>{0}/{1}더미</PRFCrateUIThingLabel>
+  <PRFMassStorageRightClickSelectPawn>정착민 선택…</PRFMassStorageRightClickSelectPawn>
   <PRFReorganize>재정렬</PRFReorganize>
   <PRFIOOutputSettings>출력 수량 설정</PRFIOOutputSettings>
   <PRFReorganize_Desc>입출력 포트를 다시 등록하고, 저장된 물품 목록을 정리합니다.</PRFReorganize_Desc>
@@ -56,7 +56,7 @@
   <AtomicReconstructionTab_Progress>Progress:</AtomicReconstructionTab_Progress>
   <AtomicReconstructionTab_Speed>Speed multiplier: {0} (EMC consumption modifier: {1}x)</AtomicReconstructionTab_Speed>
 
-  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\Congratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all these EMC?</PRF_ArchoCipher_BankOverflow>
+  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\nCongratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all these EMC?</PRF_ArchoCipher_BankOverflow>
 
   <PRF_SettingsTab_RangeType_Label>작동 범위 설정</PRF_SettingsTab_RangeType_Label>
   <PRF_SettingsTab_RangeType_CircleRange>주변 원형 구역</PRF_SettingsTab_RangeType_CircleRange>
@@ -99,7 +99,7 @@
   <ITab_DroneStation_Sleeptimes>드론 스테이션 휴면 시간 (빨간색)</ITab_DroneStation_Sleeptimes>
   <ITab_DroneStation_SetTargetFuel>유지할 드론 대수</ITab_DroneStation_SetTargetFuel>
 
-  <PRFOutputItems>Output item</PRFOutputItems>
+  <PRFOutputItems>물품 내보내기</PRFOutputItems>
   <PRFPawnAccessLabel>정착민 접근 허용</PRFPawnAccessLabel>
   <PRFPawnAccessDesc>정착민이 이 저장소의 물품을 스스로 가져갈 수 있도록 허용합니다.</PRFPawnAccessDesc>
   <!--Lamp colors-->
@@ -109,9 +109,30 @@
   <PRF_Red>빨간색</PRF_Red>
   <PRF_Blue>파란색</PRF_Blue>
   <PRF_Green>초록색</PRF_Green>
-  <PRF_Cyan>cyan</PRF_Cyan>
+  <PRF_Cyan>청록색</PRF_Cyan>
   <PRF_Yellow>노란색</PRF_Yellow>
   <PRF_Magenta>자홍색</PRF_Magenta>
   <PRF_None>없음</PRF_None>
 
+  <IOPort_Maximum>현재 최댓값: {0}</IOPort_Maximum>
+  <IOPort_Minimum>현재 최솟값: {0}</IOPort_Minimum>
+  <PRFDroneStationUnrestricted>제한 없음</PRFDroneStationUnrestricted>
+  <PRFSlaughterhouseTab>도축</PRFSlaughterhouseTab>
+  <PRF_DescriptionUpdate_CanMine>채굴 가능:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;출력 설정:&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;가공 한도:&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_MakeStockpileZoneLabel>비축 구역 만들기</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>{0}% 확률로 추가 생산:\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>확률:</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>{0}% 확률로 다음 품목으로 대체:\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_ItemSlide_Denied>다른 투입구 바로 옆에는 설치할 수 없습니다.</PRF_PlaceWorker_ItemSlide_Denied>
+  <PRF_RecipeTab_Button_Abort>({0}) 중단</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>취소</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Learn>학습</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>학습 가능한 제작법 표시</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>대기 중인 제작법 표시</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>저장된 제작법 표시</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>DB</PRF_RecipeTab_TabName>
+  <PRF_Toggle_ForbidOnPlacement>배치 후 사용 금지 전환</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>물품을 놓은 뒤 사용을 금지할지 전환합니다.</PRF_Toggle_ForbidOnPlacementDesc>
 </LanguageData>

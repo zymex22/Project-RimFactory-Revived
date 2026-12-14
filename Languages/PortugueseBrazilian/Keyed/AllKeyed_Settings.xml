@@ -4,7 +4,7 @@
   <PRF.Settings.RequireReboot>As alterações requerem reinicialização para aplicar a configuração.</PRF.Settings.RequireReboot>
   <PRF.Settings.Select>Selecione</PRF.Settings.Select>
   <PRF.Settings.TopMessage><![CDATA[<size=20>All setting changes <b><i><color=red>require a restart</color></i></b></size>]]></PRF.Settings.TopMessage>
-  <PRF.Settings.restartMessage>Todas as alterações realizarão uma reinicialização rw ao pressionar fechar. \ nTambém observe que o atm. O mod Startup Impact travará o jogo se QUALQUER configuração de mod aqui for alterada.</PRF.Settings.restartMessage>
+  <PRF.Settings.restartMessage>Todas as alterações realizarão uma reinicialização rw ao pressionar fechar. \nTambém observe que o atm. O mod Startup Impact travará o jogo se QUALQUER configuração de mod aqui for alterada.</PRF.Settings.restartMessage>
   <PRF.Settings.AssemblerMessage>Configurações do Assembler</PRF.Settings.AssemblerMessage>
   <PRF.Settings.OtherMessage>Outros ajustes</PRF.Settings.OtherMessage>
   <PRF.Settings.StorageMessage>Configurações de armazenamento</PRF.Settings.StorageMessage>
@@ -27,8 +27,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>Desative as configurações de armazenamento padrão</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>Desative as configurações de armazenamento padrão</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>Desligue a função de destruição de item do DSU (unidade de armazenamento digital)</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>Desligue a função de destruição de item do DSU (unidade de armazenamento digital)</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Preservar itens ao desmontar a UAD</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Ative para que os itens armazenados caiam no chão ao desmontar manualmente a unidade de armazenamento digital.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>Definir limite de armazenamento DSU</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>Definir limite de armazenamento DSU</PRF.Settings.DsuLimit.Desc>
@@ -51,4 +51,19 @@
   <PRF.Settings.TurnOffCoalGen.Label>Desligue a geração de carvão natural (e carvão quando eu descobrir isso)</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Desligue a geração de carvão natural (e carvão quando eu descobrir isso)</PRF.Settings.TurnOffCoalGen.Desc>
 
+  <PRF.Common.ForbidOnPlacingDefault>Proibir itens ao colocar</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>Ao ativar, a máquina proíbe seus produtos automaticamente ao colocá-los.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF_Settings_C_Lite_Header>Alternar modo leve do PRF</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>Modo leve do PRF</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>O modo leve do PRF desativa as máquinas de produção e mantém os dispositivos de logística e armazenamento.\n\nÚtil para quem usa outro mod de automação, como VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>Patches</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>Ativar patch de acesso das portas avançadas de E/S</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Ao ativar este patch, os peões podem acessar o conteúdo da unidade de armazenamento digital por portas avançadas de E/S, mesmo com o caminho para a unidade bloqueado.\n\nO patch vem desativado e pode causar quedas momentâneas de desempenho.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Usar busca aproximada na lista de itens armazenados</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Ativa a busca aproximada na lista de itens armazenados. Quando desativada, a busca exige correspondências exatas.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>Opções gerais</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Instalar cabos automaticamente com esteiras</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Instala um cabo automaticamente ao construir uma esteira.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Incluir armazenamento de arquivo na riqueza da colônia</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Ative para incluir os itens guardados nas unidades de arquivo no cálculo da riqueza da colônia.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 </LanguageData>

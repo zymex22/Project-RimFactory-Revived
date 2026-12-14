@@ -64,10 +64,10 @@
   <PRF.AutoMachineTool.ProductLimitation.ValueLabel>Limit value</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
   <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>Set the maximum number of items/stacks </PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>Activate limit</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
-  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Processing stops when the number of products and items exceeds the limit value. You can specify the zone. please check if it can be placed in that zone.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>Processing stops when the count reaches the limit. You can select an area for the count. Make sure output can be placed there.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>Count stacks</PRF.AutoMachineTool.ProductLimitation.CountStacks>
   <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>Count item stacks instead of the total amount of the given item</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
-  <PRF.AutoMachineTool.EntierMap>No zone - DO FOREVER</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.EntierMap>No zone (entire map)</PRF.AutoMachineTool.EntierMap>
   <PRF.AutoMachineTool.CountZone>For what zone?</PRF.AutoMachineTool.CountZone>
   <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>Select the area in which to count. Selecting "No zone" will count all items</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
 
@@ -120,7 +120,8 @@
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>low</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
   <!-- FilterTab(BeltConveyor) -->
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filter</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the filter for items in the output direction. direction</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the item filter for this output direction.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
   <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.ProductLimitation.Description>Processing stops when the count reaches the limit. You can select an area for the count. Make sure output can be placed there.</PRF.AutoMachineTool.ProductLimitation.Description>
 </LanguageData>

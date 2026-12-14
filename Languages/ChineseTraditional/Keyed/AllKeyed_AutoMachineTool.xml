@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.AutoMachineTool.Adult>成年</PRF.AutoMachineTool.Adult>
+  <PRF.AutoMachineTool.AutoMiner.MineOre>正在開採{0}</PRF.AutoMachineTool.AutoMiner.MineOre>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>高</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>低</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>一般</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>
+  <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>很高</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>選擇複製來源</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>設定輸出方向上的物品篩選條件。</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>篩選</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.CountZone>選擇區域</PRF.AutoMachineTool.CountZone>
+  <PRF.AutoMachineTool.EntierMap>不限區域（整張地圖）</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.Female>雌性</PRF.AutoMachineTool.Female>
+  <PRF.AutoMachineTool.Male>雄性</PRF.AutoMachineTool.Male>
+  <PRF.AutoMachineTool.MustInWall>必須安裝在牆內。</PRF.AutoMachineTool.MustInWall>
+  <PRF.AutoMachineTool.None>不限性別</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.PlaceNotAllowed>自動設備必須面向工作台，並放在操作位置。</PRF.AutoMachineTool.PlaceNotAllowed>
+  <PRF.AutoMachineTool.PlacingSingle>正在放置{0}。</PRF.AutoMachineTool.PlacingSingle>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>啟用上限</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>產物或物品的數量達到上限時停止加工。可指定統計區域，請確認產物能放進該區域。</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacks>按堆疊計數</PRF.AutoMachineTool.ProductLimitation.CountStacks>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>按物品堆疊數計算，不按物品總數計算。</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>選擇統計區域。選擇「不限區域」會統計整張地圖上的物品。</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabel>上限</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>設定物品或堆疊的數量上限。</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.AutoMachineTool.Puller.SwitchActiveDesc>開啟或關閉提取。</PRF.AutoMachineTool.Puller.SwitchActiveDesc>
+  <PRF.AutoMachineTool.Puller.SwitchActiveLabel>切換提取</PRF.AutoMachineTool.Puller.SwitchActiveLabel>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>切換物品輸出的一側。</PRF.AutoMachineTool.Puller.SwitchOutputSideDesc>
+  <PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>切換輸出側</PRF.AutoMachineTool.Puller.SwitchOutputSideLabel>
+  <PRF.AutoMachineTool.RaceName>物種</PRF.AutoMachineTool.RaceName>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>是否宰殺與殖民者建立羈絆的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.BondsTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.Description>設定此機器可以宰殺哪些動物。</PRF.AutoMachineTool.Slaughterhouse.Setting.Description>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>是否允許這台機器宰殺動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.DoSlaughterTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>指定要留下的{0}{1}動物數量。</PRF.AutoMachineTool.Slaughterhouse.Setting.KeepCountTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>是否宰殺懷孕的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.PregnancyTip>
+  <PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>是否宰殺受過訓練的動物？</PRF.AutoMachineTool.Slaughterhouse.Setting.TrainedTip>
+  <PRF.AutoMachineTool.StatPlacing>正在放置。待放置：{0}。</PRF.AutoMachineTool.StatPlacing>
+  <PRF.AutoMachineTool.StatReady>就緒。</PRF.AutoMachineTool.StatReady>
+  <PRF.AutoMachineTool.StatWorking>運作中。[{0} / {1}（{2}%）]</PRF.AutoMachineTool.StatWorking>
+  <PRF.AutoMachineTool.StatWorkingNotParam>運作中。</PRF.AutoMachineTool.StatWorkingNotParam>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>+ {0} [{1}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Append>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>= [{0} 瓦]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_End>
+  <PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>總功耗：\n基礎功耗 [{0}] + 工作速度 [{1}] + 工作範圍 [{2}]</PRF.AutoMachineTool.SupplyPower.BreakDownLine_Start>
+  <PRF.AutoMachineTool.SupplyPower.CellsLabel>{0} 格</PRF.AutoMachineTool.SupplyPower.CellsLabel>
+  <PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>目前工作半徑：{0} 格</PRF.AutoMachineTool.SupplyPower.CurrentCellRadius>
+  <PRF.AutoMachineTool.SupplyPower.CurrentPercent>目前工作速度：{0}%</PRF.AutoMachineTool.SupplyPower.CurrentPercent>
+  <PRF.AutoMachineTool.SupplyPower.Description>增加功耗以提高工作速度。</PRF.AutoMachineTool.SupplyPower.Description>
+  <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>增加功耗以擴大工作範圍。</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
+  <PRF.AutoMachineTool.SupplyPower.PercentLabel>{0}%</PRF.AutoMachineTool.SupplyPower.PercentLabel>
+  <PRF.AutoMachineTool.SupplyPower.SunLampText>太陽燈（功耗：2000 瓦）</PRF.AutoMachineTool.SupplyPower.SunLampText>
+  <PRF.AutoMachineTool.SupplyPower.TabName>超頻</PRF.AutoMachineTool.SupplyPower.TabName>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>超頻功耗（範圍）：{0} 瓦</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>超頻功耗（速度）：{0} 瓦</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.wdLabel>{0} 瓦</PRF.AutoMachineTool.SupplyPower.wdLabel>
+  <PRF.AutoMachineTool.Young>幼年</PRF.AutoMachineTool.Young>
+  <PRF.Conveyor.IsAtEndOfLine>輸送帶末端</PRF.Conveyor.IsAtEndOfLine>
+  <PRF.Conveyor.IsEndOfLineSetting>滯留輸送帶</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>當此輸送帶位於末端或向組裝機供料時，啟用此項可將物品留在帶上，直到被取走。關閉後，物品會送往下一段輸送帶；若沒有後續輸送帶且地面有空位，則放到地上。</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>分流器至少需要一個啟用的輸出端！</PRF.Conveyor.Splitter.MustHaveActiveOutput>
+  <PRF.NeedToTurnOnPuller>提取器在開啟前不會運作。</PRF.NeedToTurnOnPuller>
+  <PRF.Puller.TakeForbiddenItems>提取被禁用的物品</PRF.Puller.TakeForbiddenItems>
+  <PRF.Puller.TakeForbiddenItemsDesc>啟用後，此提取器也會取走被禁用的物品，並自動解除取走物品的禁用狀態。每台提取器可分別設定。</PRF.Puller.TakeForbiddenItemsDesc>
+  <PRF.Puller.takeSingleItemsDesc>啟用後，每次只提取一個物品。關閉後，每次提取整疊物品。每台提取器可分別設定。</PRF.Puller.takeSingleItemsDesc>
+  <PRF.Puller.takeSingleItemsHmm>每次提取一個物品</PRF.Puller.takeSingleItemsHmm>
+  <PRF_DropFromConveyorDesc>將輸送帶上的物品卸到輸送帶以外的地面上。這個功能也適用於地下輸送帶，方便取出卡住的物品。</PRF_DropFromConveyorDesc>
+  <PRF.AutoMachineTool.ProductLimitation.Description>產物數量達到上限時停止加工。可以選擇統計區域。請確認產物能放入該區域。</PRF.AutoMachineTool.ProductLimitation.Description>
+</LanguageData>

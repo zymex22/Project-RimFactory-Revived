@@ -80,4 +80,51 @@
   <PRF_Cyan>青色</PRF_Cyan>
   <PRF_Yellow>黄色</PRF_Yellow>
   <PRF_Magenta>品红</PRF_Magenta>
+  <IOPort_Maximum>当前上限：{0}</IOPort_Maximum>
+  <IOPort_Minimum>当前下限：{0}</IOPort_Minimum>
+  <ITab_DroneStation_HeaderLabel>无人机站设置</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_InfoLabel>为此无人机站启用或禁用工作</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_SetTargetFuel>无人机站燃料量</ITab_DroneStation_SetTargetFuel>
+  <ITab_DroneStation_Sleeptimes>无人机站休眠时段（红色）</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_averageskill>相关技能平均值：</ITab_DroneStation_averageskill>
+  <PRF.Common.ObeysStorageFilters>遵守储存筛选条件</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>启用后，机器向储存区输出时遵守其筛选条件，并等待有符合条件的空位。关闭后，即使储存区不接受某种产物，机器也会放进去。</PRF.Common.ObeysStorageFiltersDesc>
+  <PRF.Common.OutputToStockpile>可向整个储存区输出</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>允许机器在整个储存区中寻找空位，而非只输出到正前方的一格。适用于机械臂较长的机器、把矿渣送入大型储存区的提取器，以及堆放煤炭的传送带。向特别大的储存区放置物品时可能略有延迟。</PRF.Common.OutputToStockpileDesc>
+  <PRFBlockedBy>被{0}阻挡</PRFBlockedBy>
+  <PRFDroneStationLiftLockdownAll>重新启用所有站点</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>重新启用地图上的所有无人机站。</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationLockdownAll>封锁所有站点</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>召回无人机，并封锁地图上的所有无人机站。</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\n选择区域</PRFDroneStationSelectArea>
+  <PRFDroneStationUnrestricted>不受限制</PRFDroneStationUnrestricted>
+  <PRFItemsTabLabel_Empty>目前没有储存物品。</PRFItemsTabLabel_Empty>
+  <PRFSettingsTab>设置</PRFSettingsTab>
+  <PRFSlaughterhouseTab>屠宰</PRFSlaughterhouseTab>
+  <PRF_CouldNotPlaceThing>找不到可放置{0}的位置。</PRF_CouldNotPlaceThing>
+  <PRF_DescriptionUpdate_CanMine>可开采：\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_DropThing>卸下{0}</PRF_DropThing>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;输出设置：&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;加工上限：&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_MakeStockpileZoneLabel>创建储存区</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>有 {0}% 的概率额外产出：\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>概率：</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>有 {0}% 的概率替换为：\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_GrowZonePuller>输入格必须与种植区相邻。</PRF_PlaceWorker_GrowZonePuller>
+  <PRF_PlaceWorker_ItemSlide_Denied>不能紧邻另一个物品投料槽建造。</PRF_PlaceWorker_ItemSlide_Denied>
+  <PRF_PlaceWorker_NaturalWall_denied>必须安装在天然岩壁或磨平的岩壁中。</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_RecipeTab_Button_Abort>（{0}）中止</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>取消</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Learn>学习</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>显示可学习的配方</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>显示排队的配方</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>显示已保存的配方</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>数据库</PRF_RecipeTab_TabName>
+  <PRF_SettingsITab_TipSignal_RotInputRange>顺时针旋转输入范围</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_SettingsTab_RangeType_CircleRange>圆形</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>朝向前方的矩形</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>切换范围形状</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_RectRange>居中方形</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_Toggle_ForbidOnPlacement>切换放置时禁用</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>切换是否在放置产物后将其设为禁用。</PRF_Toggle_ForbidOnPlacementDesc>
 </LanguageData>

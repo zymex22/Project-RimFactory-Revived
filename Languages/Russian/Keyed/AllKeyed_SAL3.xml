@@ -31,4 +31,16 @@
   
   <!--Mod settings-->
   <ProjectRimFactoryModName>Проект RimFactory</ProjectRimFactoryModName>
+  <AssemblerNoBills>Ожидает указаний</AssemblerNoBills>
+  <PRF.SmartHopper.ITab.AllowBelt>Конвейеры</PRF.SmartHopper.ITab.AllowBelt>
+  <PRF.SmartHopper.ITab.AllowForbidden>Брать запрещённые предметы</PRF.SmartHopper.ITab.AllowForbidden>
+  <PRF.SmartHopper.ITab.AllowGround>Земля</PRF.SmartHopper.ITab.AllowGround>
+  <PRF.SmartHopper.ITab.AllowStockpile>Зоны хранения</PRF.SmartHopper.ITab.AllowStockpile>
+  <PRF.SmartHopper.ITab.AllowStorage>Хранилища</PRF.SmartHopper.ITab.AllowStorage>
+  <PRF.SmartHopper.ITab.Description>Настройки подбора:</PRF.SmartHopper.ITab.Description>
+  <PRF.SmartHopper.ITab.Name>Подбор</PRF.SmartHopper.ITab.Name>
+  <PRF_CantCreateStockpile>Нельзя создать зону хранения. Нет свободных клеток.</PRF_CantCreateStockpile>
+  <PRF_OutputBufferWarning>Буфер выгрузки заполнен</PRF_OutputBufferWarning>
+  <SwitchedOff>Выключено</SwitchedOff>
+  <SmartHopper_PickupFromGround>Подбирать с земли</SmartHopper_PickupFromGround>
 </LanguageData>

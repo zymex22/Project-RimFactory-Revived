@@ -41,7 +41,7 @@
   <AtomicReconstructionTab_Progress>Прогресс:</AtomicReconstructionTab_Progress>
   <AtomicReconstructionTab_Speed>Множитель скорости: {0} (модификатор потребления скрепки: {1} x)</AtomicReconstructionTab_Speed>
   
-  <PRF_ArchoCipher_BankOverflow>ИИ-чип от вашего дубликатора скрепок отправил вам сообщение:\n\Поздравляем! Вы достигли максимального баланса скрепки в вашем дубликаторе. Реальный вопрос: что вы собираетесь делать со всеми этими скрепками?</PRF_ArchoCipher_BankOverflow>
+  <PRF_ArchoCipher_BankOverflow>ИИ-чип от вашего дубликатора скрепок отправил вам сообщение:\n\nПоздравляем! Вы достигли максимального баланса скрепки в вашем дубликаторе. Реальный вопрос: что вы собираетесь делать со всеми этими скрепками?</PRF_ArchoCipher_BankOverflow>
   
   <PRF_TimeLeftToDisintegrate>Время, оставшееся до дезинтеграции: {0}</PRF_TimeLeftToDisintegrate>
   <PRF_DisintegrationMessage>{0} распалась.</PRF_DisintegrationMessage>
@@ -64,4 +64,56 @@
   <PRFDroneName>Дрон</PRFDroneName>
   <PRFDroneStationLockdown>Заблокировать</PRFDroneStationLockdown>
   <PRFDroneStationLockdownDesc>Созвать всех ахтивных дронов и отключить станцию дронов.</PRFDroneStationLockdownDesc>
+  <IOPort_Maximum>Текущий максимум: {0}</IOPort_Maximum>
+  <IOPort_Minimum>Текущий минимум: {0}</IOPort_Minimum>
+  <ITab_DroneStation_HeaderLabel>Настройки станции дронов</ITab_DroneStation_HeaderLabel>
+  <ITab_DroneStation_InfoLabel>Разрешите или запретите виды работ для этой станции</ITab_DroneStation_InfoLabel>
+  <ITab_DroneStation_SetTargetFuel>Уровень топлива на станции дронов</ITab_DroneStation_SetTargetFuel>
+  <ITab_DroneStation_Sleeptimes>Время сна дронов отмечено красным</ITab_DroneStation_Sleeptimes>
+  <ITab_DroneStation_averageskill>Средний уровень нужных навыков:</ITab_DroneStation_averageskill>
+  <PRF.Common.ObeysStorageFilters>Соблюдать фильтры хранения</PRF.Common.ObeysStorageFilters>
+  <PRF.Common.ObeysStorageFiltersDesc>Если включено, машина учитывает фильтр зоны хранения и удерживает продукцию, пока в зоне не появится подходящее место. Если выключено, машина выгружает предметы в зону независимо от её фильтра.</PRF.Common.ObeysStorageFiltersDesc>
+  <PRF.Common.OutputToStockpile>Выгружать по всей зоне хранения</PRF.Common.OutputToStockpile>
+  <PRF.Common.OutputToStockpileDesc>Машина может выгружать в любую клетку зоны хранения, а не только в клетку перед собой. Это пригодится для длинных манипуляторов, подачи шлака с помощью извлекателя и выгрузки угля с конвейера. В очень больших зонах размещение предметов может немного замедлиться.</PRF.Common.OutputToStockpileDesc>
+  <PRFBlockedBy>Перекрыто: {0}</PRFBlockedBy>
+  <PRFDroneStationLiftLockdownAll>Снова включить все станции</PRFDroneStationLiftLockdownAll>
+  <PRFDroneStationLiftLockdownAllDesc>Снова включить все станции дронов на карте.</PRFDroneStationLiftLockdownAllDesc>
+  <PRFDroneStationLockdownAll>Заблокировать все станции</PRFDroneStationLockdownAll>
+  <PRFDroneStationLockdownAllDesc>Отозвать дронов и заблокировать все станции дронов на карте.</PRFDroneStationLockdownAllDesc>
+  <PRFDroneStationSelectArea>{0}\nВыбрать зону</PRFDroneStationSelectArea>
+  <PRFDroneStationUnrestricted>Без ограничений</PRFDroneStationUnrestricted>
+  <PRFItemsTabLabel_Empty>Сейчас здесь ничего не хранится.</PRFItemsTabLabel_Empty>
+  <PRFPawnAccessDesc>Доступ для поселенцев</PRFPawnAccessDesc>
+  <PRFPawnAccessLabel>Доступ для поселенцев</PRFPawnAccessLabel>
+  <PRFSettingsTab>Настройки</PRFSettingsTab>
+  <PRFSlaughterhouseTab>Забой</PRFSlaughterhouseTab>
+  <PRF_ChangeColorGizmo>Цвет ({0})</PRF_ChangeColorGizmo>
+  <PRF_CouldNotPlaceThing>Не удалось найти место для {0}.</PRF_CouldNotPlaceThing>
+  <PRF_DescriptionUpdate_CanMine>Можно добывать:\n</PRF_DescriptionUpdate_CanMine>
+  <PRF_DropThing>Выгрузить: {0}</PRF_DropThing>
+  <PRF_ITab_ProductionSettings_OutputSettings_Header>&lt;b&gt;Настройки выгрузки&lt;/b&gt;</PRF_ITab_ProductionSettings_OutputSettings_Header>
+  <PRF_ITab_ProductionSettings_ProductLimitation_Header>&lt;b&gt;Лимит производства&lt;/b&gt;</PRF_ITab_ProductionSettings_ProductLimitation_Header>
+  <PRF_Magenta>пурпурный</PRF_Magenta>
+  <PRF_MakeStockpileZoneLabel>Создать зону хранения</PRF_MakeStockpileZoneLabel>
+  <PRF_ModifyProduct_AdditionalChance>Вероятность получить дополнительно ({0}%):\n</PRF_ModifyProduct_AdditionalChance>
+  <PRF_ModifyProduct_Percent>Вероятность:</PRF_ModifyProduct_Percent>
+  <PRF_ModifyProduct_ReplaceChance>Вероятность замены ({0}%):\n</PRF_ModifyProduct_ReplaceChance>
+  <PRF_PlaceWorker_GrowZonePuller>Клетка приёма должна примыкать к зоне выращивания.</PRF_PlaceWorker_GrowZonePuller>
+  <PRF_PlaceWorker_ItemSlide_Denied>Нельзя ставить вплотную к другому загрузочному лотку.</PRF_PlaceWorker_ItemSlide_Denied>
+  <PRF_PlaceWorker_NaturalWall_denied>Устанавливается в естественную или сглаженную скальную стену.</PRF_PlaceWorker_NaturalWall_denied>
+  <PRF_RecipeTab_Button_Abort>({0}) Прервать</PRF_RecipeTab_Button_Abort>
+  <PRF_RecipeTab_Button_Cancel>Отменить</PRF_RecipeTab_Button_Cancel>
+  <PRF_RecipeTab_Button_Learn>Изучить</PRF_RecipeTab_Button_Learn>
+  <PRF_RecipeTab_FilterLearnable>Показывать доступные для изучения</PRF_RecipeTab_FilterLearnable>
+  <PRF_RecipeTab_FilterQueue>Показывать очередь</PRF_RecipeTab_FilterQueue>
+  <PRF_RecipeTab_FilterSaved>Показывать сохранённые</PRF_RecipeTab_FilterSaved>
+  <PRF_RecipeTab_TabName>База рецептов</PRF_RecipeTab_TabName>
+  <PRF_SettingsITab_TipSignal_RotInputRange>Повернуть область приёма по часовой стрелке</PRF_SettingsITab_TipSignal_RotInputRange>
+  <PRF_SettingsTab_RangeType_CircleRange>Круг</PRF_SettingsTab_RangeType_CircleRange>
+  <PRF_SettingsTab_RangeType_FacingRectRange>Прямоугольник перед машиной</PRF_SettingsTab_RangeType_FacingRectRange>
+  <PRF_SettingsTab_RangeType_Label>Изменить форму области</PRF_SettingsTab_RangeType_Label>
+  <PRF_SettingsTab_RangeType_RectRange>Квадрат с центром на машине</PRF_SettingsTab_RangeType_RectRange>
+  <PRF_Toggle_ForbidOnPlacement>Переключить запрет при выгрузке</PRF_Toggle_ForbidOnPlacement>
+  <PRF_Toggle_ForbidOnPlacementDesc>Включить или отключить запрет на использование предметов после выгрузки.</PRF_Toggle_ForbidOnPlacementDesc>
+  <PRF_Warm_White>тёплый белый</PRF_Warm_White>
 </LanguageData>

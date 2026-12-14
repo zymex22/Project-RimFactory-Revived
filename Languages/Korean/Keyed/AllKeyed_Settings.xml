@@ -2,7 +2,7 @@
 <LanguageData>
 
   <PRF.Settings.RequireReboot><![CDATA[<size=16><b><color=red>확인 버튼을 누를 경우 게임이 즉시 재시작됩니다.</color></b></size>]]></PRF.Settings.RequireReboot>
-  <PRF.Settings.Select>Select</PRF.Settings.Select>
+  <PRF.Settings.Select>선택</PRF.Settings.Select>
   <PRF.Settings.TopMessage><![CDATA[<size=20>모든 변경사항은 <b><i><color=red>게임을 재시작해야 적용됩니다.</color></i></b></size>]]></PRF.Settings.TopMessage>
   <PRF.Settings.restartMessage>설정을 변경하고 확인 버튼을 누를 경우 게임이 즉시 재시작됩니다.\n이 때 Startup Impact 모드와 충돌이 있을 수 있으니 참고해주세요.</PRF.Settings.restartMessage>
   <PRF.Settings.AssemblerMessage>조립기 설정</PRF.Settings.AssemblerMessage>
@@ -27,8 +27,8 @@
   <PRF.Settings.TurnOffStorageDefault.Label>기본 저장소 설정 무시</PRF.Settings.TurnOffStorageDefault.Label>
   <PRF.Settings.TurnOffStorageDefault.Desc>기본 저장소 설정 무시</PRF.Settings.TurnOffStorageDefault.Desc>
 
-  <PRF.Settings.TurnOffDsuDestroy.Label>디지털 스토리지 유닛의 아이템 파괴 기능 제거</PRF.Settings.TurnOffDsuDestroy.Label>
-  <PRF.Settings.TurnOffDsuDestroy.Desc>디지털 스토리지 유닛의 아이템 파괴 기능 제거</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>디지털 스토리지 유닛 해체 시 물품 보존</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>활성화하면 디지털 스토리지 유닛을 직접 해체할 때 보관된 물품이 바닥에 떨어집니다.</PRF.Settings.TurnOffDsuDestroy.Desc>
 
   <PRF.Settings.DsuLimit.Label>디지털 스토리지 유닛 최대 용량</PRF.Settings.DsuLimit.Label>
   <PRF.Settings.DsuLimit.Desc>디지털 스토리지 유닛 최대 용량</PRF.Settings.DsuLimit.Desc>
@@ -51,4 +51,19 @@
   <PRF.Settings.TurnOffCoalGen.Label>Turn off Natural coal generation(and coal when i figure that out)</PRF.Settings.TurnOffCoalGen.Label>
   <PRF.Settings.TurnOffCoalGen.Desc>Turn off Natural coal generation(and coal when i figure that out)</PRF.Settings.TurnOffCoalGen.Desc>
 
+  <PRF.Common.ForbidOnPlacingDefault>배치할 때 사용 금지</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>활성화하면 기계가 생산품을 놓을 때 자동으로 사용을 금지합니다.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF_Settings_C_Lite_Header>PRF 라이트 모드 전환</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>PRF 라이트 모드</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>PRF 라이트 모드를 켜면 생산 기계가 비활성화되며 물류 및 보관 장치는 그대로 사용할 수 있습니다.\n\nVEF: Mechanoids 같은 다른 자동화 모드와 함께 쓰려는 경우에 적합합니다.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>패치</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>고급 입출력 포트의 접근성 패치</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>이 패치를 켜면 디지털 저장 장치로 가는 길이 막혀 있어도 정착민이 고급 입출력 포트에서 물품을 꺼낼 수 있습니다.\n\n이 패치는 기본적으로 꺼져 있으며, 경우에 따라 순간적인 성능 저하가 생길 수 있습니다.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>보관 물품 목록에서 퍼지 검색 사용</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>보관 물품 목록에서 유사한 이름도 검색합니다. 끄면 정확히 일치하는 항목만 찾습니다.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>일반 설정</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>컨베이어 벨트에 전선 자동 설치</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>컨베이어 벨트를 지을 때 전선도 자동으로 설치합니다.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>아카이브 저장 물품을 정착지 자산에 포함</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>활성화하면 아카이브 저장 장치에 보관한 물품을 정착지 자산 계산에 포함합니다.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
 </LanguageData>

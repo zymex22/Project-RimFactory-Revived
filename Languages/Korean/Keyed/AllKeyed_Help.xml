@@ -61,7 +61,7 @@ Section 1.1 - Physical properties
   <PRF_SteelCrate_I_HelpText>Tiny Steel crate usefull for tight spaces</PRF_SteelCrate_I_HelpText>
   <PRF_SteelCrate_II_HelpText>To output to crates and cargo platforms with the "Industrial Rollers" mod, remember to use a roller pusher at the end.</PRF_SteelCrate_II_HelpText>
 
-  <PRF_DigitalStorageUnit_I_HelpText>The Industrial Storage unit (DSU) functions like any other storage building, but all items put inside are moved to the middle cell, allowing for virtually infinite storage capacity. There’s a limit set in mod setting, if set too high it might lag.\n\nTo prevent considerable lag in heavily used cargo platforms, the item readout in the "Items" tab only displays the first 500 items. You can, however, search for the item you want using the search bar.\n\nNOTE: To output to crates and cargo platforms with the "Industrial Rollers" mod, remember to use a roller pusher at the end.\nTo set direct DSU output right-click the desired output item in the DSU item list to have it move to the DSU output cell. \nYou can also right click and select a pawn and force wear to equip items from storage\n\n Pawn acces button forbid pawn to go directly into DSU and only use I/O</PRF_DigitalStorageUnit_I_HelpText>
+  <PRF_DigitalStorageUnit_I_HelpText>디지털 스토리지 유닛(DSU)은 보관 물품을 중앙 칸에 모읍니다. 기본 용량은 768더미이며 모드 설정에서 조정할 수 있습니다.\n\n물품 탭의 검색창에서 보관한 물품을 찾을 수 있습니다. 물품을 우클릭하면 가능한 작업이 표시됩니다. 정착민 접근 버튼으로 물품을 직접 다룰 수 있는지, 입출력 포트를 사용해야 하는지 설정합니다.</PRF_DigitalStorageUnit_I_HelpText>
   <PRF_IOPort_I_HelpText>To configure the storage unit I/O port, set the mode (input or output), and the unit you want to connect to. If you choose output, remember to also select the item that you want to pull.\nYou can use right click on storage tab to directly output that item/stack eq. a weapon, into selected I/O port.</PRF_IOPort_I_HelpText>
 
   <PRF_IOPort_IFridge_HelpText>This works like I/O port \n IT have a strange behavior with RimFridge comp i need to look at, if not working try set cargo platform again and swap in/out and make sure settings are ok, it should work with some fiddeling. (looking for a fix)</PRF_IOPort_IFridge_HelpText>
@@ -96,7 +96,7 @@ Section 1.1 - Physical properties
   <PRF_OldTypeCultivator_I_HelpText>The cultivator operates automatically if it is given power. It will sow and harvest crops in growing zones and output them into a nearby cell. If you also have the mod SeedsPlease installed, the cultivator requires seeds to be placed next to it for sowing to work.</PRF_OldTypeCultivator_I_HelpText>
   <PRF_OldTypeCultivator_Sun_HelpText>The cultivator operates automatically if it is given power. It will sow and harvest crops in growing zones and output them into a nearby cell. If you also have the mod SeedsPlease installed, the cultivator requires seeds to be placed next to it for sowing to work.</PRF_OldTypeCultivator_Sun_HelpText>
   <!-- Sprinklers -->
-  <PRF_Sprinkler_I_HelpText>The sprinkler randomly boosts the growth of crops and plants by 1 hour each round. You can see which cell it is currently working at by selecting it.</PRF_Sprinkler_I_HelpText>
+  <PRF_Sprinkler_I_HelpText>스프링클러는 한 번 작동할 때마다 무작위로 선택한 식물의 성장을 1시간만큼 앞당깁니다. 스프링클러를 선택하면 현재 작동 중인 칸을 확인할 수 있습니다.</PRF_Sprinkler_I_HelpText>
 
 
   <!--================================ S.A.L ==============================-->
@@ -106,4 +106,38 @@ Section 1.1 - Physical properties
 
   <!--   <xxx_HelpText></xxx_HelpText>   -->
 
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>범위: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>범위 형태: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>범위 형태를 직접 바꿀 수 있습니다.</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>속도: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>제작법 가져오기 범위: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>범위: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>{0}틱마다 작업</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>초기 드론 수: {0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>최대 드론 수: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>범위: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>수면 시간: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>작업 종류:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>품질: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>속도 배율: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>연구에 따른 기술 레벨 상한:</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>기술 레벨은 연구에 따라 달라집니다</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>최대 기술 레벨(연구에 따라 달라짐):</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>기본 기술 레벨:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_4k_Battery_HelpText>충전 효율이 50%이며 전력 4,000 Wd를 저장할 수 있는 축전지입니다.</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>충전 효율이 50%이며 전력 16,000 Wd를 저장할 수 있는 축전지입니다.</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>충전 효율이 90%이며 전력 64,000 Wd를 저장할 수 있는 축전지입니다.</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>충전 효율이 100%이며 전력 256,000 Wd를 저장할 수 있는 축전지입니다.</PRF_256k_Battery_HelpText>
+  <PRF_WoodCrate_I_HelpText>작은 목재 보관함입니다.</PRF_WoodCrate_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>2세대 드론 재배기입니다. 드론이 더 빠르게 작물을 돌보고, 수확물을 나르고, 식물을 벱니다.</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>3세대 드론 재배기입니다. 더 많은 드론을 수용할 수 있고 원예 기술이 뛰어납니다. 작물을 재배하고 수확하며, 범위 안의 비축 구역에 물품을 운반합니다.</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>1세대 나노 재배기의 개선형입니다. 이전 모델보다 다섯 배 빠르게 작동합니다.</PRF_OldTypeCultivator_Xl_HelpText>
+  <PRF_AutoCrafterSimple_HelpText>S.A.L(Station Automation and Logistics)은 작업대에서 정착민을 대신하는 자동화 장치입니다. 정착민이 서는 자리에 작업대를 바라보도록 설치하고 전력을 공급하면 모델의 기술 레벨에 맞춰 작업합니다. 재료는 장치 옆에 둘 수 있습니다. 일반 공장 건물과 호환되지 않는 작업에도 사용할 수 있습니다.\n\n1세대 모델은 대부분의 제작 작업을 기술 레벨 5, 요리를 레벨 4로 수행합니다. 예술 기술이 없어 작품 품질은 낮습니다.</PRF_AutoCrafterSimple_HelpText>
+  <PRF_AutoCrafter_HelpText>S.A.L(Station Automation and Logistics)은 작업대에서 정착민을 대신하는 자동화 장치입니다. 정착민이 서는 자리에 작업대를 바라보도록 설치하고 전력을 공급하면 모델의 기술 레벨에 맞춰 작업합니다. 재료는 장치 옆에 둘 수 있습니다. 일반 공장 건물과 호환되지 않는 작업에도 사용할 수 있습니다.\n\n2세대 모델은 대부분의 제작 작업을 기술 레벨 12, 요리를 레벨 8로 수행합니다. 예술 기술이 없어 작품 품질은 낮습니다.</PRF_AutoCrafter_HelpText>
+  <PRF_TheArtMachine_HelpText>S.A.L(Station Automation and Logistics)은 작업대에서 정착민을 대신하는 자동화 장치입니다. 정착민이 서는 자리에 작업대를 바라보도록 설치하고 전력을 공급하면 모델의 기술 레벨에 맞춰 작업합니다. 재료는 장치 옆에 둘 수 있습니다. 일반 공장 건물과 호환되지 않는 작업에도 사용할 수 있습니다.\n\n예술 특화 모델입니다. 일반 작업은 기술 레벨 3, 공예는 레벨 7, 예술은 레벨 8로 수행합니다.</PRF_TheArtMachine_HelpText>
+  <PRF_TheArtMaster_HelpText>S.A.L(Station Automation and Logistics)은 작업대에서 정착민을 대신하는 자동화 장치입니다. 정착민이 서는 자리에 작업대를 바라보도록 설치하고 전력을 공급하면 모델의 기술 레벨에 맞춰 작업합니다. 재료는 장치 옆에 둘 수 있습니다. 일반 공장 건물과 호환되지 않는 작업에도 사용할 수 있습니다.\n\n고급 예술 특화 모델입니다. 일반 작업은 기술 레벨 3, 공예는 레벨 8, 예술은 레벨 18로 수행합니다.</PRF_TheArtMaster_HelpText>
+  <PRF_OverclockedAutoAssembler_HelpText>S.A.L(Station Automation and Logistics)은 작업대에서 정착민을 대신하는 자동화 장치입니다. 정착민이 서는 자리에 작업대를 바라보도록 설치하고 전력을 공급하면 모델의 기술 레벨에 맞춰 작업합니다. 재료는 장치 옆에 둘 수 있습니다. 일반 공장 건물과 호환되지 않는 작업에도 사용할 수 있습니다.\n\n오버클럭 모델은 대부분의 작업을 기술 레벨 1로 빠르게 수행합니다.</PRF_OverclockedAutoAssembler_HelpText>
 </LanguageData>

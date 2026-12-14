@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.Common.ForbidOnPlacingDefault>放置時設為禁用</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>啟用後，機器放置產物時會自動將其設為禁用。</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>重新啟動遊戲後才會套用變更。</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>選擇</PRF.Settings.Select>
+  <PRF_Settings_C_Lite_Header>切換 PRF 精簡模式</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>PRF 精簡模式</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>啟用 PRF 精簡模式後，停用生產機器，保留物流和儲存設備。\n\n適合搭配其他自動化模組使用，例如 VEF: Mechanoids。</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>相容性修補</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>啟用進階 I/O 連接埠的路徑修補</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>啟用此修補後，即使到數位儲存單元的路徑被擋住，角色仍能透過進階 I/O 連接埠取用其中的物品。\n\n此修補預設關閉，某些情況下可能造成短暫的效能下降。\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>在儲存物品清單中使用模糊搜尋</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>啟用時，儲存物品清單支援模糊搜尋。關閉時僅使用精確比對。</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>一般選項</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>為輸送帶自動鋪設電纜</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>建造輸送帶時自動鋪設電纜。</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;變更設定後&lt;b&gt;&lt;i&gt;&lt;color=red&gt;需要重新啟動遊戲&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>變更設定後，關閉此選單時 RimWorld 會自動重新啟動。</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>組裝機設定</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.TurnOffSwapTexture.Label>停用材質切換效果</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>建築運作時不再切換至運作中的材質。</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>隱藏運作狀態</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>隱藏機器上方顯示運作狀態的文字。</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>停用配方的聲光效果</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>關閉機器運作時的音效及動畫效果，例如烹調時上方顯示的食材粒子。</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.recipeDB.Label>自訂配方資料庫範圍</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>勾選後可使用右側滑桿調整範圍。</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.StorageMessage>儲存設定</PRF.Settings.StorageMessage>
+  <PRF.Settings.TurnOffStorageDefault.Label>停用預設儲存限制</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>啟用此設定後，儲物箱等儲存設施預設可接受任何物品。</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>拆除數位儲存單元時保留物品</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>啟用後，手動拆除數位儲存單元時，裡面的物品會掉到地上。</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>自訂數位儲存單元容量</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>勾選後可使用右側滑桿調整容量。</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.OtherMessage>其他設定</PRF.Settings.OtherMessage>
+  <PRF.Settings.TurnOffHelpButton.Label>隱藏「說明」按鈕</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>啟用後，選取 PRF 機器時底部不會出現「說明」按鈕。</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>取消部分選單分組</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>將建築選單中的部分群組拆成獨立項目。</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>關閉一級熔爐的燃料消耗</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>一級熔爐無需燃料即可運作。</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>停用一、二級採礦機引發的蟲災</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>一、二級自動採礦機不再引來蟲族。\n\n大量使用這些採礦機時，這項變更可能影響遊戲平衡。</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>採礦機可開採各類礦石</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>各級採礦機都能無視原有的礦種限制。\n\n任何列為礦石的資源都可不斷開採，可能影響遊戲平衡。</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>將封存儲存單元計入殖民地財富</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>啟用後，封存儲存單元中的物品會計入殖民地財富。</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+</LanguageData>

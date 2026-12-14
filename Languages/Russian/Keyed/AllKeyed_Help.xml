@@ -31,6 +31,28 @@
   <PRF_SmartHopper_HelpText>Умный бункер притягивает соседние предметы на себя. Если вы разместите его рядом с ассемблером, не забудьте включить опцию «разрешить запрещенное» для ассемблера.</PRF_SmartHopper_HelpText>
   <PRF_WoodCrate_II_HelpText>Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</PRF_WoodCrate_II_HelpText>
   <PRF_SteelCrate_II_HelpText>Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</PRF_SteelCrate_II_HelpText>
-  <CargoPlatform_HelpText>Грузовая платформа функционирует, как и любое другое хранилище, но все элементы, помещенные внутрь, перемещаются в среднюю ячейку, что обеспечивает практически неограниченную емкость.\n\nЧтобы предотвратить значительное отставание в сильно загруженных грузовых платформах, показание элемента на вкладке «Предметы» отображает только первые 500 позиций. Однако вы можете искать нужный предмет с помощью панели поиска.\n\ПРИМЕЧАНИЕ: Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</CargoPlatform_HelpText>
+  <CargoPlatform_HelpText>Грузовая платформа функционирует, как и любое другое хранилище, но все элементы, помещенные внутрь, перемещаются в среднюю ячейку, что обеспечивает практически неограниченную емкость.\n\nЧтобы предотвратить значительное отставание в сильно загруженных грузовых платформах, показание элемента на вкладке «Предметы» отображает только первые 500 позиций. Однако вы можете искать нужный предмет с помощью панели поиска.\n\nПРИМЕЧАНИЕ: Для вывода на ящики и грузовые платформы с модом «Industrial Rollers» не забудьте использовать в конце толкатель ролика.</CargoPlatform_HelpText>
   <PRFPaperclipDuplicator_HelpText>Подумайте о дубликаторе скрепки в виде банка: он хранит скрепки и дает вам интерес к этим скрепкам. Вкладка «Дубликатор» предоставляет интерфейс для ввода/вывода скрепки. Обратите внимание, что вам необходимо предоставить грузовую платформу в качестве источника предметов для сдачи/снятия скрепки.\n\nФормула, используемая для расчета текущей суммы скрепки, равна:\nCurrentBalance = 1.05^(DaysPassed) * InitialBalance</PRFPaperclipDuplicator_HelpText>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>Радиус: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>Форма области: {0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>Форму области можно изменить вручную.</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>Скорость: {0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>Радиус импорта рецептов: {0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>Радиус: {0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>Выполняет работу раз в {0} тиков</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>Дронов при постройке: {0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>Предел числа дронов: {0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>Радиус: {0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>Время сна: {0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>Виды работ:</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>Качество: {0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>Множитель скорости: {0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>Уровень навыка, ограниченный исследованиями:</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>Уровень навыка зависит от исследований</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>Максимальный уровень навыка с учётом исследований:</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>Базовый уровень навыка:</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_DigitalStorageUnit_I_HelpText>Цифровое хранилище (DSU) собирает предметы в центральной клетке. По умолчанию оно вмещает 768 стопок. Вместимость можно изменить в настройках мода.\n\nИщите предметы через строку поиска на вкладке «Предметы». Список доступных действий открывается правой кнопкой мыши. Кнопка «Доступ для поселенцев» определяет, могут ли они брать предметы напрямую или должны пользоваться портами ввода-вывода.</PRF_DigitalStorageUnit_I_HelpText>
 </LanguageData>

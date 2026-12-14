@@ -40,7 +40,7 @@
   <PRF_WoodCrate_II_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_WoodCrate_II_HelpText>
   <PRF_SteelCrate_I_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_SteelCrate_I_HelpText>
   <PRF_SteelCrate_II_HelpText>要使用“工业传送带”模块输出到板条箱和货物平台，请记住在最后使用传送带.</PRF_SteelCrate_II_HelpText>
-  <PRF_DigitalStorageUnit_I_HelpText>货物平台的功能与任何其他存储建筑类似，但所有放入其中的物品都被移动到中间单元，从而允许几乎无限的存储容量。\n\n为了防止在大量使用的货物平台中出现相当大的延迟，在“物品”选项卡中的项目读数仅显示前500个项目。但是，您可以使用搜索栏搜索所需的项目。\n\n注意：要使用“工业传送带”模式输出到板条箱和货物平台，请记住在最后使用传送带推进器。</PRF_DigitalStorageUnit_I_HelpText>
+  <PRF_DigitalStorageUnit_I_HelpText>数字存储单元（DSU）将储存的物品集中到中央一格。默认容量为 768 堆，可在模组设置中调整。\n\n在“物品”选项卡的搜索框中查找物品。右键点击物品可查看可用操作。“殖民者存取”按钮决定殖民者能否直接取用物品，或必须通过 I/O 端口操作。</PRF_DigitalStorageUnit_I_HelpText>
   <IndustrialStorageUnit_HelpText>工业存储单元的功能与任何其他存储建筑类似，但所有放入的项目都被移到中间单元，允许999个堆栈的容量。\n\n为了防止在大量使用的货物平台中出现相当大的延迟，“项目”选项卡中的项目读数仅显示前500个项目。但是，您可以使用搜索栏搜索所需的项目。\n\n注意：要使用“工业传送带”模式输出到板条箱和货物平台，请记住在最后使用传送带推进器。</IndustrialStorageUnit_HelpText>  
   <Lighting_FloorLampArrow_HelpText>指示事物走向的标志，或者只是装饰你的房间？有人把发光的粘液从虫子身上洒了出来，使它微微发光</Lighting_FloorLampArrow_HelpText>
   <Lighting_RedFloorLampArrow_HelpText>指示事物走向的标志，或者只是装饰你的房间？有人把发光的粘液从虫子身上洒了出来，使它微微发光</Lighting_RedFloorLampArrow_HelpText>
@@ -60,4 +60,25 @@
 
   <!--   <xxx_HelpText></xxx_HelpText>   -->
 
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>工作范围：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>范围形状：{0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>可以手动更改范围形状。</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>速度：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>配方导入范围：{0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>工作范围：{0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>每 {0} 刻工作一次</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>初始无人机数量：{0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>无人机上限：{0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>工作范围：{0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>休眠时段：{0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>工作类型：</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>品质：{0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>速度倍率：{0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>技能等级（受研究进度限制）：</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>技能取决于研究进度</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>最高技能等级（取决于研究进度）：</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>基础技能：</PRF_UTD_ModExtension_Skills_ThisOverrides>
 </LanguageData>

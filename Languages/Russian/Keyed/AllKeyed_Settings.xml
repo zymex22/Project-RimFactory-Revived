@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF.Common.ForbidOnPlacingDefault>Запрещать при выгрузке</PRF.Common.ForbidOnPlacingDefault>
+  <PRF.Common.ForbidOnPlacingDefaultDesc>Если включено, машина автоматически запрещает использовать выгруженную продукцию.</PRF.Common.ForbidOnPlacingDefaultDesc>
+  <PRF.Settings.RequireReboot>Чтобы применить изменения, перезапустите игру.</PRF.Settings.RequireReboot>
+  <PRF.Settings.Select>Выбрать</PRF.Settings.Select>
+  <PRF_Settings_C_Lite_Header>Переключение облегчённого режима PRF</PRF_Settings_C_Lite_Header>
+  <PRF_Settings_C_Lite_Label>Облегчённый режим PRF</PRF_Settings_C_Lite_Label>
+  <PRF_Settings_C_Lite_ToolTip>В облегчённом режиме PRF производственные машины отключены, а устройства логистики и хранения доступны.\n\nПодходит для игры с другими модами на автоматизацию, например с VEF: Mechanoids.</PRF_Settings_C_Lite_ToolTip>
+  <PRF_Settings_C_Patches_Header>Патчи</PRF_Settings_C_Patches_Header>
+  <PRF_Settings_C_Patches_Reachability_CanReach>Патч доступности продвинутых портов ввода-вывода</PRF_Settings_C_Patches_Reachability_CanReach>
+  <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Если включить патч, поселенцы смогут получать предметы через продвинутые порты ввода-вывода, даже когда путь к цифровому хранилищу перекрыт.\n\nПатч по умолчанию выключен и в некоторых случаях может вызывать кратковременные просадки производительности.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Неточный поиск по списку предметов в хранилище</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Искать по приблизительным совпадениям в списке предметов хранилища. Если выключить, поиск будет учитывать только точные совпадения.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_Header>Общие настройки</PRF_Settings_GeneralOptions_Header>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable>Автоматически прокладывать кабель с конвейером</PRF_Settings_GeneralOptions_PlaceConveyorCable>
+  <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>При строительстве конвейера автоматически прокладывается кабель.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>
+  <PRF.Settings.TopMessage>&lt;size=20&gt;Чтобы применить изменения, &lt;b&gt;&lt;i&gt;&lt;color=red&gt;нужно перезапустить игру&lt;/color&gt;&lt;/i&gt;&lt;/b&gt;&lt;/size&gt;</PRF.Settings.TopMessage>
+  <PRF.Settings.restartMessage>Если изменить настройки, RimWorld автоматически перезапустится при закрытии этого меню.</PRF.Settings.restartMessage>
+  <PRF.Settings.AssemblerMessage>Настройки сборщиков</PRF.Settings.AssemblerMessage>
+  <PRF.Settings.TurnOffSwapTexture.Label>Отключить смену текстур</PRF.Settings.TurnOffSwapTexture.Label>
+  <PRF.Settings.TurnOffSwapTexture.Desc>Во время работы машины сохраняют обычную текстуру.</PRF.Settings.TurnOffSwapTexture.Desc>
+  <PRF.Settings.TurnOffDrawStatus.Label>Скрыть состояние работы</PRF.Settings.TurnOffDrawStatus.Label>
+  <PRF.Settings.TurnOffDrawStatus.Desc>Скрывает надписи о состоянии над машинами.</PRF.Settings.TurnOffDrawStatus.Desc>
+  <PRF.Settings.TurnOffDoEffect.Label>Отключить звуки и анимацию при работе</PRF.Settings.TurnOffDoEffect.Label>
+  <PRF.Settings.TurnOffDoEffect.Desc>Отключает рабочие звуки и визуальные эффекты машин, например частицы над ними во время приготовления пищи.</PRF.Settings.TurnOffDoEffect.Desc>
+  <PRF.Settings.recipeDB.Label>Задать радиус базы рецептов</PRF.Settings.recipeDB.Label>
+  <PRF.Settings.recipeDB.Desc>Включите, чтобы задать радиус ползунком справа.</PRF.Settings.recipeDB.Desc>
+  <PRF.Settings.StorageMessage>Настройки хранения</PRF.Settings.StorageMessage>
+  <PRF.Settings.TurnOffStorageDefault.Label>Отключить стандартные ограничения хранения</PRF.Settings.TurnOffStorageDefault.Label>
+  <PRF.Settings.TurnOffStorageDefault.Desc>Если включить, ящики и другие хранилища по умолчанию будут принимать любые предметы.</PRF.Settings.TurnOffStorageDefault.Desc>
+  <PRF.Settings.TurnOffDsuDestroy.Label>Сохранять предметы при разборке хранилища</PRF.Settings.TurnOffDsuDestroy.Label>
+  <PRF.Settings.TurnOffDsuDestroy.Desc>Если включить, при ручной разборке цифрового хранилища предметы из него выпадут на землю.</PRF.Settings.TurnOffDsuDestroy.Desc>
+  <PRF.Settings.DsuLimit.Label>Задать вместимость цифрового хранилища</PRF.Settings.DsuLimit.Label>
+  <PRF.Settings.DsuLimit.Desc>Включите, чтобы задать вместимость ползунком справа.</PRF.Settings.DsuLimit.Desc>
+  <PRF.Settings.OtherMessage>Прочие настройки</PRF.Settings.OtherMessage>
+  <PRF.Settings.TurnOffHelpButton.Label>Скрыть кнопку справки</PRF.Settings.TurnOffHelpButton.Label>
+  <PRF.Settings.TurnOffHelpButton.Desc>Если включить, в нижней панели выбранной машины PRF скрывается кнопка справки.</PRF.Settings.TurnOffHelpButton.Desc>
+  <PRF.Settings.TurnOffGrouping.Label>Отключить часть групп в меню строительства</PRF.Settings.TurnOffGrouping.Label>
+  <PRF.Settings.TurnOffGrouping.Desc>Некоторые сгруппированные постройки будут показаны отдельными пунктами меню строительства.</PRF.Settings.TurnOffGrouping.Desc>
+  <PRF.Settings.TurnOffFurnacefuel.Label>Отключить расход топлива в печи I уровня</PRF.Settings.TurnOffFurnacefuel.Label>
+  <PRF.Settings.TurnOffFurnacefuel.Desc>Печь I уровня может работать без топлива.</PRF.Settings.TurnOffFurnacefuel.Desc>
+  <PRF.Settings.TurnOffInfestation.Label>Отключить заражения от добытчиков I и II уровня</PRF.Settings.TurnOffInfestation.Label>
+  <PRF.Settings.TurnOffInfestation.Desc>Автоматические добытчики I и II уровня перестают привлекать насекомых.\n\nЭто может повлиять на баланс при использовании большого числа добытчиков.</PRF.Settings.TurnOffInfestation.Desc>
+  <PRF.Settings.TurnOffMinerNerf.Label>Разрешить добытчикам добывать любую руду</PRF.Settings.TurnOffMinerNerf.Label>
+  <PRF.Settings.TurnOffMinerNerf.Desc>Добытчики всех уровней могут добывать руду без ограничений по её виду.\n\nЭто может повлиять на баланс, поскольку любую руду можно добывать неограниченно.</PRF.Settings.TurnOffMinerNerf.Desc>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>Учитывать архивное хранилище в богатстве поселения</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems>
+  <PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>Если включено, предметы в архивных хранилищах учитываются при расчёте богатства поселения.</PRF_Settings_C_Patches_WealthWatcher_CalculateWealthItems_ToolTip>
+</LanguageData>

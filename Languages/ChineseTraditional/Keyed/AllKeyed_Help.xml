@@ -34,4 +34,26 @@
   <PRF_SteelCrate_II_HelpText>要輸出到帶有“工業滾子” mod的盒子和裝載平台，請不要忘記在最後使用滾子推頭。</PRF_SteelCrate_II_HelpText>
   <CargoPlatform_HelpText>裝載平台的功能與其他任何存儲設備一樣，但是放置在其中的所有元素都移動到中間單元，幾乎提供了無限的容量\n為防止在重載的貨物平台上出現明顯的滯後，請在“項目”選項卡上顯示該項目»僅顯示前500個位置。但是，您可以使用搜索欄搜索所需的項目\n 注意：要輸出到帶有“工業輸送帶” mod的貨箱和裝載平台，請記住在最後使用滾輪推頭。</CargoPlatform_HelpText>
   <PRFPaperclipDuplicator_HelpText>考慮一個銀行形式的迴紋針複印機：它存儲迴紋針，並使您對這些迴紋針感興趣。 “複製器”選項卡提供了剪輯輸入/輸出的界面。請注意，您需要提供加載平台作為放置/移除迴紋針的項目來源。\n用於計算當前迴紋針數量的公式為：\n CurrentBalance = 1.05 ^（DaysPassed）* InitialBalance </PRFPaperclipDuplicator_HelpText>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Range>工作範圍：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Range>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeType>範圍形狀：{0}</PRF_UTD_CompProperties_PowerWorkSetting_RangeType>
+  <PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>可以手動變更範圍形狀。</PRF_UTD_CompProperties_PowerWorkSetting_RangeTypeChange>
+  <PRF_UTD_CompProperties_PowerWorkSetting_Speed>速度：{0}</PRF_UTD_CompProperties_PowerWorkSetting_Speed>
+  <PRF_UTD_CompProperties_RecipeImportRange_Range>配方匯入範圍：{0}</PRF_UTD_CompProperties_RecipeImportRange_Range>
+  <PRF_UTD_CultivatorDefModExtension_Range>工作範圍：{0}</PRF_UTD_CultivatorDefModExtension_Range>
+  <PRF_UTD_CultivatorDefModExtension_Tickdev>每 {0} 刻運作一次</PRF_UTD_CultivatorDefModExtension_Tickdev>
+  <PRF_UTD_DefModExtension_DroneStation_IncludedDrones>初始無人機數量：{0}</PRF_UTD_DefModExtension_DroneStation_IncludedDrones>
+  <PRF_UTD_DefModExtension_DroneStation_MaxDrones>無人機上限：{0}</PRF_UTD_DefModExtension_DroneStation_MaxDrones>
+  <PRF_UTD_DefModExtension_DroneStation_Range>工作範圍：{0}</PRF_UTD_DefModExtension_DroneStation_Range>
+  <PRF_UTD_DefModExtension_DroneStation_SleepTimes>休眠時段：{0}</PRF_UTD_DefModExtension_DroneStation_SleepTimes>
+  <PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>∞</PRF_UTD_DefModExtension_DroneStation_UnlimitedRange>
+  <PRF_UTD_DefModExtension_DroneStation_WorkTypes>工作類型：</PRF_UTD_DefModExtension_DroneStation_WorkTypes>
+  <PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>∞</PRF_UTD_ModExtension_LearningAssembler_PositiveInfinity>
+  <PRF_UTD_ModExtension_LearningAssembler_Quality>品質：{0}</PRF_UTD_ModExtension_LearningAssembler_Quality>
+  <PRF_UTD_ModExtension_LearningAssembler_Speed>速度倍率：{0}%</PRF_UTD_ModExtension_LearningAssembler_Speed>
+  <PRF_UTD_ModExtension_Skills_Base>{0}</PRF_UTD_ModExtension_Skills_Base>
+  <PRF_UTD_ModExtension_Skills_ReserchIsCapping>技能等級（受研究進度限制）：</PRF_UTD_ModExtension_Skills_ReserchIsCapping>
+  <PRF_UTD_ModExtension_Skills_ReserchOverrides>技能取決於研究進度</PRF_UTD_ModExtension_Skills_ReserchOverrides>
+  <PRF_UTD_ModExtension_Skills_ThisIsCapping>最高技能等級（取決於研究進度）：</PRF_UTD_ModExtension_Skills_ThisIsCapping>
+  <PRF_UTD_ModExtension_Skills_ThisOverrides>基礎技能：</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_DigitalStorageUnit_I_HelpText>數位儲存單元（DSU）會將儲存的物品集中在中央一格。預設容量為 768 疊，可在模組設定中調整。\n\n可以用「物品」分頁的搜尋欄查找物品。對物品按右鍵即可查看可用操作。「殖民者存取」按鈕可設定殖民者能否直接取用物品，或必須使用 I/O 連接埠。</PRF_DigitalStorageUnit_I_HelpText>
 </LanguageData>

@@ -26,9 +26,9 @@ Even if the output destination is in the stockpiling zone, the finished product 
   <PRF.AutoMachineTool.StatPlacing>배출 중. [배출 대기 중인 결과물 {0}개]</PRF.AutoMachineTool.StatPlacing>
   <PRF.AutoMachineTool.PlacingSingle>{0} 배출 대기 중.</PRF.AutoMachineTool.PlacingSingle>
 
-  <PRF.AutoMachineTool.Priority>priority</PRF.AutoMachineTool.Priority>
+  <PRF.AutoMachineTool.Priority>우선순위</PRF.AutoMachineTool.Priority>
 
-  <PRF.AutoMachineTool.OutputDirection>Output destination. [{0}]</PRF.AutoMachineTool.OutputDirection>
+  <PRF.AutoMachineTool.OutputDirection>출력 방향 [{0}]</PRF.AutoMachineTool.OutputDirection>
   <PRF.AutoMachineTool.OutputDirection.N>북쪽</PRF.AutoMachineTool.OutputDirection.N>
   <PRF.AutoMachineTool.OutputDirection.NE>북동쪽</PRF.AutoMachineTool.OutputDirection.NE>
   <PRF.AutoMachineTool.OutputDirection.E>동쪽</PRF.AutoMachineTool.OutputDirection.E>
@@ -61,11 +61,11 @@ Even if the output destination is in the stockpiling zone, the finished product 
 
   <!-- LimitationTab -->
   <!--<PRF.AutoMachineTool.ProductLimitation.TabName>설정</PRF.AutoMachineTool.ProductLimitation.TabName>-->
-  <PRF.AutoMachineTool.ProductLimitation.Description>특정 저장구역에 보관된 물건의 개수가 지정한 수량에 도달하면 작동을 정지합니다.\n해당 저장구역과 적절히 연계될 수 있을지 점검해주세요.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.ProductLimitation.Description>수량이 한도에 도달하면 가공을 중단합니다. 수량을 셀 구역을 지정할 수 있습니다. 생산품을 그 구역에 놓을 수 있는지 확인하세요.</PRF.AutoMachineTool.ProductLimitation.Description>
   <PRF.AutoMachineTool.ProductLimitation.ValueLabel>최대 개수</PRF.AutoMachineTool.ProductLimitation.ValueLabel>
   <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>[최대 개수 제한 활성화]</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabel>
   <PRF.AutoMachineTool.ProductLimitation.CountStacks>무더기 개수로 계산</PRF.AutoMachineTool.ProductLimitation.CountStacks>
-  <PRF.AutoMachineTool.EntierMap>없음</PRF.AutoMachineTool.EntierMap>
+  <PRF.AutoMachineTool.EntierMap>구역 없음 (맵 전체)</PRF.AutoMachineTool.EntierMap>
   <PRF.AutoMachineTool.CountZone>개수를 확인할 저장구역</PRF.AutoMachineTool.CountZone>
 
   <!-- Slaughterhouse SettingTab -->
@@ -93,9 +93,9 @@ Even if the output destination is in the stockpiling zone, the finished product 
   <PRF.Puller.takeSingleItemsHmm>한 번에 한 개씩만 이송</PRF.Puller.takeSingleItemsHmm>
   <PRF.Puller.takeSingleItemsDesc>체크할 경우 물건을 무더기로 옮기지 않고 한 개씩 차례로 이송합니다.\n\n해제할 경우 무더기를 한꺼번에 옮깁니다.</PRF.Puller.takeSingleItemsDesc>
   <!-- FilterTab(puller) -->
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>Storage</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>Set filter for what item to be pulled out.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Puller.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Puller.FilterCopyFrom>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>보관</PRF.AutoMachineTool.Puller.OutputItemFilter.TabName>
+  <PRF.AutoMachineTool.Puller.OutputItemFilter.Description>꺼낼 물품의 필터를 설정합니다.</PRF.AutoMachineTool.Puller.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Puller.FilterCopyFrom>필터를 복사할 대상을 선택</PRF.AutoMachineTool.Puller.FilterCopyFrom>
 
 
   <!-- AutoMiner -->
@@ -103,8 +103,8 @@ Even if the output destination is in the stockpiling zone, the finished product 
 
   <!-- BeltConveyor -->
   <PRF_DropFromConveyorDesc>위에 놓인 물건을 컨베이어 옆에 위치한 바닥으로 내려놓습니다.\n\n말이 안되긴 하지만, 지하 컨베이어 벨트에 놓인 물건도 '바닥'으로 내려놓을 수 있습니다.\n그래도 벨트에서 막힌 물건을 빼내기 위해 지하로 들어가는 것 보단 낫지 않을까요?</PRF_DropFromConveyorDesc>
-  <PRF.Conveyor.IsEndOfLineSetting>벨트의 마지막 지점인가요?</PRF.Conveyor.IsEndOfLineSetting>
-  <PRF.Conveyor.IsEndOfLineSetting.Desc>체크할 경우 해당 벨트에서 모든 물건이 멈추게 됩니다.\n\n해제할 경우 다음 지점에 위치한 컨베이어로 물건을 옮기거나 바닥에 내려놓게 됩니다.</PRF.Conveyor.IsEndOfLineSetting.Desc>
+  <PRF.Conveyor.IsEndOfLineSetting>벨트에 물품 유지</PRF.Conveyor.IsEndOfLineSetting>
+  <PRF.Conveyor.IsEndOfLineSetting.Desc>벨트의 끝이나 조립기에 물품을 공급하는 곳에서 사용합니다. 켜면 누군가 가져갈 때까지 물품이 벨트 위에 머뭅니다. 끄면 다음 벨트로 보내거나, 공간이 있으면 바닥에 내려놓습니다.</PRF.Conveyor.IsEndOfLineSetting.Desc>
   <PRF.Conveyor.IsAtEndOfLine>마지막 지점</PRF.Conveyor.IsAtEndOfLine>  <!-- 1 line for Inspect Window -->
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>매우 높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
@@ -112,8 +112,14 @@ Even if the output destination is in the stockpiling zone, the finished product 
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>낮음</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
   <!-- FilterTab(BeltConveyor) -->
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>필터</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the filter for items in the output direction. direction</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
-  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>이 방향으로 내보낼 물품의 필터를 설정합니다.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(연결되지 않음)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>필터를 복사할 출력을 선택</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
 
+  <PRF.AutoMachineTool.None>성별 무관</PRF.AutoMachineTool.None>
+  <PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>제품이나 물품의 수량이 한도에 도달하면 가공을 멈춥니다. 집계 구역을 지정할 수 있습니다. 해당 구역에 생산품을 놓을 수 있는지 확인하세요.</PRF.AutoMachineTool.ProductLimitation.CheckBoxLabelTip>
+  <PRF.AutoMachineTool.ProductLimitation.CountStacksTip>개별 물품의 총수 대신 물품 더미 수를 셉니다.</PRF.AutoMachineTool.ProductLimitation.CountStacksTip>
+  <PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>집계할 구역을 선택하세요. 구역을 지정하지 않으면 맵 전체의 물품을 셉니다.</PRF.AutoMachineTool.ProductLimitation.SelectAreaTip>
+  <PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>물품 또는 더미의 최대 수를 설정합니다.</PRF.AutoMachineTool.ProductLimitation.ValueLabelTip>
+  <PRF.Conveyor.Splitter.MustHaveActiveOutput>분배기에는 활성 출력이 하나 이상 필요합니다!</PRF.Conveyor.Splitter.MustHaveActiveOutput>
 </LanguageData>
