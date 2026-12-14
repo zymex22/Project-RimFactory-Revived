@@ -364,7 +364,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                         }
                     }
                 }
-                else if (this.IsHashIntervalTick(60) && AllowProductionThingQueue)
+                else if ((ingredientSearchPending || this.IsHashIntervalTick(60)) && AllowProductionThingQueue)
                 {
                     //Start Bill if Possible
                     if ((CurrentBillReport = TryGetNextBill()) != null)
@@ -415,9 +415,13 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
             }
 
         }
+        private readonly object ingredientBudgetKey = new();
+        private bool ingredientSearchPending;
+
         // TryGetNextBill returns a new BillReport to start if one is available
         protected BillReport TryGetNextBill()
         {
+            ingredientSearchPending = false;
             List<Thing> allThings = null;
             var allBills = AllBillsShouldDoNow;
             
@@ -427,7 +431,16 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                 {
                     return new BillReport(bill, []);
                 }
-                allThings ??= AllAccessibleThings.ToList();
+                if (allThings == null)
+                {
+                    var budget = Current.Game.GetComponent<PRFGameComponent>().DeferredSearch;
+                    if (!budget.TryValidate(ingredientBudgetKey, Find.TickManager.TicksGame))
+                    {
+                        ingredientSearchPending = true;
+                        return null;
+                    }
+                    allThings = AllAccessibleThings.ToList();
+                }
                 var allAccessibleAllowedThings = allThings.Where(x => bill.IsFixedOrAllowedIngredient(x)).ToList();
 
                 if (allAccessibleAllowedThings.Count <= 0 && bill.ingredientFilter.AllowedThingDefs.Any()) continue;

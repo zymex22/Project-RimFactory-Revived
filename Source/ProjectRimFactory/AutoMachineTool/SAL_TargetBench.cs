@@ -276,35 +276,27 @@ namespace ProjectRimFactory.AutoMachineTool
 
             return workingEffect == null;
         }
-        private struct ThingDefGroup
+        private sealed class ThingDefGroup
         {
             public ThingDef def;
             public List<ThingAmount> consumable;
+            public int remaining;
+            public float valuePerUnit;
         }
 
-        /// <summary>
-        /// I guess thet finds the correct ingridiants for the bill
-        /// </summary>
-        /// <param name="bill"></param>
-        /// <param name="consumable"></param>
-        /// <returns></returns>
         private List<ThingAmount> Ingredients(Bill bill, List<Thing> consumable, HashSet<Thing> reserved)
         {
-            var initial = consumable
-                //                .Where(c => bill.IsFixedOrAllowedIngredient(c))
-                .Select(x => new ThingAmount(x, x.stackCount))
-                .ToList();
+            var groups = consumable.GroupBy(thing => thing.def).ToDictionary(group => group.Key, group => new ThingDefGroup
+            {
+                def = group.Key,
+                consumable = group.Select(thing => new ThingAmount(thing, thing.stackCount)).ToList(),
+                remaining = group.Sum(thing => thing.stackCount),
+                valuePerUnit = bill.recipe.IngredientValueGetter.ValuePerUnitOf(group.Key)
+            });
 
-            Func<List<ThingAmount>, List<ThingDefGroup>> grouping = (consumableAmounts) =>
-                consumableAmounts
-                    .GroupBy(c => c.thing.def)
-                    .Select(c => new { Def = c.Key, Count = c.Sum(t => t.count), Amounts = c.Select(t => t) })
-                    .OrderByDescending(g => g.Def.IsStuff)
-                    .ThenByDescending(g => g.Count * bill.recipe.IngredientValueGetter.ValuePerUnitOf(g.Def))
-                    .Select(g => new ThingDefGroup() { def = g.Def, consumable = g.Amounts.ToList() })
-                    .ToList();
-
-            var grouped = grouping(initial);
+            List<ThingDefGroup> Order(IEnumerable<ThingDefGroup> previous) => IngredientGroupOrder.ByRemainingValue(
+                previous, group => group.def.IsStuff, group => group.remaining * group.valuePerUnit);
+            var grouped = Order(groups.Values);
 
             var ingredients = bill.recipe.ingredients.Select(i =>
             {
@@ -318,11 +310,11 @@ namespace ProjectRimFactory.AutoMachineTool
                         var thing = amount.thing;
                         if (i.filter.Allows(thing) && (bill.ingredientFilter.Allows(thing) || i.IsFixedIngredient) && !reserved.Contains(thing))
                         {
-                            remain -= bill.recipe.IngredientValueGetter.ValuePerUnitOf(thing.def) * amount.count;
+                            remain -= things.valuePerUnit * amount.count;
                             var consumption = amount.count;
                             if (remain <= 0.0f)
                             {
-                                consumption -= Mathf.RoundToInt(-remain / bill.recipe.IngredientValueGetter.ValuePerUnitOf(thing.def));
+                                consumption -= Mathf.RoundToInt(-remain / things.valuePerUnit);
                                 remain = 0.0f;
                             }
                             result.Add(new ThingAmount(thing, consumption));
@@ -347,13 +339,15 @@ namespace ProjectRimFactory.AutoMachineTool
                     // 残りがなく、必要分が全て割り当てられれば、割り当てた分を減らして、その状態でソートして割り当て分を返す.
                     result.ForEach(r =>
                     {
-                        var list = grouped.Find(x => x.def == r.thing.def).consumable;
+                        var group = groups[r.thing.def];
+                        var list = group.consumable;
+                        group.remaining -= r.count;
                         var c = list.Find(x => x.thing == r.thing);
                         list.Remove(c);
                         c.count = c.count - r.count;
                         list.Add(c);
                     });
-                    grouped = grouping(grouped.SelectMany(x => x.consumable).ToList());
+                    grouped = Order(grouped);
                     return result;
                 }
 
@@ -368,6 +362,8 @@ namespace ProjectRimFactory.AutoMachineTool
 
             return [];
         }
+
+        private readonly object ingredientBudgetKey = new();
 
         private Bill GetNextBill(out List<ThingAmount> billIngredients)
         {
@@ -388,7 +384,12 @@ namespace ProjectRimFactory.AutoMachineTool
                     billIngredients = null;
                     return nextBill;
                 }
-                consumable ??= Consumable();
+                if (consumable == null)
+                {
+                    var budget = Current.Game.GetComponent<PRFGameComponent>().DeferredSearch;
+                    if (!budget.TryValidate(ingredientBudgetKey, Find.TickManager.TicksGame)) return null;
+                    consumable = Consumable();
+                }
                 reserved ??= map.reservationManager.AllReservedThings().ToHashSet();
                 billIngredients = Ingredients(nextBill, consumable, reserved);
                 if (billIngredients.Count > 0) return nextBill;
