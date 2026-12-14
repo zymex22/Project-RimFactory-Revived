@@ -1,6 +1,7 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using RimWorld;
 using System.Linq;
+using System.Collections.Generic;
 using ProjectRimFactory.Common.HarmonyPatches;
 using Verse;
 using static ProjectRimFactory.AutoMachineTool.Ops;
@@ -52,31 +53,32 @@ namespace ProjectRimFactory.AutoMachineTool
 
         // TODO: This may need to be cached somehow! (possibly by map?)
         // returns true if there IS something that limits adding this thing to storage.
-        public bool IsLimit(Thing thing)
+        public bool IsLimit(Thing thing) => IsLimit(thing, null);
+
+        protected bool IsLimit(Thing thing, Dictionary<ThingDef, bool> counted)
         {
             if (!productLimitation) return false;
-            
-            if (targetSlotGroup == null)
+            if (counted == null || !counted.TryGetValue(thing.def, out bool atLimit))
             {
-                return CountFromMap(thing.def) >= productLimitCount;
+                atLimit = targetSlotGroup == null ? CountFromMap(thing.def) >= productLimitCount
+                    : targetSlotGroup.parent is ILimitWatcher watcher
+                        ? watcher.ItemIsLimit(thing.def, countStacks, productLimitCount)
+                        : CheckSlotGroup(targetSlotGroup, thing.def, productLimitCount);
+                counted?.Add(thing.def, atLimit);
             }
-            
-            // Use the faster limitWatcher if Available
-            if (targetSlotGroup.parent is ILimitWatcher limitWatcher)
-            {
-                if (limitWatcher.ItemIsLimit(thing.def,countStacks, productLimitCount)) return true;
-            }
-            else
-            {
-                if (CheckSlotGroup(targetSlotGroup, thing.def, productLimitCount)) return true;
-            }
-            
-            // Disable Accepts Patch override for this call(s) of IsValidStorageFor
-            PatchStorageUtil.SkippAcceptsPatch = true;
-            var isValidCheck = !targetSlotGroup.CellsList.Any(c => c.IsValidStorageFor(Map, thing)); 
-            PatchStorageUtil.SkippAcceptsPatch = false;
-            return isValidCheck;
+            if (atLimit || targetSlotGroup == null) return atLimit;
 
+            // Storage compatibility still depends on each particular stack.
+            bool previous = PatchStorageUtil.SkippAcceptsPatch;
+            PatchStorageUtil.SkippAcceptsPatch = true;
+            try
+            {
+                return !targetSlotGroup.CellsList.Any(c => c.IsValidStorageFor(Map, thing));
+            }
+            finally
+            {
+                PatchStorageUtil.SkippAcceptsPatch = previous;
+            }
         }
 
         private int CountFromMap(ThingDef thingDef)

@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
@@ -106,32 +106,108 @@ namespace ProjectRimFactory.AutoMachineTool
         }
 
 
+        private readonly record struct StockpileTarget(IntVec3 Cell, int StackId, int Index);
+        private readonly GridSearchCursor<StockpileTarget> stockpileCursor = new();
+        private StockpileTarget? pendingTarget;
+        private int lastStockpileId = -1;
+        private int lastStockpileCount;
+        private IntVec3 lastInputCell;
+        private TickWorkQueue deferredSearch;
+        private IntVec3 InputCell => Position + Rotation.Opposite.FacingCell;
+
         protected virtual Thing TargetThing()
         {
-            Thing target = null;
-            var allThings = (Position + Rotation.Opposite.FacingCell).AllThingsInCellForUse(Map,true,true).ToArray();
+            var input = InputCell;
+            var map = Map;
+            if (!input.InBounds(map)) return null;
+            HashSet<Thing> reserved = null;
+            Dictionary<ThingDef, bool> counted = ProductLimitation ? new() : null;
 
-            var allReserved = Map.reservationManager.AllReservedThings().ToHashSet();
+            bool Matches(Thing thing) => !thing.Destroyed && thing.stackCount > 0
+                && (TakeForbiddenItems || !thing.IsForbidden(Faction.OfPlayer)) && settings.AllowedToAccept(thing)
+                && !(reserved ??= map.reservationManager.AllReservedThings().ToHashSet()).Contains(thing)
+                && !IsLimit(thing, counted);
 
- 
-            for (var i = 0; i < allThings.Length; i++)
+            // Dispose the input enumerator before splitting a stack in its collection.
+            var target = input.AllThingsInCellForUse(map, false, true).FirstOrDefault(Matches);
+            if (target == null && input.GetZone(map) is Zone_Stockpile stockpile)
             {
-                var thing = allThings[i];
-                if (!TakeForbiddenItems && thing.IsForbidden(Faction.OfPlayer)) continue;
-                if (!settings.AllowedToAccept(thing)) continue;
-                if (allReserved.Contains(thing)) continue;
-
-                if (!IsLimit(thing))
+                SelectStockpile(stockpile, input);
+                if (pendingTarget is { } candidate && candidate.Cell.GetZone(map) == stockpile)
                 {
-                    target = thing;
-                    break;
+                    var items = candidate.Cell.GetThingList(map);
+                    target = candidate.Index < items.Count && items[candidate.Index].thingIDNumber == candidate.StackId
+                        ? items[candidate.Index] : items.FirstOrDefault(item => item.thingIDNumber == candidate.StackId);
+                    if (target != null && (!target.Spawned || target.Map != map || !Matches(target))) target = null;
+                }
+                pendingTarget = null;
+                if (target == null)
+                {
+                    deferredSearch ??= Current.Game.GetComponent<PRFGameComponent>().DeferredSearch;
+                    deferredSearch.Enqueue(AdvanceStockpileSearch);
+                    return null;
                 }
             }
 
-            if (target is null) return null;
-            if (takeSingleItems) return target.SplitOff(1);
-            // SplitOff ensures any item-removal effects happen:
-            return target.SplitOff(target.stackCount);
+            CancelStockpileSearch();
+            if (target == null) return null;
+            return target.SplitOff(takeSingleItems ? 1 : target.stackCount);
+        }
+
+        private bool AdvanceStockpileSearch(int limit)
+        {
+            if (!Spawned || State != WorkingState.Ready || !IsActive() || !InputCell.InBounds(Map)
+                || InputCell.GetZone(Map) is not Zone_Stockpile stockpile)
+            {
+                CancelStockpileSearch();
+                return false;
+            }
+
+            SelectStockpile(stockpile, InputCell);
+            var map = Map;
+            HashSet<Thing> reserved = null;
+            Dictionary<ThingDef, bool> counted = ProductLimitation ? new() : null;
+            var result = stockpileCursor.Advance(stockpile.cells.Count, limit, (cellIndex, itemIndex) =>
+            {
+                var cell = stockpile.cells[cellIndex];
+                var items = cell.GetThingList(map);
+                if (itemIndex >= items.Count) return default;
+                var item = items[itemIndex];
+                bool matches = item.def.category == ThingCategory.Item && item.stackCount > 0
+                    && (TakeForbiddenItems || !item.IsForbidden(Faction.OfPlayer)) && settings.AllowedToAccept(item)
+                    && !(reserved ??= map.reservationManager.AllReservedThings().ToHashSet()).Contains(item)
+                    && !IsLimit(item, counted);
+                return (true, matches, matches ? new StockpileTarget(cell, item.thingIDNumber, itemIndex) : default);
+            }, out var target);
+            if (result == SearchProgress.Found)
+            {
+                pendingTarget = target;
+            }
+            return result == SearchProgress.Pending;
+        }
+
+        private void SelectStockpile(Zone_Stockpile stockpile, IntVec3 input)
+        {
+            if (lastStockpileId == stockpile.ID && lastStockpileCount == stockpile.CellCount && lastInputCell == input) return;
+            stockpileCursor.Reset();
+            pendingTarget = null;
+            lastStockpileId = stockpile.ID;
+            lastStockpileCount = stockpile.CellCount;
+            lastInputCell = input;
+        }
+
+        private void CancelStockpileSearch()
+        {
+            deferredSearch?.Cancel(AdvanceStockpileSearch);
+            stockpileCursor.Reset();
+            pendingTarget = null;
+            lastStockpileId = -1;
+        }
+
+        protected override void ClearActions()
+        {
+            CancelStockpileSearch();
+            base.ClearActions();
         }
 
         public override IntVec3 OutputCell()
