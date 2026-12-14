@@ -322,7 +322,7 @@ namespace ProjectRimFactory.Storage.UI
                 if (t.def.ingestible.ingestCommandString.NullOrEmpty())
                     text = "ConsumeThing".Translate(thingLabelShort, t);
                 else
-                    text = string.Format(t.def.ingestible.ingestCommandString, thingLabelShort);
+                    text = t.def.ingestible.ingestCommandString.Formatted(thingLabelShort);
                 if (!t.IsSociallyProper(pawn)) text = text + " (" + "ReservedForPrisoners".Translate() + ")";
                 FloatMenuOption item7;
                 if (t.def.IsNonMedicalDrug && pawn.IsTeetotaler())
