@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MagneticTape.discoveredLetterTitle>配方数据库入门</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>你已经学会制作并使用磁带来储存指令。\n在加工台制作数据盘，用它把工作台的配方导入配方数据库。\n将数据库放在工作台旁，在需要保存的配方上点击导入。然后可以把数据库搬到另一张工作台旁，继续复制配方，也可以搬到要连接的组装机旁。\n移动数据库不会丢失已保存的配方。如果把它移出组装机的连接范围，组装机将丢失已设置的工作清单。</PRF_MagneticTape.discoveredLetterText>
+  <PRF_SelfCookingII.label>改进型自动烹饪</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>第二级自动烹饪技术，能让自动烹饪机制作出品质更高的食物。</PRF_SelfCookingII.description>
+  <PRF_SelfCorrectingAssemblersII.label>智能量子组装机</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>学会制作两种自适应组装机。一种速度极快，但产物品质很低。另一种工作较慢，但初始品质更好。</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>组装机入门</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>你已经解锁第一台真正的组装机。原则上，它能制作各类工作台可生产的物品。用配方数据库复制工作台上的配方，再将数据库放到组装机旁即可添加工作。\n组装机会消耗输入物品，无法把同一件物品原样返还。因此，Mend and Recycle 等需要返还输入物品的配方不能使用。\n\n这台组装机的技能等级是 10，只能读取要求不超过 10 级的配方。更高级的组装机拥有更高的技能。\n这台组装机的工作速度固定，不能像下一级组装机那样逐步提升。</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

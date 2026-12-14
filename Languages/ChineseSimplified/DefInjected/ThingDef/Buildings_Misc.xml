@@ -16,4 +16,9 @@
   <PRF_IndustrialLamp_Frame.label>工业墙壁灯（中）（建造中）</PRF_IndustrialLamp_Frame.label>
   <PRF_IndustrialLamp_Frame.description>可以照亮某个区域的壁灯.\n该灯能够照亮室内和室外的广阔区域，照亮您的工厂车间.\n研究了在彩色光下也能改变颜色的方法</PRF_IndustrialLamp_Frame.description>
 
+  <PRF_Floorspotlight.label>地面射灯</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>用于照亮周围区域的电灯，室内外均可使用。研究彩色照明后可选择不同颜色。</PRF_Floorspotlight.description>
+  <PRF_SunWallLight.label>高级壁挂太阳灯</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>工业壁灯，光照足以让作物生长，但功耗很高。夜间会自动关闭。</PRF_SunWallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>植物休眠期间关闭</PRF_SunWallLight.comps.4.offMessage>
 </LanguageData>

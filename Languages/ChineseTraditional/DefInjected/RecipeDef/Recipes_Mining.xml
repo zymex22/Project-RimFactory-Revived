@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Granite.label>開採花崗岩</PRF_Excavate_Granite.label>
+  <PRF_Excavate_Granite.description>正在開採花崗岩。</PRF_Excavate_Granite.description>
+  <PRF_Excavate_Granite.jobString>正在開採花崗岩。</PRF_Excavate_Granite.jobString>
+  <PRF_Excavate_Limestone.label>開採石灰岩</PRF_Excavate_Limestone.label>
+  <PRF_Excavate_Limestone.description>正在開採石灰岩。</PRF_Excavate_Limestone.description>
+  <PRF_Excavate_Limestone.jobString>正在開採石灰岩。</PRF_Excavate_Limestone.jobString>
+  <PRF_Excavate_Marble.label>開採大理石</PRF_Excavate_Marble.label>
+  <PRF_Excavate_Marble.description>正在開採大理石。</PRF_Excavate_Marble.description>
+  <PRF_Excavate_Marble.jobString>正在開採大理石。</PRF_Excavate_Marble.jobString>
+  <PRF_Excavate_Sandstone.label>開採砂岩</PRF_Excavate_Sandstone.label>
+  <PRF_Excavate_Sandstone.description>正在開採砂岩。</PRF_Excavate_Sandstone.description>
+  <PRF_Excavate_Sandstone.jobString>正在開採砂岩。</PRF_Excavate_Sandstone.jobString>
+  <PRF_Excavate_Slate.label>開採板岩</PRF_Excavate_Slate.label>
+  <PRF_Excavate_Slate.description>正在開採板岩。</PRF_Excavate_Slate.description>
+  <PRF_Excavate_Slate.jobString>正在開採板岩。</PRF_Excavate_Slate.jobString>
+</LanguageData>

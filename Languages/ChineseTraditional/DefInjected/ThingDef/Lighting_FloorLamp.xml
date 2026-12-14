@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconClothes.description>
+  <PRF_IconCold.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconCold.description>
+  <PRF_IconDanger.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconDanger.description>
+  <PRF_IconExit.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconExit.description>
+  <PRF_IconFire.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconFire.description>
+  <PRF_IconGasmask.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconGasmask.description>
+  <PRF_IconGears.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconGears.description>
+  <PRF_IconGun.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconGun.description>
+  <PRF_IconHospital.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconHospital.description>
+  <PRF_IconPower.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconPower.description>
+  <PRF_IconPrison.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconPrison.description>
+  <PRF_IconResearch.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconResearch.description>
+  <PRF_IconSkull.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconSkull.description>
+  <PRF_IconToxic.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>亮度較低的螢光標誌，可放在地面上，也可裝在機器或其他建築上。</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>輸入標誌</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>輸出標誌</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>黃色地面箭頭</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>紅色地面叉號</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>綠色地面箭頭</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>紅色地面箭頭</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>鐵絲網標誌</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>衣物標誌</PRF_IconClothes.label>
+  <PRF_IconCold.label>低溫標誌</PRF_IconCold.label>
+  <PRF_IconDanger.label>危險標誌</PRF_IconDanger.label>
+  <PRF_IconExit.label>出口標誌</PRF_IconExit.label>
+  <PRF_IconFire.label>高溫標誌</PRF_IconFire.label>
+  <PRF_IconGasmask.label>防毒面具標誌</PRF_IconGasmask.label>
+  <PRF_IconGears.label>齒輪標誌</PRF_IconGears.label>
+  <PRF_IconGun.label>槍械標誌</PRF_IconGun.label>
+  <PRF_IconHospital.label>醫療標誌</PRF_IconHospital.label>
+  <PRF_IconPower.label>電力標誌</PRF_IconPower.label>
+  <PRF_IconPrison.label>監獄標誌</PRF_IconPrison.label>
+  <PRF_IconResearch.label>研究標誌</PRF_IconResearch.label>
+  <PRF_IconSkull.label>骷髏標誌</PRF_IconSkull.label>
+  <PRF_IconToxic.label>有毒物質標誌</PRF_IconToxic.label>
+</LanguageData>

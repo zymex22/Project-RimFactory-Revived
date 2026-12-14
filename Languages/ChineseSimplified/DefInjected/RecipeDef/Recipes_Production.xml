@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.jobString>正在切割石块。</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>正在切割石块。</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>正在切割石块。</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>正在切割石块。</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>正在切割石块。</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>正在切割石块。</PRF_StoneBlocksAnyBulk.jobString>
+  <PRF_GraniteBlocksBulk.label>批量制作花岗岩石砖</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>将花岗岩岩块批量切割成可用的石砖。</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>批量制作石灰岩石砖</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>将石灰岩岩块批量切割成可用的石砖。</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>批量制作大理石石砖</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>将大理石岩块批量切割成可用的石砖。</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>批量制作砂岩石砖</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>将砂岩岩块批量切割成可用的石砖。</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>批量制作板岩石砖</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>将板岩岩块批量切割成可用的石砖。</PRF_SlateBlocksBulk.description>
+  <PRF_MetalFromSlagBulk.label>批量熔炼矿渣</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>利用高温和强电磁铁，从大批矿渣中提取可用金属。</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>正在从矿渣中熔炼金属。</PRF_MetalFromSlagBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.label>批量制作任意石砖</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>将岩块批量切割成可用的石砖。</PRF_StoneBlocksAnyBulk.description>
+</LanguageData>

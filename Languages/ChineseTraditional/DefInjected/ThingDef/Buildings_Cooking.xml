@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FermentingBarrel.label>發酵槽</PRF_FermentingBarrel.label>
+  <PRF_FermentingBarrel.description>全自動釀酒發酵槽。可自行調節溫度，確保成品品質。</PRF_FermentingBarrel.description>
+  <PRF_MeatGrinder.label>絞肉機</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>精密的絞肉機，可將屍體加工成肉、皮革等可用材料。</PRF_MeatGrinder.description>
+  <PRF_SelfCookerII.label>現代自動烹飪機</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>改良的食品加工設備，可去皮、剁碎、切塊、混合、煮、蒸、烤及烘焙，滿足殖民地的各種烹飪需求。\n\n使用電爐配方，速度為電爐的 1.5 倍，烹飪技能為 12。</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>太空級自動廚具</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>先進的食品加工設備，可去皮、剁碎、切塊、混合、煮、蒸、烤及烘焙，滿足殖民地的各種烹飪需求。\n\n烹飪速度為一般的兩倍，烹飪技能為 20。</PRF_SelfCookerIII.description>
+  <PRF_SelfPrepper.label>工業食品加工機</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>可煮、磨碎或研磨生食材，將其加工成更適合烹飪及釀造的原料。</PRF_SelfPrepper.description>
+</LanguageData>

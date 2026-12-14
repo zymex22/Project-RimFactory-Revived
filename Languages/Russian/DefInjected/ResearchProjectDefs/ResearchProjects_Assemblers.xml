@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MetalRefining.label>металлургическая переработка</PRF_MetalRefining.label>
+  <PRF_MetalRefining.description>Металлургическая установка получает пласталь из стали и химтоплива методом полимерного ламинирования.</PRF_MetalRefining.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Знакомство с базой рецептов</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Вы научились делать магнитную ленту и записывать на неё инструкции.\nСоздайте на станке диски данных. Они нужны, чтобы импортировать рецепты с верстаков в базу рецептов.\nУстановите базу возле верстака и нажмите «Импортировать» для нужных рецептов. Затем базу можно перенести к другому верстаку, чтобы скопировать ещё рецепты, или установить рядом со сборщиком.\nПри переносе рецепты в базе сохраняются. Если убрать базу из зоны подключения сборщиков, их настроенные задания пропадут.</PRF_MagneticTape.discoveredLetterText>
+  <PRF_SelfCookingII.label>усовершенствованное автоматическое приготовление пищи</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>Второй уровень автоматического приготовления позволяет готовить блюда более высокого качества.</PRF_SelfCookingII.description>
+  <PRF_SelfCorrectingAssemblersII.label>квантовые самообучающиеся сборщики</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Открывает два вида адаптивных сборщиков. Один работает очень быстро, но выпускает предметы низкого качества. Другой медленный, зато начинает с более высокого качества.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>Знакомство со сборщиками</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>Вы открыли первый универсальный сборщик. Он может создавать те же предметы, что и обычные верстаки. Скопируйте рецепты в базу и установите её возле сборщика, чтобы рецепты стали доступны.\nСборщик расходует исходные предметы и не может вернуть тот же предмет. Рецепты, которым это требуется, например из Mend and Recycle, не работают.\n\nНавыки сборщика равны 10. В списке появятся только рецепты с требованиями до 10 включительно. У сборщика следующего уровня навыки выше.\nСкорость этой модели постоянна и со временем не растёт, в отличие от следующей модели.</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

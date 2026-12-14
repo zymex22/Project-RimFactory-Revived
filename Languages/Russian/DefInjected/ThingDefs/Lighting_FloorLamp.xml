@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FloorInput.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconExit.description>
+  <PRF_IconFire.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconGears.description>
+  <PRF_IconGun.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Тусклый светящийся знак. Устанавливается на пол, машины и другие постройки.</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>знак приёма</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>знак выгрузки</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>жёлтая напольная стрелка</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>красный напольный крест</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>зелёная напольная стрелка</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>красная напольная стрелка</PRF_RedFloorLampArrow.label>
+  <PRF_IconBarbedWire.label>знак колючей проволоки</PRF_IconBarbedWire.label>
+  <PRF_IconClothes.label>знак одежды</PRF_IconClothes.label>
+  <PRF_IconCold.label>знак низкой температуры</PRF_IconCold.label>
+  <PRF_IconDanger.label>знак опасности</PRF_IconDanger.label>
+  <PRF_IconExit.label>знак выхода</PRF_IconExit.label>
+  <PRF_IconFire.label>знак высокой температуры</PRF_IconFire.label>
+  <PRF_IconGasmask.label>знак противогаза</PRF_IconGasmask.label>
+  <PRF_IconGears.label>знак шестерёнок</PRF_IconGears.label>
+  <PRF_IconGun.label>знак оружия</PRF_IconGun.label>
+  <PRF_IconHospital.label>медицинский знак</PRF_IconHospital.label>
+  <PRF_IconPower.label>знак электропитания</PRF_IconPower.label>
+  <PRF_IconPrison.label>знак тюрьмы</PRF_IconPrison.label>
+  <PRF_IconResearch.label>знак исследований</PRF_IconResearch.label>
+  <PRF_IconSkull.label>знак черепа</PRF_IconSkull.label>
+  <PRF_IconToxic.label>знак токсичных веществ</PRF_IconToxic.label>
+</LanguageData>

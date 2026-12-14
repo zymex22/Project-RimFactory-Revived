@@ -19,11 +19,23 @@
   <IndustrialStorageUnit_Frame.label>工業存儲單元（建造中）</IndustrialStorageUnit_Frame.label>
   <IndustrialStorageUnit_Frame.description>這個裝置將物品儲存為全息圖，允許在其中存儲無限量的資訊。當你的殖民地失去電力時，物品會安全的儲存在裡面，但殖民者不能訪問它們。</IndustrialStorageUnit_Frame.description>
 
-<PRF_DigitalStorageUnit_I.label>存儲平台</PRF_DigitalStorageUnit_I.label>
-  <PRF_DigitalStorageUnit_I.description>這個裝置將物品儲存為全息圖，允許在其中存儲無限量的資訊(每個堆疊 10w)。當你的殖民地失去電力時，物品會安全的儲存在裡面，但殖民者不能訪問它們。</PRF_DigitalStorageUnit_I.description>
+<PRF_DigitalStorageUnit_I.label>數位儲存單元</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>採用質能轉換技術，預設可存放 768 疊物品，每疊耗電 10 瓦。停電時已存入的物品仍會保留，但無法繼續存入。別把它弄壞了。</PRF_DigitalStorageUnit_I.description>
   <PRF_DigitalStorageUnit_I_Blueprint.label>存儲平台（藍圖）</PRF_DigitalStorageUnit_I_Blueprint.label>
   <PRF_DigitalStorageUnit_I_Frame.label>存儲平台（建造中）</PRF_DigitalStorageUnit_I_Frame.label>
   <PRF_DigitalStorageUnit_I_Frame.description>這個裝置將物品儲存為全息圖，允許在其中存儲無限量的資訊(每個堆疊 10w)。當你的殖民地失去電力時，物品會安全的儲存在裡面，但殖民者不能訪問它們。</PRF_DigitalStorageUnit_I_Frame.description>
 
+  <PRF_ColdStorageUnit_I.label>封存儲存單元</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>採用質能轉換技術，可存放 10,000 疊物品，每疊耗電 10 瓦。停電時已存入的物品仍會保留，但無法繼續存入。別把它弄壞了。\n\n物品不會以實體形式留在設備裡，殖民者無法直接取用。請使用 I/O 連接埠。</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>I/O 推送器</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>改裝的 I/O 連接埠，可將物品直接推到相鄰一格，例如輸送帶或地面。不必另外安裝提取器，可節省空間。它主要用於輸出。</PRF_IOPPusher_I.description>
+  <PRF_IOPort_II.label>進階 I/O 連接埠</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>數位儲存單元的互動連接埠。殖民者可以透過它要求相連儲存單元裡的任何物品。</PRF_IOPort_II.description>
+  <PRF_ItemSlide.label>物品投料槽</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>殖民者或無人機可以透過投料槽向正對的輸送帶供料，不必另外設置儲存區和提取器。它相當於一塊會自動把物品推上輸送帶的小型儲存區。</PRF_ItemSlide.description>
+  <PRF_SteelCrate_I.label>小型鋼製儲物箱</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>小型鋼製儲物箱，可存放 32 疊物品。儲存的物品不會因露天存放而劣化。</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>小型木製儲物箱</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>簡易小型木製儲物箱，可存放 8 疊物品。儲存的物品不會因露天存放而劣化。</PRF_WoodCrate_I.description>
 </LanguageData>
 

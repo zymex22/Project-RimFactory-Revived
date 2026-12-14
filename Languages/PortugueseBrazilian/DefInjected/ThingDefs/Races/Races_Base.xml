@@ -2,4 +2,5 @@
 <LanguageData>
     <PRFDrone.label>drone</PRFDrone.label>
     <PRFDrone.description>Um pequeno drone, que voa baixo.</PRFDrone.description>
+  <PRFDrone.tools.0.label>cabeça</PRFDrone.tools.0.label>
 </LanguageData>

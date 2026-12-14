@@ -13,8 +13,16 @@
     <PRF_SteelCrate_II.description>64칸에 해당하는 용량을 지닌 커다란 상자.\n저장된 물건은 야외에서도 손상되지 않습니다.</PRF_SteelCrate_II.description>
 
     <PRF_DigitalStorageUnit_I.label>디지털 스토리지 유닛</PRF_DigitalStorageUnit_I.label>
-    <PRF_DigitalStorageUnit_I.description>최대 768칸에 해당하는 용량을 지녔습니다.\n한 칸에 10W의 전력을 소모합니다.\n\n전기가 끊어질 경우 이미 저장된 물건에 이상이 가진 않지만, 물건을 추가로 보관하진 못합니다.</PRF_DigitalStorageUnit_I.description>
+    <PRF_DigitalStorageUnit_I.description>물질과 에너지를 변환하는 저장 장치입니다. 기본 용량은 물품 768더미이며, 더미 한 개당 전력 10W를 소모합니다. 정전이 나도 보관 중인 물품은 안전하지만 새 물품은 넣을 수 없습니다. 고장 나지 않도록 주의하세요.</PRF_DigitalStorageUnit_I.description>
    
     <PRF_IOPort_I.label>입출력 포트</PRF_IOPort_I.label>
     <PRF_IOPort_I.description>디지털 스토리지 유닛과 연결되는 운반 통로.\n맵에 존재하는 어떤 디지털 스토리지와도 물건을 원격으로 보관하거나 꺼내올 수 있습니다.</PRF_IOPort_I.description>
+  <PRF_ColdStorageUnit_I.label>아카이브 저장 장치</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>물질과 에너지를 변환하는 저장 장치입니다. 물품 10,000더미를 보관할 수 있으며 더미당 10W를 소비합니다. 정전 시 보관 중인 물품은 안전하지만 새 물품은 넣을 수 없습니다. 고장 나지 않도록 주의하세요.\n\n보관된 물품이 맵에 놓이지 않으므로 정착민이 직접 꺼낼 수 없습니다. 입출력 포트를 이용하세요.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>입출력 푸셔</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>물품을 바로 옆 칸이나 컨베이어 벨트로 밀어내는 개조 입출력 포트입니다. 별도의 흡입기가 필요 없어 공간을 절약합니다. 주로 출력용으로 사용합니다.</PRF_IOPPusher_I.description>
+  <PRF_IOPort_II.label>고급 입출력 포트</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>디지털 스토리지 유닛에 연결하는 대화형 입출력 포트입니다. 정착민이 연결된 저장 장치에서 원하는 물품을 요청할 수 있습니다.</PRF_IOPort_II.description>
+  <PRF_ItemSlide.label>물품 투입구</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>정착민이나 드론이 마주 보는 벨트에 물품을 올려놓을 수 있게 해 주는 투입구입니다. 비축 구역이나 흡입기를 따로 설치할 필요 없이 물품을 모아 벨트로 자동 공급합니다.</PRF_ItemSlide.description>
 </LanguageData>

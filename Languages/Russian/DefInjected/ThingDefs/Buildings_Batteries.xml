@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>аккумулятор 4k</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>Вмещает 4 000 ватт-суток, почти как семь обычных аккумуляторов. КПД зарядки — 50%. Может взорваться под дождём.</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>аккумулятор 16k</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>Вмещает 16 000 ватт-суток, почти как двадцать семь обычных аккумуляторов. КПД зарядки — 50%. Может взорваться под дождём.</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>аккумулятор 64k</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>Прочный аккумулятор на 64 000 ватт-суток с КПД зарядки 90%. Защита от воды позволяет устанавливать его на улице, хотя за такую возможность придётся заплатить.</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>аккумулятор 256k</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>Аккумулятор невероятной ёмкости на 256 000 ватт-суток. ИИ практически устраняет потери при зарядке. Он защищён от воды, не ломается и на удивление красив. Но берегитесь короткого замыкания!</PRF_256k_Battery.description>
+</LanguageData>

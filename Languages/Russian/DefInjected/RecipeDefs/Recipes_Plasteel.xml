@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_RefinePlasteel.label>выплавить пласталь</PRF_RefinePlasteel.label>
+  <PRF_RefinePlasteel.description>Получить пласталь из стали и химтоплива.</PRF_RefinePlasteel.description>
+  <PRF_RefinePlasteel.jobString>Выплавляет пласталь.</PRF_RefinePlasteel.jobString>
+</LanguageData>

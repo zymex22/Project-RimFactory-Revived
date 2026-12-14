@@ -11,4 +11,5 @@
  
     <PRF_Floorspotlight.label>바닥 조명</PRF_Floorspotlight.label>
     <PRF_Floorspotlight.description>주변을 밝혀주는 전등.\n실내뿐만 아니라 옥외 설치도 가능합니다.\n컬러 조명 연구를 완료했다면 빛의 색상도 전환할 수 있습니다.</PRF_Floorspotlight.description>
+  <PRF_SunWallLight.comps.4.offMessage>식물 휴면 시간에 꺼짐</PRF_SunWallLight.comps.4.offMessage>
 </LanguageData>

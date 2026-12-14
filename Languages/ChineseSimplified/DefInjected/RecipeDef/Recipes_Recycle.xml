@@ -20,4 +20,7 @@
     <PRF_Destroy_Chunks.description>压碎不需要的石块将其完全摧毁.</PRF_Destroy_Chunks.description>
     <PRF_Destroy_Chunks.jobString>正在熔炼石块.</PRF_Destroy_Chunks.jobString>
     
+  <PRF_Destroy_Anything.label>销毁物品</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>快速销毁不需要的物品。\n执行清单前请先设好筛选条件，以免殖民者把贵重物品也销毁。</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>正在销毁物品。</PRF_Destroy_Anything.jobString>
 </LanguageData>

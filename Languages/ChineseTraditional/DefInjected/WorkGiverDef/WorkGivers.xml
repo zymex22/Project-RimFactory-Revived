@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DoBillsPRF_MineShaft.label>在礦井作業</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>採礦</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>正在採礦</DoBillsPRF_MineShaft.gerund>
+  <DoBillsRoboticMachiningTable.label>在機器人加工台執行工作</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.verb>加工</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>正在加工</DoBillsRoboticMachiningTable.gerund>
+</LanguageData>

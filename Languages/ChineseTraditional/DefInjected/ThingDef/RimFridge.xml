@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>冷藏數位儲存單元</PRFCoolDSU.label>
+  <PRFCoolDSU.description>具備冷藏功能的數位儲存單元，可存放 512 疊食物，每疊耗電 10 瓦。停電時已存入的物品仍會保留，但無法繼續存入。</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>冷藏 I/O 連接埠</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>數位儲存單元的進階連接埠，可與地圖上的儲存單元遠端交換物品，並支援配套冷藏設備。</PRF_IOPort_IFridge.description>
+</LanguageData>

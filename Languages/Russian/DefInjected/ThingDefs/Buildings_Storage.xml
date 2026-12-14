@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_WoodCrate_II.label>Cкладской ящик</PRF_WoodCrate_II.label>
+  <PRF_WoodCrate_II.label>большой деревянный ящик</PRF_WoodCrate_II.label>
   <PRF_WoodCrate_II.description>Гигантский ящик, который может хранить 16 стаков. Предметы, хранящиеся в ящике, не ухудшаются.</PRF_WoodCrate_II.description>
 
-  <PRF_SteelCrate_II.label>Уплотненный складской ящик</PRF_SteelCrate_II.label>
+  <PRF_SteelCrate_II.label>большой стальной ящик</PRF_SteelCrate_II.label>
   <PRF_SteelCrate_II.description>Гигантский ящик, который может хранить 64 стаков. Предметы, хранящиеся в ящике, не ухудшаются.</PRF_SteelCrate_II.description>
   
   <IndustrialStorageUnit.label>Промышленное хранилище (устаревшее)</IndustrialStorageUnit.label>
   <IndustrialStorageUnit.description>Это здание будет устаревшим в релизе. Пожалуйста, используйте грузовую платформу.</IndustrialStorageUnit.description>
   
-  <PRF_DigitalStorageUnit_I.label>Грузовая платформа</PRF_DigitalStorageUnit_I.label>
-  <PRF_DigitalStorageUnit_I.description>Хранит бесконечное количество предметов. Потребляет 10 Вт энергии за каждый стак, который он держит. Когда ваша колония теряет силу, предметы будут сохранены внутри, но здание перестанет тянуть предметы в центральную ячейку.</PRF_DigitalStorageUnit_I.description>
+  <PRF_DigitalStorageUnit_I.label>цифровое хранилище</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>Хранилище на основе преобразования вещества и энергии. Вмещает по умолчанию 768 стопок и потребляет 10 Вт на стопку. При отключении питания предметы внутри сохранятся, но добавлять новые будет нельзя. Берегите установку.</PRF_DigitalStorageUnit_I.description>
 
+  <PRF_ColdStorageUnit_I.label>архивное хранилище</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Хранилище на основе преобразования вещества и энергии. Вмещает до 10 000 стопок и потребляет 10 Вт на стопку. При отключении питания предметы внутри сохранятся, но добавлять новые будет нельзя. Берегите установку.\n\nПредметы в архиве не находятся на карте. Поселенцам для доступа к ним нужны порты ввода-вывода.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>толкатель ввода-вывода</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Модифицированный порт выводит предметы сразу в соседнюю клетку, на конвейер или на пол, экономя место для извлекателя. Служит главным образом для выгрузки.</PRF_IOPPusher_I.description>
+  <PRF_IOPort_II.label>продвинутый порт ввода-вывода</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Интерактивный порт цифрового хранилища. Поселенцы могут запрашивать через него любые предметы из подключённого хранилища.</PRF_IOPort_II.description>
+  <PRF_ItemSlide.label>загрузочный лоток</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Поселенцы и дроны загружают через лоток предметы на конвейер перед ним. Лоток сам подаёт на ленту лежащие в нём предметы, поэтому отдельная зона хранения и извлекатель не нужны.</PRF_ItemSlide.description>
+  <PRF_SteelCrate_I.label>малый стальной ящик</PRF_SteelCrate_I.label>
+  <PRF_SteelCrate_I.description>Небольшой стальной ящик на 32 стопки. Предметы внутри не портятся от пребывания под открытым небом.</PRF_SteelCrate_I.description>
+  <PRF_WoodCrate_I.label>малый деревянный ящик</PRF_WoodCrate_I.label>
+  <PRF_WoodCrate_I.description>Простой небольшой деревянный ящик на 8 стопок. Предметы внутри не портятся от пребывания под открытым небом.</PRF_WoodCrate_I.description>
 </LanguageData>

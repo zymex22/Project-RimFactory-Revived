@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Destroy_Anything.label>уничтожить предметы</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>Быстро уничтожает ненужные предметы.\nПеред началом работы настройте фильтр, чтобы поселенцы не уничтожили ценные вещи.</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>Уничтожает предметы.</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>уничтожить каменные глыбы</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>Раздробить ненужные каменные глыбы в пыль.</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>Дробит каменные глыбы.</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>переработать одежду</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>Переработать одежду обратно в сырьё.</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>Перерабатывает одежду.</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>переработать оружие</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>Переработать оружие обратно в сырьё.</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>Переплавляет оружие.</PRF_Recycle_Weapon.jobString>
+</LanguageData>

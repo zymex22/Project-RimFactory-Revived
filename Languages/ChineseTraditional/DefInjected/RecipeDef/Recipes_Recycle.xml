@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Destroy_Anything.label>銷毀物品</PRF_Destroy_Anything.label>
+  <PRF_Destroy_Anything.description>快速銷毀不需要的物品。\n執行工作前請先設定篩選條件，以免殖民者也銷毀貴重物品。</PRF_Destroy_Anything.description>
+  <PRF_Destroy_Anything.jobString>正在銷毀物品。</PRF_Destroy_Anything.jobString>
+  <PRF_Destroy_Chunks.label>銷毀岩塊</PRF_Destroy_Chunks.label>
+  <PRF_Destroy_Chunks.description>將多餘的岩塊搗成粉末。</PRF_Destroy_Chunks.description>
+  <PRF_Destroy_Chunks.jobString>正在粉碎岩塊。</PRF_Destroy_Chunks.jobString>
+  <PRF_Recycle_Apparel.label>回收服裝</PRF_Recycle_Apparel.label>
+  <PRF_Recycle_Apparel.description>將服裝分解成原料。</PRF_Recycle_Apparel.description>
+  <PRF_Recycle_Apparel.jobString>正在回收服裝。</PRF_Recycle_Apparel.jobString>
+  <PRF_Recycle_Weapon.label>回收武器</PRF_Recycle_Weapon.label>
+  <PRF_Recycle_Weapon.description>將武器分解成原料。</PRF_Recycle_Weapon.description>
+  <PRF_Recycle_Weapon.jobString>正在熔解武器。</PRF_Recycle_Weapon.jobString>
+</LanguageData>

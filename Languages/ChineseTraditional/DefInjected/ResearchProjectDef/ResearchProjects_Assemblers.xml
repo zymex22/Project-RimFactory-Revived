@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MetalRefining.label>金屬精煉</PRF_MetalRefining.label>
+  <PRF_MetalRefining.description>金屬精煉設備可透過聚合物層壓技術，把化合燃料與鋼鐵結合製成玻璃鋼。</PRF_MetalRefining.description>
+  <PRF_MagneticTape.discoveredLetterTitle>配方資料庫入門</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>你已學會製作和使用磁帶來儲存指令。\n在加工台製作資料碟，用它將工作台上的配方匯入配方資料庫。\n將資料庫放到工作台旁，在想儲存的配方上點選匯入。之後可以將資料庫搬到另一張工作台旁繼續複製配方，或移到要連接的組裝機旁。\n移動資料庫不會遺失已儲存的配方。若將它移出組裝機的連接範圍，組裝機會遺失已設定的工作清單。</PRF_MagneticTape.discoveredLetterText>
+  <PRF_SelfCookingII.label>改良型自動烹飪</PRF_SelfCookingII.label>
+  <PRF_SelfCookingII.description>第二級自動烹飪技術，可讓自動廚具製作出品質更高的食物。</PRF_SelfCookingII.description>
+  <PRF_SelfCorrectingAssemblersII.label>智慧量子組裝機</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>學會製作兩種自適應組裝機。一種速度極快，但產物品質很低。另一種工作較慢，但初始品質較好。</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>組裝機入門</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>你已解鎖第一台真正的組裝機。原則上，它可以製作各類工作台能生產的物品。用配方資料庫複製工作台上的配方，將資料庫放在組裝機旁即可新增工作。\n組裝機會消耗輸入物品，無法原樣歸還同一件物品。因此，Mend and Recycle 等必須歸還輸入物品的配方無法使用。\n\n這台組裝機的技能等級為 10，只會讀取要求 10 級以下或等於 10 級的配方。較高級的組裝機技能也較高。\n這台組裝機的速度固定，不會像下一級組裝機那樣逐步提升。</PRF_UniversalAutocrafting.discoveredLetterText>
+</LanguageData>

@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_AutomaticFarmingII.label>PRF：灑水器</PRF_AutomaticFarmingII.label>
-  <PRF_AutomaticFarmingII.description>學習如何製作灑水器，幫助植物更快（輕微的）生長。</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingII.label>改良型自動化農業</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>進一步改良自動化農業技術。改良的工作無人機能更細緻地照料農田，大幅提高作物產量。</PRF_AutomaticFarmingII.description>
 
-  <PRF_AutomaticFarmingI.label>PRF：自動化農場</PRF_AutomaticFarmingI.label>
-  <PRF_AutomaticFarmingI.description>學習如何建造耕作機用於維護中等大小的農田。</PRF_AutomaticFarmingI.description>
+  <PRF_AutomaticFarmingI.label>自動化農業</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>農業無人機可改善耕作流程、提高產量並監測作物生長。感測器及數位影像設備可協助農民更完整地掌握農田狀況。</PRF_AutomaticFarmingI.description>
 
 </LanguageData>
 

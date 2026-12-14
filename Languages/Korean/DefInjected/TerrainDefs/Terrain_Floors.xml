@@ -13,4 +13,16 @@
 
     <PRF_StripedTileLeft.label>철제 타일 (하향 줄무늬)</PRF_StripedTileLeft.label>
     <PRF_StripedTileLeft.description>위험 구역을 나타내기 위해 노란색 줄무늬가 그려진 철제 타일입니다.</PRF_StripedTileLeft.description>
+  <PRF_ConcreteBlack.description>저렴하고 빠르게 시공할 수 있는 거친 콘크리트입니다.
+
+색을 입힌 이 콘크리트는 시공에 시간이 조금 더 걸리지만 보기 좋습니다.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.description>저렴하고 빠르게 시공할 수 있는 거친 콘크리트입니다.
+
+색을 입힌 이 콘크리트는 시공에 시간이 조금 더 걸리지만 보기 좋습니다.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.description>저렴하고 빠르게 시공할 수 있는 거친 콘크리트입니다.
+
+색을 입힌 이 콘크리트는 시공에 시간이 조금 더 걸리지만 보기 좋습니다.</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.description>저렴하고 빠르게 시공할 수 있는 거친 콘크리트입니다.
+
+색을 입힌 이 콘크리트는 시공에 시간이 조금 더 걸리지만 보기 좋습니다.</PRF_ConcreteYellow.description>
 </LanguageData>

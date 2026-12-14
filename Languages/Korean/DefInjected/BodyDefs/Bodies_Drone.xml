@@ -1,4 +1,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
     <PRFDrone.label>드론</PRFDrone.label>
+  <PRFDrone.corePart.parts.0.parts.0.parts.1.customLabel>왼쪽 시각 센서</PRFDrone.corePart.parts.0.parts.0.parts.1.customLabel>
+  <PRFDrone.corePart.parts.0.parts.0.parts.2.customLabel>오른쪽 시각 센서</PRFDrone.corePart.parts.0.parts.0.parts.2.customLabel>
+  <PRFDrone.corePart.parts.0.parts.0.parts.3.customLabel>왼쪽 청각 센서</PRFDrone.corePart.parts.0.parts.0.parts.3.customLabel>
+  <PRFDrone.corePart.parts.0.parts.0.parts.4.customLabel>오른쪽 청각 센서</PRFDrone.corePart.parts.0.parts.0.parts.4.customLabel>
+  <PRFDrone.corePart.parts.1.customLabel>왼쪽 팔 관절</PRFDrone.corePart.parts.1.customLabel>
+  <PRFDrone.corePart.parts.1.parts.0.customLabel>왼팔</PRFDrone.corePart.parts.1.parts.0.customLabel>
+  <PRFDrone.corePart.parts.1.parts.0.parts.0.customLabel>왼쪽 집게</PRFDrone.corePart.parts.1.parts.0.parts.0.customLabel>
+  <PRFDrone.corePart.parts.2.customLabel>오른쪽 팔 관절</PRFDrone.corePart.parts.2.customLabel>
+  <PRFDrone.corePart.parts.2.parts.0.customLabel>오른팔</PRFDrone.corePart.parts.2.parts.0.customLabel>
+  <PRFDrone.corePart.parts.2.parts.0.parts.0.customLabel>오른쪽 집게</PRFDrone.corePart.parts.2.parts.0.parts.0.customLabel>
+  <PRFDrone.corePart.parts.3.customLabel>왼쪽 프로펠러</PRFDrone.corePart.parts.3.customLabel>
+  <PRFDrone.corePart.parts.3.parts.0.customLabel>왼쪽 프로펠러 날개</PRFDrone.corePart.parts.3.parts.0.customLabel>
+  <PRFDrone.corePart.parts.4.customLabel>오른쪽 프로펠러</PRFDrone.corePart.parts.4.customLabel>
+  <PRFDrone.corePart.parts.4.parts.0.customLabel>오른쪽 프로펠러 날개</PRFDrone.corePart.parts.4.parts.0.customLabel>
 </LanguageData>

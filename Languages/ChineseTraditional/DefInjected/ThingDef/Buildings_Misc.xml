@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>地面投射燈</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>用於照亮周圍區域的電燈，室內外均可使用。研究彩色照明後可選擇不同顏色。</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>工業照明燈</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>強力電燈，可照亮廣大的室內或室外區域，適合大型工廠。\n研究彩色照明後可以變更顏色。</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>進階壁掛太陽燈</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>工業壁燈，光照足以栽種作物，但耗電量很大。夜間會自動關閉。</PRF_SunWallLight.description>
+  <PRF_WallLight.label>進階壁燈</PRF_WallLight.label>
+  <PRF_WallLight.description>壁掛式電燈，提供工作和移動所需的光線。可裝在不同方向的牆上，適合狹小空間。\n研究彩色照明後可以變更顏色。</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>植物休眠期間關閉</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

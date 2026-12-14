@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkII.label>深礦機</PRF_DeepQuarry_mkII.label>
-  <PRF_DeepQuarry_mkII.description>自動採礦機，不斷從地下挖掘礦物，包括石塊、原材料等。每6小時生產一次隨機資源。</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkII.label>脈衝鑽機 Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>自動採礦設備，會持續從地下開採岩塊、原料或元件。約每 3 小時產出一項隨機資源。\n\n警告：自動採礦可能引來蟲族！</PRF_DeepQuarry_mkII.description>
   <PRF_DeepQuarry_Blueprint.label>深礦機（藍圖）</PRF_DeepQuarry_Blueprint.label>
   <PRF_DeepQuarry_Frame.label>深礦機（建造中）</PRF_DeepQuarry_Frame.label>
   <PRF_DeepQuarry_Frame.description>自動採礦機，不斷從地下挖掘礦物，包括石塊、原材料等。每6小時生產一次隨機資源。</PRF_DeepQuarry_Frame.description>
@@ -13,5 +13,21 @@
   <PRF_FuelingMachine_Frame.label>燃料補充機（建造中）</PRF_FuelingMachine_Frame.label>
   <PRF_FuelingMachine_Frame.description>裝了機械手臂的機器，可以自動為建築物供料.</PRF_FuelingMachine_Frame.description>
 
+  <PRF_FurnaceI.label>高爐</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>簡單的早期熔爐，可焚燒多餘衣物，並把原料熔煉成可用材料。\n\n自動從周圍一格的白色區域取得物品，並將成品送到指定的黃色輸出格。請及時清空輸出格，以免堵住。\n以木材為燃料。</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>工業熔爐</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>第二代工業熔爐，可焚燒物品及熔煉原料。需要燃料和電力，效率比上一代高。</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>進階熔爐</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>先進的熔爐，可比前兩代更快焚燒物品和熔煉原料。\n\n是 Project RimFactory 中最快的熔爐，可匯入電力熔爐及焚化爐的所有配方。</PRF_FurnaceIII.description>
+  <PRF_MetalRefinery.label>金屬精煉機</PRF_MetalRefinery.label>
+  <PRF_MetalRefinery.description>利用聚合物層壓技術製造稀有金屬的精煉設備。</PRF_MetalRefinery.description>
+  <PRF_MrTsArtMachine.label>Thornsworth 的藝術機</PRF_MrTsArtMachine.label>
+  <PRF_MrTsArtMachine.description>Thornsworth 的藝術機，藝術技能等級為 14。\nThorny 熱愛 3D 印表機，也喜歡用大批組裝機創作藝術。他生前製作了這台機器，如今它終於可繼續創作大量雕塑。\n安息吧，Thornsworth（2020）。</PRF_MrTsArtMachine.description>
+  <PRF_PartAssembler.label>基礎組裝機</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>依預設配方製作零件供後續加工使用，包括元件及 PRF 專用零件。</PRF_PartAssembler.description>
+  <PRF_Recycler.label>智慧回收機</PRF_Recycler.label>
+  <PRF_Recycler.description>可回收幾乎所有服裝和武器，將其還原為可用材料。回收過程會損失部分材料。</PRF_Recycler.description>
+  <PRF_StoneWorks.label>工業自動石材加工機</PRF_StoneWorks.label>
+  <PRF_StoneWorks.description>類似數控雕刻機的自動設備，可把岩塊加工成石磚，也能製作像樣的藝術品。</PRF_StoneWorks.description>
 </LanguageData>
 

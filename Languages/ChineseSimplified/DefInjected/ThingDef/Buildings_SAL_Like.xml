@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALAutoMinerI.label>S.A.L 自动采矿机</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>改装的 S.A.L，能够执行高难度采矿操作，适合放在深层采矿机前。</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>S.A.L 组装机 Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>二型自动组装机是 S.A.L 系列的主力。设备虽小，却能独立执行配方，制造技能为 12。它制作的艺术品仍然相当粗糙。</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>S.A.L 组装机 Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>第一代 S.A.L 自动组装机，基础制造技能为 5。能制作艺术品，但艺术技能极为有限。\n安装时，让组装机的箭头对准工作台的操作位置。</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>S.A.L 顶级组装机</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>连超凡智能都会为之侧目。这台 S.A.L 的速度超乎常理，适合量产高品质物品。它的价值可能比殖民地其余所有财产加起来还高。也许它会烧毁整个宇宙，也许不会。\n这会不会是迈向疯狂的第一步？！#……</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>S.A.L 超频组装机</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>改装后的自动组装机更重速度，牺牲了品质。殖民地随便找个人都能做得更好，但这台机器快得离谱，而且从不停工休息。</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>S.A.L 超频组装机 Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>高阶超频组装机，让亨利·福特的流水线都黯然失色。成品品质是个笑话，但它能包揽一整队笨蛋的工作。\n“所以它会让你更聪明？”“不，它只是让你更快地做傻事。”</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>S.A.L 自动烹饪机</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>普通组装机也能做出像样的饭菜，这台专用自动烹饪机则做得更快、更精准。</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>S.A.L 艺术机 Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>专为艺术创作设计的自动设备。它使用启发式算法，能以人类望尘莫及的速度制作还算像样的作品。</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>S.A.L 艺术机 Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>高端艺术机的数据库收录了数千年的艺术表达。它能以惊人的速度创作大师级作品，仿佛艺术喷涌而出。</PRF_TheArtMaster.description>
+</LanguageData>

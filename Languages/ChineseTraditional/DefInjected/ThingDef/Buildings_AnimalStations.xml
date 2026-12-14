@@ -19,5 +19,9 @@
   <PRF_GenericAnimalHarvester_Frame.label>通用動物飼養站（建造中）</PRF_GenericAnimalHarvester_Frame.label>
   <PRF_GenericAnimalHarvester_Frame.description>可以從動物身上擠奶/剪毛的高級版本自動飼養站。</PRF_GenericAnimalHarvester_Frame.description>
 
+  <PRF_GenericAnimalHarvester_II.label>太空級牲畜採集機</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>先進的牲畜採集機，可以從動物身上收集各類產物。正面有提取區，增加功率可擴大範圍。安裝 RimFridge 後，設備可冷藏食物以防腐敗。</PRF_GenericAnimalHarvester_II.description>
+  <PRF_Slaughterhouse.label>進階屠宰機</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>先進的機器人屠宰設備，可宰殺牲畜、精確切割並收集肉及其他產物，完成後自動輸出。</PRF_Slaughterhouse.description>
 </LanguageData>
 

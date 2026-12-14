@@ -10,7 +10,7 @@
   <PRF_DroneCultivator_I_Frame.description>耕種機可以在周圍11個方格內自動種植和收穫作物。 它不會受到任何屬性修正的影響。</PRF_DroneCultivator_I_Frame.description>
 
   <PRF_DroneCultivator_II_sun.label>太陽燈耕作機</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>自帶太陽燈的耕種機，可以在周圍11個方格內自動種植和收穫作物。 它不會受到任何屬性修正的影響。</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_II_sun.description>二型自動栽培機配備改良的無人機及太陽燈。無人機能將收成運往範圍內的儲存區、I/O 連接埠或儲物箱。完成專門研究後，無人機的技能可提升至 20 級。</PRF_DroneCultivator_II_sun.description>
   <PRF_DroneCultivator_II_sun_Blueprint.label>太陽燈耕作機（藍圖）</PRF_DroneCultivator_II_sun_Blueprint.label>
   <PRF_DroneCultivator_II_sun_Frame.label>太陽燈耕作機（建造中）</PRF_DroneCultivator_II_sun_Frame.label>
   <PRF_DroneCultivator_II_sun_Frame.description>自帶太陽燈的耕種機，可以在周圍11個方格內自動種植和收穫作物。 它不會受到任何屬性修正的影響。</PRF_DroneCultivator_II_sun_Frame.description>
@@ -23,5 +23,17 @@
   <PRF_Sprinkler_I_Frame.label>灑水器（建造中）</PRF_Sprinkler_I_Frame.label>
   <PRF_Sprinkler_I_Frame.description>一個大範圍的灑水器，每次灑水增加植物生長一小時。 效果是可堆迭的，即使植物休息也可以起作用。</PRF_Sprinkler_I_Frame.description>
 
+  <PRF_DroneCultivator_II.label>無人機栽培機 Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>二型自動栽培機。改良的農業無人機讓自動耕作更有效率。它們會把作物運到範圍內的儲存區、I/O 連接埠或儲物箱。</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>無人機栽培機 Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>三型自動栽培機，配備先進無人機，可進一步提高耕作效率。無人機可把作物運到範圍內的儲存區、I/O 連接埠或儲物箱。</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>奈米栽培機</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>採用工作機械奈米群而非無人機的高科技栽培機。可在種植區或水耕盆內播種、照料及收割，並將收成送到輸出格供後續加工。</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>奈米栽培機（太陽燈）</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>採用工作機械奈米群的高科技栽培機，內建太陽燈。可在種植區或水耕盆內播種、照料及收割，並把收成送到輸出格。</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>奈米栽培機 Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>先進的大型栽培機，使用工作機械奈米群代替無人機。它們可在種植區或水耕設備內播種、照料及收割，並將收成送到輸出格。</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>灑水器 Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>改良的灑水器使用 AI 計算每株植物所需的肥料並加以分配。每輪灑水可讓受影響的植物提前生長 2 小時，效果可累加。</PRF_Sprinkler_II.description>
 </LanguageData>
 

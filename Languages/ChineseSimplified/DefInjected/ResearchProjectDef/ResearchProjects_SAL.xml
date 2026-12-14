@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALGodlyCrafting.label>S.A.L 顶级制造</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>经过严格研究，终于可以制造最精良的设备。顶级制造技术远超世人所知，只有最先进的文明才能创造出这种工程奇迹，但代价是什么？</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>S.A.L 自主制造 I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>学习如何为机器编程，使其能够执行需要专门技能的工作。</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>S.A.L 自动化机器人</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>你已解锁 S.A.L 自动化机器人。\n将它装在工作台旁原本由工人站立的位置，它就会接手工作台上的任务。\n\nS.A.L 的名称用于致敬 Project RimFactory 所源自的 SAL 模组。</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>S.A.L 自主制造 II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>进一步学习自动设备的编程，让它们制造得更快、更精准，产物品质也更高。</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>S.A.L 专业化</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>进一步改良设备程序，让不同 S.A.L 机器能更高效地完成各自擅长的任务。</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>S.A.L 艺术 I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>研究高性能计算和神经网络，让机器制作出像样的艺术品。</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>S.A.L 艺术 II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>结合超频，让神经网络反应更快，大幅提高机器制作的艺术品品质。</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>S.A.L 自主超频 I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>通用 S.A.L 的工作速度往往不够快。为其操作系统增加超频能力可提高产量，但会牺牲部分产物品质。</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>S.A.L 自主烹饪</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>提高自动设备的灵活度和操作精度，使其能高效地代替厨师。</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>S.A.L 自主超频 II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>更快的伺服机构和更强的内部视觉处理系统，让这台 S.A.L 工作得更快。亨利·福特也会为此骄傲。</PRF_SALResearchVIII.description>
+</LanguageData>

@@ -19,4 +19,24 @@
   <StripedTileLeft.label>右工业条纹</StripedTileLeft.label>
   <StripedTileLeft.description>一种涂有黄色条纹以指示关键区域的金属瓷砖.</StripedTileLeft.description>
 
+  <PRF_ConcreteBlack.label>黑色混凝土</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>粗糙的混凝土，造价低，铺设快。
+
+这种彩色混凝土铺设稍慢，但更美观。</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>深灰色混凝土</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>粗糙的混凝土，造价低，铺设快。
+
+这种彩色混凝土铺设稍慢，但更美观。</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>白色混凝土</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>粗糙的混凝土，造价低，铺设快。
+
+这种彩色混凝土铺设稍慢，但更美观。</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.label>黄色混凝土</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>粗糙的混凝土，造价低，铺设快。
+
+这种彩色混凝土铺设稍慢，但更美观。</PRF_ConcreteYellow.description>
+  <PRF_StripedTileLeft.label>左斜纹地砖</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>带有黄色条纹的金属地砖，用于标示重要区域。</PRF_StripedTileLeft.description>
+  <PRF_StripedTileRight.label>右斜纹地砖</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>带有黄色条纹的金属地砖，用于标示重要区域。</PRF_StripedTileRight.description>
 </LanguageData>

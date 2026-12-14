@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_4k_Battery.label>4k 蓄電池</PRF_4k_Battery.label>
+  <PRF_4k_Battery.description>容量為 4,000 瓦日，約相當於七個一般蓄電池。充電效率為 50%，淋雨會爆炸。</PRF_4k_Battery.description>
+  <PRF_16k_Battery.label>16k 蓄電池</PRF_16k_Battery.label>
+  <PRF_16k_Battery.description>容量為 16,000 瓦日，約相當於二十七個一般蓄電池。充電效率為 50%，淋雨會爆炸。</PRF_16k_Battery.description>
+  <PRF_64k_Battery.label>64k 蓄電池</PRF_64k_Battery.label>
+  <PRF_64k_Battery.description>耐用的高級蓄電池，容量為 64,000 瓦日，充電效率為 90%。防水且可放在戶外，不過價格不菲。</PRF_64k_Battery.description>
+  <PRF_256k_Battery.label>256k 蓄電池</PRF_256k_Battery.label>
+  <PRF_256k_Battery.description>容量高達 256,000 瓦日。整合 AI 的控制系統幾乎消除了充電損耗。它防水、不會故障，外觀也很好看。還是要小心短路！</PRF_256k_Battery.description>
+</LanguageData>

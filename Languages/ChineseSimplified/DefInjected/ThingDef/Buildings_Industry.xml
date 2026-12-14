@@ -7,8 +7,8 @@
   <PRF_MetalRefinery_Frame.label>金属精炼厂（建造中）</PRF_MetalRefinery_Frame.label>
   <PRF_MetalRefinery_Frame.description>通过聚合物层压生产稀有金属的金属精炼厂。</PRF_MetalRefinery_Frame.description>
 
-  <PRF_DeepQuarry_mkII.label>深矿机（中）</PRF_DeepQuarry_mkII.label>
-  <PRF_DeepQuarry_mkII.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料和零部件。每6小时生产一次随机资源。</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkII.label>脉冲钻机 Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>自动采矿设备，会持续从地下开采岩块、原料或元件。约每 3 小时产出一种随机资源。\n\n警告：自动采矿可能引来虫族！</PRF_DeepQuarry_mkII.description>
   <PRF_DeepQuarry_Blueprint.label>深矿机（中）（蓝图）</PRF_DeepQuarry_Blueprint.label>
   <PRF_DeepQuarry_Frame.label>深矿机（中）（建造中）</PRF_DeepQuarry_Frame.label>
   <PRF_DeepQuarry_Frame.description>自动采矿机，不断从地下挖掘矿物，包括石块、原材料和零部件。每6小时生产一次随机资源。</PRF_DeepQuarry_Frame.description>
@@ -82,15 +82,15 @@
   <PRF_256k_Battery_Frame.label>256k电池（建造中）</PRF_256k_Battery_Frame.label>
   <PRF_256k_Battery_Frame.description>可以存储2560000Wd的电池。100%蓄电效率。</PRF_256k_Battery_Frame.description>
 
-  <Building_RTCircuitBreaker_30k.label>超级电容器（30K）</Building_RTCircuitBreaker_30k.label>
-  <Building_RTCircuitBreaker_30k.description>可以存储30000Wd的电池。100%蓄电效率，并且防水。</Building_RTCircuitBreaker_30k.description>
+  <Building_RTCircuitBreaker_30k.label>断路器（30k）</Building_RTCircuitBreaker_30k.label>
+  <Building_RTCircuitBreaker_30k.description>一组自动断路器，可承受最高 30,000 瓦日的放电。触发时自动断开电路。</Building_RTCircuitBreaker_30k.description>
   <Building_RTCircuitBreaker_30k_Blueprint.label>超级电容器（蓝图）</Building_RTCircuitBreaker_30k_Blueprint.label>
   <Building_RTCircuitBreaker_30k_Blueprint_Install.label>超级电容器（蓝图）</Building_RTCircuitBreaker_30k_Blueprint_Install.label>
   <Building_RTCircuitBreaker_30k_Frame.label>超级电容器（蓝图）</Building_RTCircuitBreaker_30k_Frame.label>
   <Building_RTCircuitBreaker_30k_Frame.description>可以存储30000Wd的电池。100%蓄电效率，并且防水。</Building_RTCircuitBreaker_30k_Frame.description>
 
-  <Building_RTCircuitBreaker_300k.label>海克斯电容器（300K）</Building_RTCircuitBreaker_300k.label>
-  <Building_RTCircuitBreaker_300k.description>使用海克斯单元储存电力的电池，可储存30万Wd，并且防水。</Building_RTCircuitBreaker_300k.description>
+  <Building_RTCircuitBreaker_300k.label>断路器（300k）</Building_RTCircuitBreaker_300k.label>
+  <Building_RTCircuitBreaker_300k.description>一组自动断路器，可承受最高 300,000 瓦日的放电。触发时自动断开电路。</Building_RTCircuitBreaker_300k.description>
   <Building_RTCircuitBreaker_300k_Blueprint.label>海克斯电容器（蓝图）</Building_RTCircuitBreaker_300k_Blueprint.label>
   <Building_RTCircuitBreaker_300k_Blueprint_Install.label>海克斯电容器（蓝图）</Building_RTCircuitBreaker_300k_Blueprint_Install.label>
   <Building_RTCircuitBreaker_300k_Frame.label>海克斯电容器（建造中）</Building_RTCircuitBreaker_300k_Frame.label>
@@ -146,4 +146,8 @@
 
 
 
+  <PRF_MrTsArtMachine.label>Thornsworth 的艺术机</PRF_MrTsArtMachine.label>
+  <PRF_MrTsArtMachine.description>Thornsworth 的艺术机，艺术技能等级为 14。\nThorny 热爱 3D 打印机，也喜欢用大批组装机创作艺术。他生前制作了这台机器，如今它终于可以继续创作大量雕塑。\n安息吧，Thornsworth（2020）。</PRF_MrTsArtMachine.description>
+  <PRF_PartAssembler.label>基础组装机</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>按预设配方制作零部件，供后续加工使用，包括元件和 PRF 专用部件等。</PRF_PartAssembler.description>
 </LanguageData>

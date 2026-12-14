@@ -16,7 +16,7 @@
   <PRF_TypeOneAssembler_I_Frame.description>由计算机控制的工作站。需要从配方数据库中读取配方才能正常工作。</PRF_TypeOneAssembler_I_Frame.description>
 
   <PRF_SelfCookerI.label>自动烹饪机</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>各种各样的食品加工模块，可以将成分去皮，切碎，剁碎，混合，烹饪，蒸汽，烧烤和烘烤成或多或少的美味餐食和其他可食用产品。\n\n使用一站式解决方案来满足您所有殖民地的寄养需求，再也不会破坏一顿饭了。 只要看看就行！\n\n 制作速度X1\n 清洁度5 \n 烹饪等级 10</PRF_SelfCookerI.description>
+  <PRF_SelfCookerI.description>工业烹饪机，需要电力和生食材。只能烹调简单食物，烹饪技能为 8，按标准速度工作。\n\n白色格子为原料输入范围，黄色格子为产物输出。</PRF_SelfCookerI.description>
   <PRF_SelfCookerI_Blueprint.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint.label>
   <PRF_SelfCookerI_Blueprint_Install.label>自动烹饪机（蓝图）</PRF_SelfCookerI_Blueprint_Install.label>
   <PRF_SelfCookerI_Frame.label>自动烹饪机（建造中）</PRF_SelfCookerI_Frame.label>
@@ -60,4 +60,8 @@
   <PRF_RecipeDatabase_Frame.description>存储配方供智能工作站使用，也可以从相邻的工作台中导出配方。 我想知道这些按钮都是干什么用的...</PRF_RecipeDatabase_Frame.description>
 
 
+  <PRF_TypeTwoAssembler_II.label>量子组装机（高品质型）</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>升级版组装机。工作起初很慢，但起始品质为普通而非极差，因此能更快提升性能。可从很远的配方数据库读取配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出。</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>量子组装机（超频型）</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>高端组装机，初始速度更快，最终可达到的速度也高于其他组装机，但产物品质较低。可从很远的配方数据库读取配方。\n\n白色格子为输入范围，蓝色格子为数据库范围，黄色格子为输出。</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

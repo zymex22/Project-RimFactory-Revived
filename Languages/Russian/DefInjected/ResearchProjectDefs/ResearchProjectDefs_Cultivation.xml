@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <PRF_AutomaticFarmingII.label>Спринклер</PRF_AutomaticFarmingII.label>
-  <PRF_AutomaticFarmingII.description>Узнайте, как создать спринклеры для небольшого увеличения роста растений.</PRF_AutomaticFarmingII.description>
+  <PRF_AutomaticFarmingII.label>усовершенствованное земледелие</PRF_AutomaticFarmingII.label>
+  <PRF_AutomaticFarmingII.description>Усовершенствованные рабочие дроны тщательнее ухаживают за полями и значительно повышают урожайность.</PRF_AutomaticFarmingII.description>
 
-  <PRF_AutomaticFarmingI.label>Автоматическое сельское хозяйство</PRF_AutomaticFarmingI.label>
-  <PRF_AutomaticFarmingI.description>Узнайте, как создать культиваторы, которые могут автоматически ухаживать за земельными участками среднего размера.</PRF_AutomaticFarmingI.description>
+  <PRF_AutomaticFarmingI.label>автоматизированное земледелие</PRF_AutomaticFarmingI.label>
+  <PRF_AutomaticFarmingI.description>Сельскохозяйственные дроны помогают оптимизировать полевые работы, повысить урожайность и следить за ростом культур. Датчики и цифровые камеры дают более полную картину состояния полей.</PRF_AutomaticFarmingI.description>
 
 </LanguageData>

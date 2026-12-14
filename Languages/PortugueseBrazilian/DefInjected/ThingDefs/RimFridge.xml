@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRFCoolDSU.label>unidade de armazenamento digital refrigerada</PRFCoolDSU.label>
+  <PRFCoolDSU.description>Unidade de armazenamento digital refrigerada com capacidade para até 512 pilhas de alimentos. Consome 10 W por pilha. Se faltar energia, os itens já guardados ficam na unidade, mas ela não aceita novos itens.</PRFCoolDSU.description>
+  <PRF_IOPort_IFridge.label>porta refrigerada de E/S</PRF_IOPort_IFridge.label>
+  <PRF_IOPort_IFridge.description>Porta avançada que recebe e envia itens para unidades de armazenamento digital no mapa. Compatível com os refrigeradores da integração ativa.</PRF_IOPort_IFridge.description>
+</LanguageData>

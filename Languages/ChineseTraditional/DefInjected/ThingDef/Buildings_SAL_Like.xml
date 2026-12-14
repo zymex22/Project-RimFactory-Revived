@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALAutoMinerI.label>S.A.L 自動採礦機</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>改裝的 S.A.L，可執行高階採礦作業，適合放在深層採礦機前。</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>S.A.L 組裝機 Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>二型自動組裝機是 S.A.L 系列的主力。設備雖小，卻能獨立執行配方，製造技能為 12。製作的藝術品仍相當粗糙。</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>S.A.L 組裝機 Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>第一代 S.A.L 自動組裝機，基礎製造技能為 5。能製作藝術品，但藝術技能極為有限。\n安裝時，將組裝機的箭頭對準工作台的操作位置。</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>S.A.L 頂級組裝機</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>連超凡智慧都會為之側目。這台 S.A.L 的速度超乎常理，適合大量生產高品質物品。它的價值可能比殖民地其餘所有財產加起來還高。也許它會燒毀整個宇宙，也許不會。\n這會不會是邁向瘋狂的第一步？！#……</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>S.A.L 超頻組裝機</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>改裝後的自動組裝機重視速度，犧牲了品質。殖民地隨便找個人都能做得更好，但這台機器快得離譜，也不需要休息。</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>S.A.L 超頻組裝機 Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>高階超頻組裝機，讓亨利・福特的生產線都相形失色。成品品質是個笑話，但它能包辦一整隊笨蛋的工作。\n「所以它會讓你更聰明？」「不，它只會讓你更快地做傻事。」</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>S.A.L 自動烹飪機</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>一般組裝機也能做出像樣的飯菜，這台專用自動廚具則更快速、更精準。</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>S.A.L 藝術機 Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>專為藝術創作設計的自動設備。它使用啟發式演算法，能以人類望塵莫及的速度製作還算像樣的作品。</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>S.A.L 藝術機 Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>高階藝術機的資料庫收錄了數千年的藝術表現。它能以驚人的速度創作大師級作品，彷彿藝術火山爆發。</PRF_TheArtMaster.description>
+</LanguageData>

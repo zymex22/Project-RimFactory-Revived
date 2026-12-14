@@ -147,4 +147,16 @@
 
 
 
+  <PRF_FloorInput.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_GreenFloorLampArrow.description>
+  <PRF_RedFloorLampArrow.description>亮度较低的荧光标志，可放在地面上，也可装在机器或其他建筑上。</PRF_RedFloorLampArrow.description>
+  <PRF_FloorInput.label>输入标志</PRF_FloorInput.label>
+  <PRF_FloorOutput.label>输出标志</PRF_FloorOutput.label>
+  <PRF_FloorLampArrow.label>黄色地面箭头</PRF_FloorLampArrow.label>
+  <PRF_FloorLampX.label>红色地面叉号</PRF_FloorLampX.label>
+  <PRF_GreenFloorLampArrow.label>绿色地面箭头</PRF_GreenFloorLampArrow.label>
+  <PRF_RedFloorLampArrow.label>红色地面箭头</PRF_RedFloorLampArrow.label>
 </LanguageData>

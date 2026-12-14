@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_CoreTierO.label>齒輪傳動原理</PRF_CoreTierO.label>
+  <PRF_CoreTierO.description>早期工業化技術，可改良資源收集，將垃圾、原料或廢金屬加工成有用的產物。\n這些早期設備使用齒輪和滑槽，靠木材和煤炭驅動。</PRF_CoreTierO.description>
+  <PRF_CoreTierO.discoveredLetterTitle>早期自動化</PRF_CoreTierO.discoveredLetterTitle>
+  <PRF_CoreTierI.label>歐拉恆等式</PRF_CoreTierI.label>
+  <PRF_CoreTierI.description>萊昂哈德・歐拉發展了連結物理學、幾何學和代數的數學體系。\n利用這些公式，可以自動生產石磚等基礎材料和簡單的藝術品。\n把材料放在白色輸入區域。機器會依工作清單加工，並把成品放到可調整的綠色輸出格。</PRF_CoreTierI.description>
+  <PRF_CoreTierI.discoveredLetterTitle>真正的自動化開始了</PRF_CoreTierI.discoveredLetterTitle>
+  <PRF_CoreTierII.discoveredLetterTitle>機器學習</PRF_CoreTierII.discoveredLetterTitle>
+  <PRF_CoreTierIII.discoveredLetterTitle>二進位系統</PRF_CoreTierIII.discoveredLetterTitle>
+  <PRF_CoreTierIV.label>量子位元技術</PRF_CoreTierIV.label>
+  <PRF_CoreTierIV.description>利用現實本身的量子特性，解決運算需求呈指數成長的問題。</PRF_CoreTierIV.description>
+  <PRF_CoreTierIV.discoveredLetterTitle>量子位元技術：解鎖第四級</PRF_CoreTierIV.discoveredLetterTitle>
+  <PRF_CoreTierIV.discoveredLetterText>量子位元技術帶來了先進運算和尖端設備。這是不是已經接近瘋狂了？接下來會發生什麼？¤%。\n歡迎在工作坊頁面或 Discord 提出建議。\n\n感謝遊玩！</PRF_CoreTierIV.discoveredLetterText>
+  <PRF_CoreTierII.discoveredLetterText>18 世紀發展的數學模型推動了全球工業革命。齒輪傳動和加壓技術讓煤炭及電力可用於大量加工基礎材料。\n莫里茨・馮・雅可比於 1845 年以電動機驅動船隻。1837 年，托馬斯及艾蜜莉・達文波特在美國取得了首項電動機專利，機電技術的潛力隨之受到重視。\n初步的程式設計技術能將工作清單儲存在配方資料庫，再匯入組裝機。\n組裝機和配方資料庫周圍的藍色區域代表資料傳輸範圍。</PRF_CoreTierII.discoveredLetterText>
+  <PRF_CoreTierIII.discoveredLetterText>改良機械技術可以製造更複雜的設備，例如完成工作越多就越快的自適應機器、只開採目標資源的智慧鑽機，以及第一批機械奈米群集設備。\n群集設備每秒會在範圍內隨機挑選幾格執行工作。</PRF_CoreTierIII.discoveredLetterText>
+  <PRF_CoreTierI.discoveredLetterText>萊昂哈德・歐拉發展了連結物理學、幾何學和代數的數學體系。\n利用這些公式，可以自動生產石磚等基礎材料和簡單的藝術品。\n把材料放在白色輸入區域。機器會依工作清單加工，並把成品放到可調整的綠色輸出格。</PRF_CoreTierI.discoveredLetterText>
+  <PRF_CoreTierO.discoveredLetterText>歡迎遊玩 Project RimFactory 測試版！\n\n邀請你展開自動化之旅，從燃燒木材及煤炭的冶煉設備，逐步發展到由 AI 控制、能自我改良的組裝機。\n\n基本用法：將材料放在白色輸入區域，機器便會取用。加工完成後，產物會放在黃色輸出格。\n\n已知最古老的齒輪裝置是安提基特拉機械。人們在 1901 年從一艘約西元前 50 年沉沒的希臘船隻中發現它。約 30 個齒輪組成的系統用來預測日月食等天文現象，也能推算年曆。19 世紀，歐洲的齒輪機械更為先進。直到今天，業界仍使用不依賴電腦的自動化設備。\n\n程式：spdskatr、Nobo、Abnerchen、Little White Mouse、Madara Uchiha、Sn1p3rr3c0n。\n美術：ShotgunFrenzy、Chicken Plucker、Xen、Scythe、totoBrother、"Unknown Alien"、Argon、spdskatr、Thornsworth。\n測試：Malkav、Extrien、Daemon976 及 Steam 志願者。\n翻譯：Natsu_Zirok、十里小飞、AbnerChen、Lucas559-noob。\n特別感謝已離開我們的 Thornsworth 和 Nobo。\n願自動化延續你們的心血。</PRF_CoreTierO.discoveredLetterText>
+</LanguageData>

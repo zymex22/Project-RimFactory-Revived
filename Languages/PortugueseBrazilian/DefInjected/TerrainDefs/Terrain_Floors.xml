@@ -13,4 +13,16 @@
   <PRFFloorComputer.label>Piso AI</PRFFloorComputer.label>
   <PRFFloorComputer.description>Luzes intermitentes assustadoras estão embutidas no chão. Ridiculamente caro. Oferece beleza moderada. Curiosamente, eles são usados ​​até mesmo para ...</PRFFloorComputer.description>
 
+  <PRF_ConcreteBlack.description>Concreto áspero, barato e rápido de colocar.
+
+Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.description>Concreto áspero, barato e rápido de colocar.
+
+Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.description>Concreto áspero, barato e rápido de colocar.
+
+Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.description>Concreto áspero, barato e rápido de colocar.
+
+Esta versão colorida leva um pouco mais de tempo para ser colocada, mas é mais bonita.</PRF_ConcreteYellow.description>
 </LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FermentingBarrel.label>бродильный чан</PRF_FermentingBarrel.label>
+  <PRF_FermentingBarrel.description>Полностью автоматический чан для брожения алкогольных напитков. Сам поддерживает температуру для наилучшего качества.</PRF_FermentingBarrel.description>
+  <PRF_MeatGrinder.label>промышленная мясорубка</PRF_MeatGrinder.label>
+  <PRF_MeatGrinder.description>Точная машина для переработки трупов в мясо, кожу и другие пригодные материалы.</PRF_MeatGrinder.description>
+  <PRF_SelfCookerII.label>современная автоматическая кухня</PRF_SelfCookerII.label>
+  <PRF_SelfCookerII.description>Улучшенные кухонные модули чистят, режут, измельчают, смешивают, варят, готовят на пару, жарят и пекут. Всё необходимое для кухни поселения в одной машине.\n\nГотовит по рецептам электроплиты в полтора раза быстрее, с навыком кулинарии 12.</PRF_SelfCookerII.description>
+  <PRF_SelfCookerIII.label>высокотехнологичная автоматическая кухня</PRF_SelfCookerIII.label>
+  <PRF_SelfCookerIII.description>Передовые кухонные модули чистят, режут, измельчают, смешивают, варят, готовят на пару, жарят и пекут. Одна машина справится со всей кухней поселения.\n\nГотовит вдвое быстрее с навыком кулинарии 20.</PRF_SelfCookerIII.description>
+  <PRF_SelfPrepper.label>промышленный пищевой комбайн</PRF_SelfPrepper.label>
+  <PRF_SelfPrepper.description>Варит и измельчает сырые продукты, подготавливая ингредиенты для готовки и пивоварения.</PRF_SelfPrepper.description>
+</LanguageData>

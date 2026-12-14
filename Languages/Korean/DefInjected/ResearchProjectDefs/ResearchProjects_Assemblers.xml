@@ -20,4 +20,10 @@
     
     <PRF_MetalRefining.label>금속 정제</PRF_MetalRefining.label>
     <PRF_MetalRefining.description>강철과 화학연료를 조합한 고분자 적층 과정을 통해 플라스틸 정련법을 연구합니다.</PRF_MetalRefining.description>
+  <PRF_MagneticTape.discoveredLetterTitle>제작법 데이터베이스 소개</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>지시를 저장하는 자기 테이프를 만들고 사용하는 법을 익혔습니다.\n가공 작업대에서 데이터 디스크를 만드세요. 데이터 디스크는 작업대의 제작법을 제작법 데이터베이스에 가져오는 데 쓰입니다.\n데이터베이스를 작업대 가까이에 설치하고 원하는 제작법을 가져오세요. 다른 작업대로 옮겨 제작법을 더 복사하거나, 연결하려는 조립기 근처로 옮길 수 있습니다.\n옮겨도 저장한 제작법은 그대로 남지만, 데이터베이스를 조립기의 연결 범위 밖으로 옮기면 그 조립기에 설정한 작업 지시가 사라집니다.</PRF_MagneticTape.discoveredLetterText>
+  <PRF_SelfCorrectingAssemblersII.label>양자 지능형 조립기</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>적응형 조립기 두 종류를 제작할 수 있습니다. 하나는 매우 빠르지만 생산품 품질이 낮고, 다른 하나는 느리지만 처음부터 더 좋은 품질로 생산합니다.</PRF_SelfCorrectingAssemblersII.description>
+  <PRF_UniversalAutocrafting.discoveredLetterTitle>조립기 소개</PRF_UniversalAutocrafting.discoveredLetterTitle>
+  <PRF_UniversalAutocrafting.discoveredLetterText>첫 범용 조립기를 해제했습니다. 원칙적으로 작업대에서 만들 수 있는 물품이라면 조립기도 만들 수 있습니다. 작업대의 제작법을 데이터베이스에 복사하고 조립기 근처에 데이터베이스를 두면 그 제작법을 사용할 수 있습니다.\n조립기는 재료를 소모하므로 같은 물품을 그대로 돌려줄 수 없습니다. Mend and Recycle처럼 투입 물품을 되돌려주는 제작법은 사용할 수 없습니다.\n\n이 조립기의 기술 레벨은 10으로, 요구 레벨이 10 이하인 제작법만 표시됩니다. 다음 단계 조립기의 기술 레벨은 더 높습니다.\n이 조립기의 작업 속도는 고정되어 있으며, 다음 단계 조립기처럼 시간이 지나도 빨라지지 않습니다.</PRF_UniversalAutocrafting.discoveredLetterText>
 </LanguageData>

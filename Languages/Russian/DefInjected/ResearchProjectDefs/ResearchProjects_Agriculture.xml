@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AnimalStationsII.label>станции животноводства II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>Второй уровень позволяет собирать больше продукции животноводства, а также автоматизировать забой и контроль размножения.</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>станции животноводства III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>Третий уровень расширяет возможности автоматического сбора продукции и управления поголовьем.</PRF_AnimalStationsIII.description>
+  <PRF_AutomaticFarmingIII.label>передовое автоматизированное земледелие</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>Более эффективное применение механитов и улучшенное управление ИИ позволяют культиваторам работать с усиленными дронами или самостоятельно. Спринклеры тоже работают быстрее.</PRF_AutomaticFarmingIII.description>
+</LanguageData>

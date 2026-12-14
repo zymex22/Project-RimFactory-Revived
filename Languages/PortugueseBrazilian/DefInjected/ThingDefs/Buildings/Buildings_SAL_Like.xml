@@ -23,4 +23,6 @@
 
     <PRF_GodlyCrafter.label>Godly S.A.L Crafter</PRF_GodlyCrafter.label>
     <PRF_GodlyCrafter.description>Funciona tão rapidamente que desafia todas as expectativas. Perfeito para a produção em massa de itens de alta qualidade. Pode ou não incinerar o universo\nEste pode ser o primeiro passo para a insanidade?! # ..</PRF_GodlyCrafter.description>
+  <PRF_SALAutoMinerI.label>mineradora automática S.A.L</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>S.A.L adaptada para operações de mineração avançada. Funciona melhor em frente a uma mineradora profunda.</PRF_SALAutoMinerI.description>
 </LanguageData>

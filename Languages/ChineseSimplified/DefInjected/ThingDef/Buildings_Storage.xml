@@ -31,11 +31,19 @@
   <IndustrialStorageUnit_Frame.label>工业储存单元 (不推荐使用)（建造中）</IndustrialStorageUnit_Frame.label>
   <IndustrialStorageUnit_Frame.description>此版本将在发布中不推荐使用。 请使用货物平台。</IndustrialStorageUnit_Frame.description>
 
-  <PRF_DigitalStorageUnit_I.label>仓储平台</PRF_DigitalStorageUnit_I.label>
-  <PRF_DigitalStorageUnit_I.description>可存储无限的物品。每个存储的物品将增加10w电力消耗。当你的殖民地停电时物品将会安全的存储在平台内，但无法继续存放物品。</PRF_DigitalStorageUnit_I.description>
+  <PRF_DigitalStorageUnit_I.label>数字存储单元</PRF_DigitalStorageUnit_I.label>
+  <PRF_DigitalStorageUnit_I.description>采用质能转换技术，默认可存放 768 堆物品，每堆耗电 10 瓦。断电时已存入的物品不会丢失，但无法继续存入。别把它弄坏了。</PRF_DigitalStorageUnit_I.description>
   <PRF_DigitalStorageUnit_I_Blueprint.label>仓储平台（蓝图）</PRF_DigitalStorageUnit_I_Blueprint.label>
   <PRF_DigitalStorageUnit_I_Frame.label>仓储平台（建造中）</PRF_DigitalStorageUnit_I_Frame.label>
   <PRF_DigitalStorageUnit_I_Frame.description>可存储无限的物品。每个存储的物品将增加10w电力消耗。当你的殖民地停电时物品将会安全的存储在平台内，但无法继续存放物品。</PRF_DigitalStorageUnit_I_Frame.description>
 
 
+  <PRF_ColdStorageUnit_I.label>归档存储单元</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>采用质能转换技术，可存放 10,000 堆物品，每堆耗电 10 瓦。断电时已存入的物品不会丢失，但无法继续存入。别把它弄坏了。\n\n物品不会以实体形式留在设备中，无人能直接取用。请使用 I/O 端口。</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>I/O 推送器</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>改装的 I/O 端口，可将物品直接推到相邻一格，例如传送带或地面。无需额外安装提取器，可节省空间。它主要作为输出端口使用。</PRF_IOPPusher_I.description>
+  <PRF_IOPort_II.label>高级 I/O 端口</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>数字存储单元的交互端口。殖民者可通过它请求相连存储单元中的任意物品。</PRF_IOPort_II.description>
+  <PRF_ItemSlide.label>物品投料槽</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>殖民者或无人机可通过投料槽向正对的传送带供料，无需另设储存区和提取器。它相当于一块会自动把物品推上传送带的小型储存区。</PRF_ItemSlide.description>
 </LanguageData>

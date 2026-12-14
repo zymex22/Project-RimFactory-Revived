@@ -4,4 +4,5 @@
   <PRFDrone.label>дрон</PRFDrone.label>
   <PRFDrone.description>Небольшой, низколетящий дрон.</PRFDrone.description>
 
+  <PRFDrone.tools.0.label>голова</PRFDrone.tools.0.label>
 </LanguageData>

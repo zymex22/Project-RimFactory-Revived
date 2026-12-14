@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BeltsI.label>основы конвейерных сетей</PRF_BeltsI.label>
+  <PRF_BeltsI.description>Перемещение сырья и готовой продукции — монотонная, но необходимая работа. Сеть конвейеров позволяет её автоматизировать.</PRF_BeltsI.description>
+  <PRF_BeltsII.label>базовые системы сортировки</PRF_BeltsII.label>
+  <PRF_BeltsII.description>Автоматическая подача предметов в нужные части фабрики упрощает её планировку.\nОткрывает обычный извлекатель, извлекатель для зон выращивания и разветвитель обычного конвейера.</PRF_BeltsII.description>
+  <PRF_BeltsIII.label>продвинутые системы сортировки</PRF_BeltsIII.label>
+  <PRF_BeltsIII.description>Продвинутая логистика позволяет гибко сортировать предметы.\nОткрывает настенные и подземные конвейеры, разветвители, умные загрузчики, а также извлекатели Mk.II, угловые и настенные извлекатели.</PRF_BeltsIII.description>
+</LanguageData>

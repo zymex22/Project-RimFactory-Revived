@@ -13,4 +13,24 @@
   <PRFFloorComputer.label> AI性別</PRFFloorComputer.label>
   <PRFFloorComputer.description>地板上嵌入了可怕的閃爍燈。極其昂貴。提供適度的美麗。有趣的是，它們甚至被用於...</PRFFloorComputer.description>
 
+  <PRF_ConcreteBlack.label>黑色混凝土</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>粗糙的混凝土，造價低，鋪設快。
+
+這種彩色混凝土鋪設稍慢，但更美觀。</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>深灰色混凝土</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>粗糙的混凝土，造價低，鋪設快。
+
+這種彩色混凝土鋪設稍慢，但更美觀。</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>白色混凝土</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>粗糙的混凝土，造價低，鋪設快。
+
+這種彩色混凝土鋪設稍慢，但更美觀。</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.label>黃色混凝土</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>粗糙的混凝土，造價低，鋪設快。
+
+這種彩色混凝土鋪設稍慢，但更美觀。</PRF_ConcreteYellow.description>
+  <PRF_StripedTileLeft.label>左斜紋地磚</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>帶有黃色條紋的金屬地磚，用於標示重要區域。</PRF_StripedTileLeft.description>
+  <PRF_StripedTileRight.label>右斜紋地磚</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>帶有黃色條紋的金屬地磚，用於標示重要區域。</PRF_StripedTileRight.description>
 </LanguageData>

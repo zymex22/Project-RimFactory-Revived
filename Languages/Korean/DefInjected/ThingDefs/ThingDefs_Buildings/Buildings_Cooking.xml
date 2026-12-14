@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_SelfCookerI.label>산업용 조리기</PRF_SelfCookerI.label>
-    <PRF_SelfCookerI.description>껍질을 벗기고, 다지고, 자르고, 섞고, 요리하고, 찌고, 익히고, 구워서 다양한 식사와 식가공품을 만들 수 있는 가공 모듈의 집합입니다.\n\n정착민들의 필수적인 욕구를 만족시켜줄 수 있는 당신의 원-스탑 설루션과 함께 요리를 망치는 일이 없도록 하세요.\n돌아가는걸 그저 지켜보기만 해도 됩니다!\n\n[입출력]\n흰색 영역 - 재료 탐색 범위\n노란색 영역 - 결과물 배출 구역\n[사양]\n조리 레벨 - 8\n조리 속도 - 1x</PRF_SelfCookerI.description>
+    <PRF_SelfCookerI.description>전력과 생식재료로 간단한 음식을 꾸준히 만드는 산업용 조리기입니다. 조리 기술은 8이고 작업 속도는 기본값입니다.\n\n흰색 칸은 재료 입력 범위, 노란색 칸은 생산품 출력 위치입니다.</PRF_SelfCookerI.description>
   
     <PRF_SelfCookerII.label>현대식 자동 조리기</PRF_SelfCookerII.label>
     <PRF_SelfCookerII.description>껍질을 벗기고, 다지고, 자르고, 섞고, 요리하고, 찌고, 익히고, 구워서 다양한 식사와 식가공품을 만들 수 있는 가공 모듈의 집합입니다.\n\n정착민들의 필수적인 욕구를 만족시켜줄 수 있는 당신의 원-스탑 설루션과 함께 요리를 망치는 일이 없도록 하세요.\n돌아가는걸 그저 지켜보기만 해도 됩니다!\n\n[입출력]\n흰색 영역 - 재료 탐색 범위\n노란색 영역 - 결과물 배출 구역\n[사양]\n조리 레벨 - 12\n조리 속도 - 1.5x\n청결도 - 5</PRF_SelfCookerII.description>

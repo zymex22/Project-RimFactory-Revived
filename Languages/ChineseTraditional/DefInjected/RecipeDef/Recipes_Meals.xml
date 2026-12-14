@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeNutrientPaste.label>製作營養膏</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>從生食材提取養分，製作一份營養膏。</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>正在製作營養膏。</MakeNutrientPaste.jobString>
+  <MakeNutrientPasteBulk.label>製作營養膏 ×10</MakeNutrientPasteBulk.label>
+  <MakeNutrientPasteBulk.description>從生食材提取養分，一次製作 10 份營養膏。</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>正在批次製作營養膏。</MakeNutrientPasteBulk.jobString>
+</LanguageData>

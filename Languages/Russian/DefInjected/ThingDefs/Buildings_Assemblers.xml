@@ -8,9 +8,13 @@
   <PRF_TypeOneAssembler_I.description>Автоматический крафтер управляется компьютером. Читает инструкции рецептов из базы данных рецептов.</PRF_TypeOneAssembler_I.description>
 
   <PRF_SelfCookerI.label>Автоматическая плита</PRF_SelfCookerI.label>
-  <PRF_SelfCookerI.description>Машина, которая может самостоятельно готовить еду. Просто посмотри на это!</PRF_SelfCookerI.description>
+  <PRF_SelfCookerI.description>Промышленная плита работает на электричестве и готовит из сырых продуктов. Доступны только простые блюда. Навык кулинарии — 8, скорость обычная.\n\nБелые клетки обозначают область приёма сырья, жёлтая — место выгрузки.</PRF_SelfCookerI.description>
 
   <PRF_RecipeDatabase.label>База данных рецептов</PRF_RecipeDatabase.label>
   <PRF_RecipeDatabase.description>Сохраняет рецепты для использования интеллектуальными ассемблерами и импортирует рецепты из смежных рабочих таблиц. Интересно, что все кнопки делают ...</PRF_RecipeDatabase.description>
 
+  <PRF_TypeTwoAssembler_II.label>квантовый сборщик (улучшенный)</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>Улучшенный сборщик работает очень медленно, зато начинает с нормального качества вместо ужасного и быстрее совершенствуется. Может читать базы рецептов на большом расстоянии.\n\nБелые клетки обозначают область приёма, синие — область подключения базы рецептов, жёлтая клетка — выгрузку.</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>квантовый сборщик (разогнанный)</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>Сборщик высокого класса начинает работу быстрее других и достигает более высокой скорости, но выпускает продукцию низкого качества. Может читать базы рецептов на большом расстоянии.\n\nБелые клетки обозначают область приёма, синие — область подключения базы рецептов, жёлтая клетка — выгрузку.</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

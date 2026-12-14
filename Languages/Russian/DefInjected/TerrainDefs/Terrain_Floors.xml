@@ -13,4 +13,24 @@
   <PRFFloorComputer.label>ИИ-пол</PRFFloorComputer.label>
   <PRFFloorComputer.description>Страшные мигающие огни встроены в пол. Смешно дорого. Обеспечивает умеренную красоту. Интересно, что они даже используются для...</PRFFloorComputer.description>
 
+  <PRF_ConcreteBlack.label>чёрный бетон</PRF_ConcreteBlack.label>
+  <PRF_ConcreteBlack.description>Грубый бетон, который можно уложить быстро и дёшево.
+
+Цветной вариант укладывается немного дольше, зато выглядит лучше.</PRF_ConcreteBlack.description>
+  <PRF_ConcreteDarkGrey.label>тёмно-серый бетон</PRF_ConcreteDarkGrey.label>
+  <PRF_ConcreteDarkGrey.description>Грубый бетон, который можно уложить быстро и дёшево.
+
+Цветной вариант укладывается немного дольше, зато выглядит лучше.</PRF_ConcreteDarkGrey.description>
+  <PRF_ConcreteWhite.label>белый бетон</PRF_ConcreteWhite.label>
+  <PRF_ConcreteWhite.description>Грубый бетон, который можно уложить быстро и дёшево.
+
+Цветной вариант укладывается немного дольше, зато выглядит лучше.</PRF_ConcreteWhite.description>
+  <PRF_ConcreteYellow.label>жёлтый бетон</PRF_ConcreteYellow.label>
+  <PRF_ConcreteYellow.description>Грубый бетон, который можно уложить быстро и дёшево.
+
+Цветной вариант укладывается немного дольше, зато выглядит лучше.</PRF_ConcreteYellow.description>
+  <PRF_StripedTileLeft.label>плитка с наклоном полос влево</PRF_StripedTileLeft.label>
+  <PRF_StripedTileLeft.description>Металлическая плитка с жёлтыми полосами для обозначения важных зон.</PRF_StripedTileLeft.description>
+  <PRF_StripedTileRight.label>плитка с наклоном полос вправо</PRF_StripedTileRight.label>
+  <PRF_StripedTileRight.description>Металлическая плитка с жёлтыми полосами для обозначения важных зон.</PRF_StripedTileRight.description>
 </LanguageData>

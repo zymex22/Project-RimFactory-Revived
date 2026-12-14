@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>изготовить джин ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>Изготовить джин, 10 порций.</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>Готовит джин.</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>изготовить газировку ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>Изготовить газировку, 10 порций.</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>Готовит газировку.</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>изготовить текилу ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>Изготовить текилу, 10 порций.</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>Готовит текилу.</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>изготовить водку ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>Изготовить водку, 10 порций.</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>Готовит водку.</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>изготовить виски ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>Изготовить виски, 10 порций.</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>Готовит виски.</Brew_VBE_Whiskey.jobString>
+  <Brew_VBE_Cider.label>изготовить сидр ×10</Brew_VBE_Cider.label>
+  <Brew_VBE_Cider.description>Изготовить сидр, 10 порций.</Brew_VBE_Cider.description>
+  <Brew_VBE_Cider.jobString>Готовит сидр.</Brew_VBE_Cider.jobString>
+  <Brew_VFEM_Wine.label>изготовить вино ×10</Brew_VFEM_Wine.label>
+  <Brew_VFEM_Wine.description>Изготовить вино, 10 порций.</Brew_VFEM_Wine.description>
+  <Brew_VFEM_Wine.jobString>Готовит вино.</Brew_VFEM_Wine.jobString>
+  <Brew_VFEV_Mead.label>изготовить медовуху ×10</Brew_VFEV_Mead.label>
+  <Brew_VFEV_Mead.description>Изготовить медовуху, 10 порций.</Brew_VFEV_Mead.description>
+  <Brew_VFEV_Mead.jobString>Готовит медовуху.</Brew_VFEV_Mead.jobString>
+  <Brew_VBE_Ambrandy.label>изготовить Ambrandy ×10</Brew_VBE_Ambrandy.label>
+  <Brew_VBE_Ambrandy.description>Изготовить Ambrandy, 10 порций.</Brew_VBE_Ambrandy.description>
+  <Brew_VBE_Ambrandy.jobString>Готовит Ambrandy.</Brew_VBE_Ambrandy.jobString>
+</LanguageData>

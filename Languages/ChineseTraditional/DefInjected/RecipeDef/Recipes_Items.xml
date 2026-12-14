@@ -17,5 +17,29 @@
   <MakePaperclipsTake75Items.description>生產75個迴紋針。</MakePaperclipsTake75Items.description>
   <MakePaperclipsTake75Items.jobString>正在生產迴紋針(75個)。</MakePaperclipsTake75Items.jobString>
 
+  <MakePRF_DroneModule.label>製作打包無人機</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>製作一個打包無人機。</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>正在製作打包無人機。</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>製作基礎 AI 晶片</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>製作一個基礎 AI 晶片。</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>正在製作基礎 AI 晶片。</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>製作進階 AI 核心</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>製作一個進階 AI 核心。</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>正在製作進階 AI 核心。</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>製作量子位元處理器</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>製作一個量子位元處理器。</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>正在製作量子位元處理器。</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>製作機械臂</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>製作一個機械臂。</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>正在製作機械臂。</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>製作小型機架</MakeSmallFrame.label>
+  <MakeSmallFrame.description>製作用於工廠建築的小型機架。</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>正在製作機架。</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>製作中型機架</MakeMediumFrame.label>
+  <MakeMediumFrame.description>製作用於工廠建築的中型機架。</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>正在製作機架。</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>製作進階機架</MakeLargeFrame.label>
+  <MakeLargeFrame.description>製作用於工廠建築的進階機架。</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>正在製作機架。</MakeLargeFrame.jobString>
 </LanguageData>
 

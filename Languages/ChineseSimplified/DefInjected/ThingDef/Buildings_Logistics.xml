@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>快速传送带</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>改进型传送带，速度是标准传送带的两倍。可将物品卸入储存设施、储存区或空地。\n让一段传送带从侧面接入另一段即可转弯。</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>高速传送带</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>先进传送带，速度是标准传送带的三倍、快速传送带的 1.5 倍。可将物品卸入储存设施、储存区或空地。\n让一段传送带从侧面接入另一段即可转弯。</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Splitter_I.label>传送带分流器</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>使用简单 AI 按筛选条件将传送带上的物品送往不同方向。没有筛选条件时直接分流。设置中的方向表示输出端，必须启用才能使用。</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>地下分流器</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>安装在地下的传送带分流器，工作方式与地面分流器相同，但不占用地面空间。</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>壁内分流器</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>嵌在墙壁中的传送带分流器，可连接地面传送带，工作方式与标准分流器相同。</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_FuelingMachine.label>自动燃料补给器</PRF_FuelingMachine.label>
+  <PRF_FuelingMachine.description>自动补充发电机、火盆和迫击炮等设施的燃料。它会从白色输入格取出燃料，补给黄色输出格上的设施。\n\n适用于带标准补给组件的建筑，也兼容 SoS、CE 等模组中的部分建筑。</PRF_FuelingMachine.description>
+  <PRF_SimplePuller_I.label>物品提取器 Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>从白色输入格取出物品并推到黄色输出格。先设置筛选条件，再启动设备。\n支持储存区、储存设施、各型传送带、I/O 端口等。</PRF_SimplePuller_I.description>
+</LanguageData>

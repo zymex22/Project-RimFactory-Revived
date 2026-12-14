@@ -10,4 +10,6 @@
   <TableRoboticMachining.label>Роботизированный стол обработки</TableRoboticMachining.label>
   <TableRoboticMachining.description>Рабочая станция для создания деталей для зданий автоматизации.</TableRoboticMachining.description>
 
+  <PRF_ResearchTerminal.label>заводской исследовательский терминал</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>Подключается к высокотехнологичному исследовательскому столу как мультианализатор. Сам терминал работает как простой исследовательский стол.\nУскоряет исследования и требуется для некоторых продвинутых заводских технологий.</PRF_ResearchTerminal.description>
 </LanguageData>

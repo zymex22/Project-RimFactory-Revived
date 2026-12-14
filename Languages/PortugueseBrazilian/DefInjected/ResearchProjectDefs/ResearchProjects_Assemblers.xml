@@ -22,4 +22,8 @@
 
     <PRF_MetalRefining.label>Refino de Metal</PRF_MetalRefining.label>
     <PRF_MetalRefining.description>Uma refinaria de metais capaz de produzir metais raros por meio de laminação de polímero, combinando Chemfuel com aço para formar Plasteel</PRF_MetalRefining.description>
+  <PRF_MagneticTape.discoveredLetterTitle>Introdução ao banco de receitas</PRF_MagneticTape.discoveredLetterTitle>
+  <PRF_MagneticTape.discoveredLetterText>Você aprendeu a fabricar e usar fita magnética para guardar instruções.\nFabrique discos de dados na bancada de usinagem e use-os para importar receitas das bancadas para o banco de receitas.\nInstale o banco perto de uma bancada e importe as receitas desejadas. Em seguida, você pode movê-lo para outra bancada para copiar mais receitas ou para perto da montadora que deseja conectar.\nAs receitas permanecem no banco após a mudança. Se afastar o banco das montadoras, elas perderão as ordens configuradas.</PRF_MagneticTape.discoveredLetterText>
+  <PRF_SelfCorrectingAssemblersII.label>montadoras quânticas inteligentes</PRF_SelfCorrectingAssemblersII.label>
+  <PRF_SelfCorrectingAssemblersII.description>Permite fabricar dois tipos de montadora adaptativa. Uma é muito rápida, mas produz itens de baixa qualidade. A outra é lenta, mas começa com qualidade melhor.</PRF_SelfCorrectingAssemblersII.description>
 </LanguageData>

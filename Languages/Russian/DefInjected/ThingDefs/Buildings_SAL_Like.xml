@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALAutoMinerI.label>автоматический добытчик S.A.L</PRF_SALAutoMinerI.label>
+  <PRF_SALAutoMinerI.description>Модифицированный автомат для сложных горных работ. Его лучше всего установить перед глубинной буровой установкой.</PRF_SALAutoMinerI.description>
+  <PRF_AutoCrafter.label>сборщик S.A.L Mk.II</PRF_AutoCrafter.label>
+  <PRF_AutoCrafter.description>Компактный сборщик второго поколения — основа проекта S.A.L. Самостоятельно выполняет рецепты с навыком ремесла 12, но создаёт лишь примитивные произведения искусства.</PRF_AutoCrafter.description>
+  <PRF_AutoCrafterSimple.label>сборщик S.A.L Mk.I</PRF_AutoCrafterSimple.label>
+  <PRF_AutoCrafterSimple.description>Автоматический сборщик S.A.L первого поколения работает с базовым навыком 5. Может создавать произведения искусства, но делает это крайне неумело.\nПри установке направьте стрелку машины на рабочую клетку верстака.</PRF_AutoCrafterSimple.description>
+  <PRF_GodlyCrafter.label>высший сборщик S.A.L</PRF_GodlyCrafter.label>
+  <PRF_GodlyCrafter.description>Машина, способная удивить даже архотеков. Работает с немыслимой скоростью и отлично подходит для массового производства высококачественных вещей. Возможно, стоит дороже всего остального поселения вместе взятого. Может сжечь вселенную. А может, и не сжечь.\nЭто первый шаг к безумию?!#…</PRF_GodlyCrafter.description>
+  <PRF_OverclockedAutoAssembler.label>разогнанный сборщик S.A.L</PRF_OverclockedAutoAssembler.label>
+  <PRF_OverclockedAutoAssembler.description>Разогнанный сборщик жертвует качеством ради скорости. Даже последний дурак в поселении сделает лучше, зато машина работает с безумной скоростью и без перерывов.</PRF_OverclockedAutoAssembler.description>
+  <PRF_OverclockedAutoAssemblerII.label>разогнанный сборщик S.A.L Mk.II</PRF_OverclockedAutoAssemblerII.label>
+  <PRF_OverclockedAutoAssemblerII.description>Продвинутый разогнанный сборщик заставил бы Генри Форда стыдиться своих конвейеров. Качество смешное, зато машина заменяет бригаду балбесов.\n«Так она делает тебя умнее?» «Нет, она позволяет тупить быстрее».</PRF_OverclockedAutoAssemblerII.description>
+  <PRF_SALAutoCooker.label>автоматическая кухня S.A.L</PRF_SALAutoCooker.label>
+  <PRF_SALAutoCooker.description>Обычный сборщик готовит сносно, но специализированная кухня S.A.L делает это быстрее и точнее.</PRF_SALAutoCooker.description>
+  <PRF_TheArtMachine.label>художественный автомат S.A.L Mk.I</PRF_TheArtMachine.label>
+  <PRF_TheArtMachine.description>Специальный автомат применяет эвристические алгоритмы и выдаёт вполне приличное искусство со скоростью, недоступной человеку. Настоящий брандспойт творчества.</PRF_TheArtMachine.description>
+  <PRF_TheArtMaster.label>художественный автомат S.A.L Mk.II</PRF_TheArtMaster.label>
+  <PRF_TheArtMaster.description>Передовой автомат использует базу произведений за несколько тысяч лет и с невероятной скоростью создаёт работы мастерского качества. Настоящее извержение искусства!</PRF_TheArtMaster.description>
+</LanguageData>

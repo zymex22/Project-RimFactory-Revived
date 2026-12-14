@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_CoreTierII.label>PRF：基礎自動化</PRF_CoreTierII.label>
-  <PRF_CoreTierII.description>學習自動化機械的基礎知識，邁向通往工業化殖民地的大門。</PRF_CoreTierII.description>
+  <PRF_CoreTierII.label>機器學習</PRF_CoreTierII.label>
+  <PRF_CoreTierII.description>能夠預測結果的機器可以解決許多設計問題。想像一下能自我改良的機器……\n若要繼續研究，需將工廠研究終端連接到高科技研究台。</PRF_CoreTierII.description>
 
   <PRF_MachineLearning.label>PRF：機械學習</PRF_MachineLearning.label>
   <PRF_MachineLearning.description>讓工作站通過機械學習提高工作效率。</PRF_MachineLearning.description>
   
-  <PRF_CoreTierIII.label>哥德巴赫假說</PRF_CoreTierIII.label>
-  <PRF_CoreTierIII.description>"可以從兩個素數之和形成任何等於或大於4的整數。"\n\解鎖一系列新的研究項目.</PRF_CoreTierIII.description>
+  <PRF_CoreTierIII.label>二進位系統</PRF_CoreTierIII.label>
+  <PRF_CoreTierIII.description>只要有足夠多的 0 和 1，就能用它們的序列表示任何事物。</PRF_CoreTierIII.description>
 
   <PRFQuantumComputing.label>量子計算</PRFQuantumComputing.label>
   <PRFQuantumComputing.description>解如何創建量子計算機來幫助研究項目.</PRFQuantumComputing.description>

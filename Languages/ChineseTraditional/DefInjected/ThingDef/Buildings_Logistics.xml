@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>快速輸送帶</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>改良型輸送帶，速度是標準輸送帶的兩倍。可將物品卸入儲存設施、儲存區或空地。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>高速輸送帶</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>先進輸送帶，速度是標準輸送帶的三倍、快速輸送帶的 1.5 倍。可將物品卸入儲存設施、儲存區或空地。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>地下輸送帶出口</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>連接地下和地面輸送帶，讓物品回到地面。若出口沒有接輸送帶，物品會卸到地上。</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>地下輸送帶入口</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>連接地面輸送帶和地下輸送帶，讓物品進入地下通道。</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>輸送帶</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>工業輸送帶會沿指定方向運送物品，可替代殖民者的搬運工作。末端可把物品卸到儲存設施、儲存區或有空位的地面。\n讓一段輸送帶從側面接入另一段即可轉彎。</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>輸送帶分流器</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>以簡易 AI 依篩選條件將輸送帶上的物品導向不同方向。未設定篩選時直接分流。設定中的方向代表輸出端，必須啟用才能使用。</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>地下分流器</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>安裝在地下的輸送帶分流器，運作方式與地面分流器相同，但不占地面空間。</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>牆內分流器</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>裝在牆內的輸送帶分流器，可連接地面輸送帶，運作方式與標準分流器相同。</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>地下輸送帶</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>在地下通道裡搬運物品。可穿過牆壁、機器和其他輸送帶下方，且不會跟它們連接。\n只有在連接地面輸送帶時才需要入口和出口。</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>牆內輸送帶</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>物品可以穿牆而過！可橫穿牆壁，也可沿牆內運輸。物品到達末端時，若地面有空位便會卸到地上。</PRF_Conveyor_Wall_I.description>
+  <PRF_GrowzonePuller_I.label>種植區提取器</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>專門提取相鄰種植區的物品。必須與種植區相接才能運作。</PRF_GrowzonePuller_I.description>
+  <PRF_SimplePuller_I.label>物品提取器 Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>從白色輸入格提取物品並推到黃色輸出格。請先設定篩選條件再啟動。\n可搭配儲存區、儲存設施、各型輸送帶、I/O 連接埠等使用。</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_II.label>物品提取器 Mk.II</PRF_SimplePuller_II.label>
+  <PRF_SimplePuller_II.description>運作更快的改良版提取器。從白色輸入格取出物品，推到黃色輸出格。可連接多種設備。</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II_Side.label>轉角物品提取器</PRF_SimplePuller_II_Side.label>
+  <PRF_SimplePuller_II_Side.description>可將傳送方向轉 90 度的提取器。其餘功能與一般提取器相同，放置後可以切換方向。</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>牆內物品提取器</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>可當作牆壁使用的提取器。從白色輸入格提取物品，推到黃色輸出格。隔熱性足以用於冷凍庫，結構也安全，可用於監獄。</PRF_SimplePuller_II_Wall.description>
+</LanguageData>

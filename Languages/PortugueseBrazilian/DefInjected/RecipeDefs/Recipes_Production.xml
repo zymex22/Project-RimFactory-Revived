@@ -27,4 +27,10 @@
     <PRF_MarbleBlocksBulk.label>fazer blocos de mármore a granel</PRF_MarbleBlocksBulk.label>
     <PRF_MarbleBlocksBulk.description>Corte pedaços de mármore em blocos de mármore utilizáveis ​​a granel.</PRF_MarbleBlocksBulk.description>
     <!--<PRF_MarbleBlocksBulk.jobString></PRF_MarbleBlocksBulk.jobString> !-->
+  <PRF_GraniteBlocksBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Cortando blocos a partir de um pedaço de rocha.</PRF_StoneBlocksAnyBulk.jobString>
 </LanguageData>

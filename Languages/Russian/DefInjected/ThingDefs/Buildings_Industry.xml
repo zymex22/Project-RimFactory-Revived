@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_DeepQuarry_mkII.label>Глубокий карьер</PRF_DeepQuarry_mkII.label>
-  <PRF_DeepQuarry_mkII.description>Автоматизированный карьер, который непрерывно извлекает ресурсы из земли, включая куски горных пород, материалы и компоненты. Производит случайный ресурс примерно раз в 6 часов.</PRF_DeepQuarry_mkII.description>
+  <PRF_DeepQuarry_mkII.label>импульсный бур Mk.I</PRF_DeepQuarry_mkII.label>
+  <PRF_DeepQuarry_mkII.description>Автоматическая установка непрерывно добывает каменные глыбы, сырьё и компоненты из-под земли. Примерно раз в 3 часа выдаёт случайный ресурс.\n\nВнимание: автоматическая добыча может привлечь насекомых!</PRF_DeepQuarry_mkII.description>
 
   <PaperclipFactory.label>Завод скрепки</PaperclipFactory.label>
   <PaperclipFactory.description>Машина, которая превращает скрепки из любого сырого материала, вставленного в нее - металл, растение или труп.</PaperclipFactory.description>
@@ -31,4 +31,20 @@
   <PRFPaperclipDuplicator.label>Дубликатор скрепки</PRFPaperclipDuplicator.label>
   <PRFPaperclipDuplicator.description>Дупликатор Банаха-Тарского должен дублировать скрепки. Ежедневно количество скрепки увеличивается на 5%. Любые попытки вмешаться с дубликатором скрепки уничтожают все сохраненные скрепки.</PRFPaperclipDuplicator.description>
 
+  <PRF_FurnaceI.label>доменная печь</PRF_FurnaceI.label>
+  <PRF_FurnaceI.description>Простая печь для сжигания ненужной одежды и переплавки сырья.\n\nАвтоматически берёт материалы с белых клеток в радиусе одной клетки и выгружает металл в выбранную жёлтую клетку. Вовремя забирайте продукцию, чтобы выход не забился.\nРаботает на дровах.</PRF_FurnaceI.description>
+  <PRF_FurnaceII.label>промышленная печь</PRF_FurnaceII.label>
+  <PRF_FurnaceII.description>Промышленная печь второго поколения сжигает предметы и переплавляет сырьё. Требует топлива и электричества, но эффективнее ранней печи.</PRF_FurnaceII.description>
+  <PRF_FurnaceIII.label>усовершенствованная печь</PRF_FurnaceIII.label>
+  <PRF_FurnaceIII.description>Передовая печь, которая сжигает предметы и переплавляет сырьё значительно быстрее прежних моделей.\n\nСамая быстрая печь Project RimFactory. Поддерживает любые рецепты электроплавильни и крематория.</PRF_FurnaceIII.description>
+  <PRF_MetalRefinery.label>установка переработки металлов</PRF_MetalRefinery.label>
+  <PRF_MetalRefinery.description>Установка для получения редких металлов методом полимерного ламинирования.</PRF_MetalRefinery.description>
+  <PRF_MrTsArtMachine.label>художественный автомат Thornsworth</PRF_MrTsArtMachine.label>
+  <PRF_MrTsArtMachine.description>Художественный автомат Thornsworth с навыком искусства 14.\nThorny увлекался 3D-печатью и создавал искусство целой армией сборщиков. Он сделал эту машину при жизни. Теперь она сможет долгие годы выпускать скульптуры.\nПокойся с миром, Thornsworth, 2020.</PRF_MrTsArtMachine.description>
+  <PRF_PartAssembler.label>базовый сборщик</PRF_PartAssembler.label>
+  <PRF_PartAssembler.description>Сборщик с готовым набором рецептов. Производит компоненты, детали PRF и другие изделия для дальнейшего производства.</PRF_PartAssembler.description>
+  <PRF_Recycler.label>умный переработчик</PRF_Recycler.label>
+  <PRF_Recycler.description>Перерабатывает почти любую одежду и оружие обратно в сырьё. Часть материалов при этом теряется.</PRF_Recycler.description>
+  <PRF_StoneWorks.label>автоматический камнерезный станок</PRF_StoneWorks.label>
+  <PRF_StoneWorks.description>Автоматический станок с ЧПУ для обработки камня. Делает строительные блоки и даже вполне сносные произведения искусства.</PRF_StoneWorks.description>
 </LanguageData>

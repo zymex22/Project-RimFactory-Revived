@@ -34,4 +34,19 @@
   <MakeLargeFrame.jobString>正在制作机械框架（大）。</MakeLargeFrame.jobString>
 
 
+  <MakePRF_DroneModule.label>制作打包无人机</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>制作一个打包无人机。</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>正在制作打包无人机。</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>制作基础 AI 芯片</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>制作一个基础 AI 芯片。</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>正在制作基础 AI 芯片。</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>制作高级 AI 核心</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>制作一个高级 AI 核心。</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>正在制作高级 AI 核心。</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>制作量子位处理器</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>制作一个量子位处理器。</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>正在制作量子位处理器。</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>制作机械臂</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>制作一个机械臂。</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>正在制作机械臂。</MakePRF_RoboticArm.jobString>
 </LanguageData>

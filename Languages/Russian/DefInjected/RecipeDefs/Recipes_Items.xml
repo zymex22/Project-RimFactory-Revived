@@ -21,4 +21,28 @@
   <MakeAIPersonaCoreFromWeakAIChips.description>Сделать ядро ИИ совмещая 10 слабых ИИ-чипов.</MakeAIPersonaCoreFromWeakAIChips.description>
   <MakeAIPersonaCoreFromWeakAIChips.jobString>Создание ядра ИИ</MakeAIPersonaCoreFromWeakAIChips.jobString>
 
+  <MakePRF_DroneModule.label>изготовить упакованного дрона</MakePRF_DroneModule.label>
+  <MakePRF_DroneModule.description>Изготовить упакованного дрона.</MakePRF_DroneModule.description>
+  <MakePRF_DroneModule.jobString>Изготовление упакованного дрона.</MakePRF_DroneModule.jobString>
+  <MakePRF_ElectronicChip_I.label>изготовить базовый чип ИИ</MakePRF_ElectronicChip_I.label>
+  <MakePRF_ElectronicChip_I.description>Изготовить базовый чип ИИ.</MakePRF_ElectronicChip_I.description>
+  <MakePRF_ElectronicChip_I.jobString>Изготовление базового чипа ИИ.</MakePRF_ElectronicChip_I.jobString>
+  <MakePRF_ElectronicChip_II.label>изготовить продвинутое ядро ИИ</MakePRF_ElectronicChip_II.label>
+  <MakePRF_ElectronicChip_II.description>Изготовить продвинутое ядро ИИ.</MakePRF_ElectronicChip_II.description>
+  <MakePRF_ElectronicChip_II.jobString>Изготовление продвинутого ядра ИИ.</MakePRF_ElectronicChip_II.jobString>
+  <MakePRF_ElectronicChip_III.label>изготовить кубитный процессор</MakePRF_ElectronicChip_III.label>
+  <MakePRF_ElectronicChip_III.description>Изготовить кубитный процессор.</MakePRF_ElectronicChip_III.description>
+  <MakePRF_ElectronicChip_III.jobString>Изготовление кубитного процессора.</MakePRF_ElectronicChip_III.jobString>
+  <MakePRF_RoboticArm.label>изготовить роботизированный манипулятор</MakePRF_RoboticArm.label>
+  <MakePRF_RoboticArm.description>Изготовить роботизированный манипулятор.</MakePRF_RoboticArm.description>
+  <MakePRF_RoboticArm.jobString>Изготовление роботизированного манипулятора.</MakePRF_RoboticArm.jobString>
+  <MakeSmallFrame.label>изготовить малую раму машины</MakeSmallFrame.label>
+  <MakeSmallFrame.description>Изготовить малую раму машины для промышленного оборудования.</MakeSmallFrame.description>
+  <MakeSmallFrame.jobString>Изготавливает раму.</MakeSmallFrame.jobString>
+  <MakeMediumFrame.label>изготовить среднюю раму машины</MakeMediumFrame.label>
+  <MakeMediumFrame.description>Изготовить среднюю раму машины для промышленного оборудования.</MakeMediumFrame.description>
+  <MakeMediumFrame.jobString>Изготавливает раму.</MakeMediumFrame.jobString>
+  <MakeLargeFrame.label>изготовить усовершенствованную раму машины</MakeLargeFrame.label>
+  <MakeLargeFrame.description>Изготовить усовершенствованную раму машины для промышленного оборудования.</MakeLargeFrame.description>
+  <MakeLargeFrame.jobString>Изготавливает раму.</MakeLargeFrame.jobString>
 </LanguageData>

@@ -2,12 +2,12 @@
 <LanguageData>
 
   <PRF_CoreTierI.label>欧拉恒等式</PRF_CoreTierI.label>
-  <PRF_CoreTierI.description>“π是π，圆周长与其直径的比值。”学习自动化和机械的基本知识，这是通往工业群体的大门。第1层</PRF_CoreTierI.description>
+  <PRF_CoreTierI.description>莱昂哈德·欧拉发展了连接物理学、几何学和代数的数学体系。\n借助这些公式，可以自动生产石砖等基础材料和简单的艺术品。\n把材料放在白色输入区域。机器会按工作清单加工，并把成品放到可调整的绿色输出格。</PRF_CoreTierI.description>
 
   <!-- Tier 1 -->
 
-  <PRF_CoreTierII.label>PRF：基础自动化</PRF_CoreTierII.label>
-  <PRF_CoreTierII.description>学习自动化机械的基础知识，迈向通往工业化殖民地的大门。</PRF_CoreTierII.description>
+  <PRF_CoreTierII.label>机器学习</PRF_CoreTierII.label>
+  <PRF_CoreTierII.description>能够预测结果的机器可以解决许多设计问题。想象一下能自我改进的机器……\n要继续研究，需要将工厂研究终端连接到高科技研究台。</PRF_CoreTierII.description>
 
   <PRF_MachineLearning.label>PRF：机械学习</PRF_MachineLearning.label>
   <PRF_MachineLearning.description>让机械学会如何提高自身能力。解锁建造AI研究台。可以在机器人加工台上制作无人机模块。</PRF_MachineLearning.description>
@@ -15,8 +15,8 @@
 
   <!-- Tier 2 -->
 
-  <PRF_CoreTierIII.label>PRF：哥德巴赫猜想</PRF_CoreTierIII.label>
-  <PRF_CoreTierIII.description>“任何大于或等于4的偶数都可以由2个质数之和构成。”\n解锁一系列新的研究项目。</PRF_CoreTierIII.description>
+  <PRF_CoreTierIII.label>二进制系统</PRF_CoreTierIII.label>
+  <PRF_CoreTierIII.description>只要有足够多的 0 和 1，就能用它们的序列表示任何事物。</PRF_CoreTierIII.description>
 
   <PRFQuantumComputing.label>PRF：量子计算</PRFQuantumComputing.label>
   <PRFQuantumComputing.description>学习如何建造量子计算机来帮助研究项目。</PRFQuantumComputing.description>
@@ -49,7 +49,7 @@
   <PRFPVersusNP.description>想破解RSA加密，你只需要治愈癌症。\n\n奥多数据记录：{490c3481-b420-4cf9-aa6d-88bcfe651cb0}，于1208YYtp前最后一次与星系核心同步。</PRFPVersusNP.description>
 
   <PRFFermiParadox.label>PRF：费米悖论</PRFFermiParadox.label>
-  <PRFFermiParadox.description>外星人？什么外星人？\n- 一个完全无辜的机械族\n\，奥多数据记录：{43039413-a9ad-436d-99e1-63ec2cd944e5}，首次发表在《Euterpe Musings》。\n\n于1208YYtp前最后一次与星系核心同步。</PRFFermiParadox.description>
+  <PRFFermiParadox.description>外星人？什么外星人？\n- 一个完全无辜的机械族\n\n奥多数据记录：{43039413-a9ad-436d-99e1-63ec2cd944e5}，首次发表在《Euterpe Musings》。\n\n于1208YYtp前最后一次与星系核心同步。</PRFFermiParadox.description>
 
   <PRFVanometrics.label>PRF：虚空技术</PRFVanometrics.label>
   <PRFVanometrics.description>解锁生产虚空电池、无限化学反应器和其它远古科技水平建筑。允许原子重建机生产Z型复合材料。</PRFVanometrics.description>

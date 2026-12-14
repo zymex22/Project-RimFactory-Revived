@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>无人机柱</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>柱子里有两架实用无人机，可打扫王座厅或餐厅、灭火、给火盆补充燃料并搬走地上的杂物。它还能支撑屋顶，外观也不错。</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>车间无人机站</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>小型车间助手可以在设定范围内搬运物品、操作开关、灭火和清扫。范围越大，耗电越多。</PRF_MiniHelper.description>
+</LanguageData>

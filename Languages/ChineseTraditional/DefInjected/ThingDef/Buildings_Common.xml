@@ -8,4 +8,6 @@
   <AIResearchBench_Frame.description> 已安裝AI的研究台。是2級自動化研究所必需的，不能替代高科技研究台。需要能量。</AIResearchBench_Frame.description>
 
   
+  <PRF_ResearchTerminal.label>工廠研究終端</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>類似多元分析儀，可連接高科技研究台並提供額外功能。\n它也可充當簡易研究台，研究不必使用高科技研究台的項目。\n除了加快研究速度，部分高階工廠研究也需要此終端。</PRF_ResearchTerminal.description>
 </LanguageData>

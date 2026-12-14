@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DoBillsPRF_MineShaft.label>работать в шахте</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>добывать</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>добывает в</DoBillsPRF_MineShaft.gerund>
+  <DoBillsRoboticMachiningTable.label>работать за робототехническим верстаком</DoBillsRoboticMachiningTable.label>
+  <DoBillsRoboticMachiningTable.verb>работать</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>работает за</DoBillsRoboticMachiningTable.gerund>
+</LanguageData>

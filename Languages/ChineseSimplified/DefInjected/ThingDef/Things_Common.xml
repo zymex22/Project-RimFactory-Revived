@@ -26,4 +26,8 @@
   <PRFComputronium.description>一个集成化电子设备，每秒可进‘10的63次方’次的并行浮点运算。它本身并没有AI，可能是为了容纳超人工智能而制造的。</PRFComputronium.description>
 
 
+  <PRF_ElectronicChip_II.label>高级 AI 核心</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>内置高端 AI 的先进处理单元，用于制造高级机器和机器人。</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>量子位处理器</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>量子位是量子信息的基本单位，对应经典二进制中的比特。它可以由两能级量子系统实现，是体现量子力学特性的最简单系统之一。</PRF_ElectronicChip_III.description>
 </LanguageData>

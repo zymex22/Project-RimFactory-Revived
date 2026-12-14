@@ -5,9 +5,21 @@
   <PRF_DroneCultivator_I.description>Здание, которое может самостоятельно сажать и собирать урожай в 11-ти квадратных клетках вокруг него. Не будут затронуты никакие модификаторы.</PRF_DroneCultivator_I.description>
 
   <PRF_DroneCultivator_II_sun.label>Культиватор (с солнечной лампой)</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>Здание, которое может самостоятельно сажать и собирать урожай в 11-ти квадратных клетках вокруг него. Имеет солнечную лампу Не будут затронуты никакие модификаторы.</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_II_sun.description>Автоматический культиватор Mk.II с улучшенными дронами и встроенной солнечной лампой. Дроны выгружают урожай в зону хранения, порт ввода-вывода или ящик в радиусе работы. Специальное исследование повышает их навыки до 20.</PRF_DroneCultivator_II_sun.description>
 
   <PRF_Sprinkler_I.label>Спринклер</PRF_Sprinkler_I.label>
   <PRF_Sprinkler_I.description>Здание, которое поливает растения в расширяющейся радиусе, увеличивая их рост на один час за раунд. Эффекты наращиваемые, и она работает даже тогда, когда растения отдыхают.</PRF_Sprinkler_I.description>
 
+  <PRF_DroneCultivator_II.label>культиватор с дронами Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>Автоматический культиватор второго поколения использует улучшенных дронов. Они разносят урожай по доступным в рабочей области зонам хранения, портам ввода-вывода и ящикам.</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>культиватор с дронами Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>Автоматический культиватор третьего поколения использует передовых дронов, которые ещё эффективнее ухаживают за растениями и относят урожай в зоны хранения, порты ввода-вывода и ящики в рабочей области.</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_I.label>нанокультиватор</PRF_OldTypeCultivator_I.label>
+  <PRF_OldTypeCultivator_I.description>Высокотехнологичный культиватор на рабочих механитах. Механиты сеют, ухаживают за растениями и убирают урожай на полях и в гидропонике. Урожай выгружается в отдельную клетку для дальнейшей переработки.</PRF_OldTypeCultivator_I.description>
+  <PRF_OldTypeCultivator_Sun.label>нанокультиватор с солнечной лампой</PRF_OldTypeCultivator_Sun.label>
+  <PRF_OldTypeCultivator_Sun.description>Высокотехнологичный культиватор на механитах со встроенной солнечной лампой. Сеет, ухаживает за растениями и убирает урожай на полях и в гидропонике. Выгружает урожай в отдельную клетку.</PRF_OldTypeCultivator_Sun.description>
+  <PRF_OldTypeCultivator_Xl.label>нанокультиватор Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>Передовой крупный культиватор на рабочих механитах. Ухаживает за полями и гидропоникой, от посева до сбора урожая, и выгружает урожай в отдельную клетку.</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>спринклер Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>Улучшенный спринклер с ИИ дозирует удобрения для каждого растения. За один цикл рост обработанного растения ускоряется на два часа. Эффекты складываются.</PRF_Sprinkler_II.description>
 </LanguageData>

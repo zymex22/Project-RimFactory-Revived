@@ -21,4 +21,10 @@
     
     <PRF_MarbleBlocksBulk.label>대리석 벽돌 가공 x3</PRF_MarbleBlocksBulk.label>
     <PRF_MarbleBlocksBulk.description>사암 덩어리를 벽돌 크기로 잘라냅니다.</PRF_MarbleBlocksBulk.description> 
+  <PRF_GraniteBlocksBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>석재 덩어리를 석재 블록으로 가공 중.</PRF_StoneBlocksAnyBulk.jobString>
 </LanguageData>

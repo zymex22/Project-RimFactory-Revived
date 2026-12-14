@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrewBeer_sixpack.label>сварить пиво ×10</BrewBeer_sixpack.label>
+  <BrewBeer_sixpack.description>Сварить партию пива из 10 порций.</BrewBeer_sixpack.description>
+  <BrewBeer_sixpack.jobString>Варит пиво.</BrewBeer_sixpack.jobString>
+  <BrewBeer_case.label>сварить пиво ×25</BrewBeer_case.label>
+  <BrewBeer_case.description>Сварить партию пива из 25 порций.</BrewBeer_case.description>
+  <BrewBeer_case.jobString>Варит пиво.</BrewBeer_case.jobString>
+  <BrewBeer_keg.label>сварить пиво ×50</BrewBeer_keg.label>
+  <BrewBeer_keg.description>Сварить партию пива из 50 порций.</BrewBeer_keg.description>
+  <BrewBeer_keg.jobString>Варит пиво.</BrewBeer_keg.jobString>
+</LanguageData>

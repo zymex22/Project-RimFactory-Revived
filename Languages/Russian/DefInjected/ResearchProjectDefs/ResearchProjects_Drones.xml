@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BasicDrones.label>основы устройства дронов</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>Первые беспилотные аппараты появились во время Первой мировой войны. Их запускали катапультами или управляли ими по радио. Современные дроны выполняют и повседневные задачи.\nИсследование повышает базовые навыки дронов до 10.</PRF_BasicDrones.description>
+  <PRF_ImprovedDrones.label>улучшенные двигатели дронов</PRF_ImprovedDrones.label>
+  <PRF_ImprovedDrones.description>Усовершенствования позволяют использовать больше дронов и точнее управлять их работой.\nБазовые навыки дронов повышаются до 15.</PRF_ImprovedDrones.description>
+  <PRF_AdvancedDrones.label>продвинутый ИИ дронов</PRF_AdvancedDrones.label>
+  <PRF_AdvancedDrones.description>Совершенная аэродинамика, более мощные двигатели и ИИ позволяют дронам работать лучше большинства поселенцев.\nБазовые навыки дронов повышаются до 20.</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>Уровень навыков дронов: 10</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>Вы освоили основы устройства дронов и можете использовать их для разных задач.\nБазовые навыки дронов теперь равны 10, если для станции не заданы другие настройки.</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>Уровень навыков дронов: 15</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>Вы оснастили дронов улучшенными двигателями и батареями. Теперь они работают эффективнее.\nБазовые навыки дронов теперь равны 15, если для станции не заданы другие настройки.</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>Уровень навыков дронов: 20</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>Вы снабдили дронов продвинутыми ядрами ИИ. Теперь они работают лучше большинства людей.\nБазовые навыки дронов теперь равны 20, если для станции не заданы другие настройки.</PRF_AdvancedDrones.discoveredLetterText>
+</LanguageData>

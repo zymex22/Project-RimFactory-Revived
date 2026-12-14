@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PRF_AutonomousMining.label>Автоматическая добыча</PRF_AutonomousMining.label>
-  <PRF_AutonomousMining.description>Создавайте здания, которые могут извлекать случайные минералы и скалы из глубин под землей.</PRF_AutonomousMining.description>
+  <PRF_AutonomousMining.label>автоматические карьеры</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>Позволяет строить установки, которые извлекают из глубин случайные минералы и породы. Большинство автоматических добытчиков могут привлечь насекомых.</PRF_AutonomousMining.description>
 
   <PaperclipProduction.label>Производство скрепок</PaperclipProduction.label>
   <PaperclipProduction.description>Позволяет колонистам строить фабрику, которая создает скрепки из любой материи, и машину, которая генерирует энергию из скрепки.</PaperclipProduction.description>

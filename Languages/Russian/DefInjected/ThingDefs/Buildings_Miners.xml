@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BillTypeMiner_I.label>плазменный бур</PRF_BillTypeMiner_I.label>
+  <PRF_BillTypeMiner_I.description>Передовые технологии позволяют выбирать основную руду для добычи и регулировать энергопотребление и скорость. Иногда бур попутно добывает редкие руды или мусор.</PRF_BillTypeMiner_I.description>
+  <PRF_DeepQuarry_mkI.label>шнековый бур</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>Ранний автоматический добытчик непрерывно извлекает каменные глыбы, материалы и компоненты. Примерно раз в восемь часов выдаёт случайный ресурс.\n\nВнимание: автоматическая добыча может привлечь насекомых!</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>импульсный бур Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>Передовой автоматический карьер добывает ресурсы без привлечения насекомых. Выдаёт только полезные минералы без каменных глыб.</PRF_DeepQuarry_mkIII.description>
+  <PRF_MineShaft.label>шахта</PRF_MineShaft.label>
+  <PRF_MineShaft.description>Вход в шахту для ручной добычи. Назначьте работу, и поселенец отправится в гору за выбранным ресурсом. Иногда он находит редкие предметы или мусор.\nШахту нужно построить в скальной стене горы.</PRF_MineShaft.description>
+</LanguageData>

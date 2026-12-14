@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FactoryEntrepreneur.label>Промышленный предприниматель</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>Небольшую группу инженеров отправили на помощь новой фабрике. Корабль вёз оборудование и припасы, но в пути на него напали пираты и вынудили совершить аварийную посадку на соседней планете. Теперь инженерам предстоит выжить и построить новую фабрику.\n\nЧерез десять дней нападут те же пираты, что сбили корабль. Скорее готовьтесь к обороне.</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.name>Промышленный предприниматель</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>Небольшую группу инженеров отправили на помощь новой фабрике. Корабль вёз оборудование и припасы, но в пути на него напали пираты и вынудили совершить аварийную посадку на соседней планете. Теперь инженерам предстоит выжить и построить новую фабрику.\n\nЧерез десять дней нападут те же пираты, что сбили корабль. Скорее готовьтесь к обороне.</PRF_FactoryEntrepreneur.scenario.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>Четверо учёных после аварийной посадки — сценарий Project RimFactory</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>Небольшую группу инженеров отправили на помощь новой фабрике. Корабль вёз оборудование и припасы, но в пути на него напали пираты и вынудили совершить аварийную посадку на соседней планете. Теперь инженерам предстоит выжить и построить новую фабрику.\n\nЧерез десять дней нападут те же пираты, что сбили корабль. Скорее готовьтесь к обороне.</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
+</LanguageData>

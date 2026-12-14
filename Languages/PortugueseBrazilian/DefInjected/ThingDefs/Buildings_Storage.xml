@@ -7,4 +7,12 @@
   <IndustrialStorageUnit.description>Este edifício ficará obsoleto no lançamento. Use uma plataforma de carregamento.</IndustrialStorageUnit.description>
   
 
+  <PRF_ColdStorageUnit_I.label>unidade de armazenamento de arquivo</PRF_ColdStorageUnit_I.label>
+  <PRF_ColdStorageUnit_I.description>Unidade de conversão entre matéria e energia que comporta até 10 mil pilhas e consome 10 W por pilha armazenada. Se faltar energia, os itens guardados ficam seguros e a unidade deixa de aceitar novos itens. Evite danificá-la.\n\nOs itens guardados não ficam fisicamente no mapa, por isso os peões não podem acessá-los diretamente. Use portas de E/S.</PRF_ColdStorageUnit_I.description>
+  <PRF_IOPPusher_I.label>empurrador de E/S</PRF_IOPPusher_I.label>
+  <PRF_IOPPusher_I.description>Porta de E/S modificada. Empurra itens diretamente para a célula seguinte, para uma esteira ou para o chão. Economiza o espaço de um extrator e funciona principalmente como saída.</PRF_IOPPusher_I.description>
+  <PRF_IOPort_II.label>porta avançada de E/S</PRF_IOPort_II.label>
+  <PRF_IOPort_II.description>Porta interativa da unidade de armazenamento digital. Os peões podem solicitar qualquer item da unidade conectada.</PRF_IOPort_II.description>
+  <PRF_ItemSlide.label>calha de itens</PRF_ItemSlide.label>
+  <PRF_ItemSlide.description>Peões ou drones abastecem a esteira em frente à calha, sem precisar de uma área de estoque separada nem de um extrator. A calha funciona como uma pequena área que empurra itens para a esteira automaticamente.</PRF_ItemSlide.description>
 </LanguageData>

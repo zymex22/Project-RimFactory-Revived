@@ -41,4 +41,25 @@
     <PRF_IconHospital.label>Sinal de Hospital</PRF_IconHospital.label>
 
     <PRF_IconBarbedWire.label>Sinal de Arame Farpado</PRF_IconBarbedWire.label>
+  <PRF_FloorInput.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_FloorInput.description>
+  <PRF_FloorLampArrow.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_FloorLampArrow.description>
+  <PRF_FloorLampX.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_FloorLampX.description>
+  <PRF_FloorOutput.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_FloorOutput.description>
+  <PRF_GreenFloorLampArrow.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_GreenFloorLampArrow.description>
+  <PRF_IconBarbedWire.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconBarbedWire.description>
+  <PRF_IconClothes.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconClothes.description>
+  <PRF_IconCold.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconCold.description>
+  <PRF_IconDanger.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconDanger.description>
+  <PRF_IconExit.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconExit.description>
+  <PRF_IconFire.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconFire.description>
+  <PRF_IconGasmask.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconGasmask.description>
+  <PRF_IconGears.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconGears.description>
+  <PRF_IconGun.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconGun.description>
+  <PRF_IconHospital.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconHospital.description>
+  <PRF_IconPower.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconPower.description>
+  <PRF_IconPrison.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconPrison.description>
+  <PRF_IconResearch.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconResearch.description>
+  <PRF_IconSkull.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconSkull.description>
+  <PRF_IconToxic.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_IconToxic.description>
+  <PRF_RedFloorLampArrow.description>Placa fluorescente de baixa luminosidade. Pode ser colocada no piso ou sobre máquinas e outras construções.</PRF_RedFloorLampArrow.description>
 </LanguageData>

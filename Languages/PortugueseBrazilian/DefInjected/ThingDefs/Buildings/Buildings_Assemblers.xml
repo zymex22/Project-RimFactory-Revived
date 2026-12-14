@@ -8,4 +8,8 @@
 
     <PRF_TypeTwoAssembler_I.label>montador adaptativo</PRF_TypeTwoAssembler_I.label>
     <PRF_TypeTwoAssembler_I.description>Um montador automático controlado por uma IA primitiva.\n\nA rede neural artificial simples permite que ele aprenda; para ser mais preciso e eficiente em receitas individuais. Substitui lentamente os algoritmos de receita não usados ​​atualmente, pois tem capacidade de processamento e memória limitada.\n\nBaixa receitas de um banco de dados de receita adjacente.\n\nCélula branca é o intervalo de entrada, células azuis são intervalo db, célula amarela é saída</PRF_TypeTwoAssembler_I.description>
+  <PRF_TypeTwoAssembler_II.label>montadora quântica (prime)</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>Montadora aprimorada. Começa muito devagar, mas já produz com qualidade normal em vez de péssima e, assim, melhora mais rápido. O alcance do banco de receitas é muito amplo.\n\nAs células brancas mostram a área de entrada, as azuis indicam o alcance do banco de receitas e a amarela é a saída.</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>montadora quântica (com overclock)</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>Montadora de alto desempenho. Começa mais rápida e atinge uma velocidade maior que a das outras montadoras, mas produz itens de qualidade baixa. O alcance do banco de receitas é muito amplo.\n\nAs células brancas mostram a área de entrada, as azuis indicam o alcance do banco de receitas e a amarela é a saída.</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

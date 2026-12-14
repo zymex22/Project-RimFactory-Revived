@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AnimalStationsII.label>牲畜工作站 II</PRF_AnimalStationsII.label>
+  <PRF_AnimalStationsII.description>二級牲畜工作站可自動取得更多動物產物，還能自動屠宰及管理繁殖。</PRF_AnimalStationsII.description>
+  <PRF_AnimalStationsIII.label>牲畜工作站 III</PRF_AnimalStationsIII.label>
+  <PRF_AnimalStationsIII.description>三級牲畜工作站可更全面、更有效地收集動物產物及管理牲畜。</PRF_AnimalStationsIII.description>
+  <PRF_AutomaticFarmingIII.label>進階自動化農業</PRF_AutomaticFarmingIII.label>
+  <PRF_AutomaticFarmingIII.description>先進的機械奈米技術及改良的 AI 讓栽培機可搭配強化無人機工作，也能獨立作業。灑水器運作得更快。</PRF_AutomaticFarmingIII.description>
+</LanguageData>

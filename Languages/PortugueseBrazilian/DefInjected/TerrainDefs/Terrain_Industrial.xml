@@ -9,8 +9,8 @@
     <PRF_ConcreteWhite.label>concreto branco</PRF_ConcreteWhite.label>
 
     <PRF_StripedTileRight.label>ladrilho listrado à direita</PRF_StripedTileRight.label>
-    <PRF_StripedTileRight.description>Um ladrilho de metal, pintado com listras amarelas para indicar áreas críticas.\n\nIsso é adicionado pelo Project RimFactory</PRF_StripedTileRight.description>
+    <PRF_StripedTileRight.description>Ladrilho de metal pintado com listras amarelas para indicar áreas críticas.</PRF_StripedTileRight.description>
 
     <PRF_StripedTileLeft.label>ladrilho listrado à esquerda</PRF_StripedTileLeft.label>
-    <PRF_StripedTileLeft.description>Um ladrilho de metal, pintado com listras amarelas para indicar áreas críticas.\n\nIsso é adicionado pelo Project RimFactory</PRF_StripedTileLeft.description>
+    <PRF_StripedTileLeft.description>Ladrilho de metal pintado com listras amarelas para indicar áreas críticas.</PRF_StripedTileLeft.description>
 </LanguageData>

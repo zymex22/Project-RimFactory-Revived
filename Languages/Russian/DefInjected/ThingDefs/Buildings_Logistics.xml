@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>быстрый конвейер</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Улучшенная лента вдвое быстрее обычной. Выгружает предметы в хранилища, зоны хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>скоростной конвейер</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Передовая лента втрое быстрее обычной и в полтора раза быстрее быстрой. Выгружает предметы в хранилища, зоны хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_III.description>
+  <PRF_Conveyor_Connector_To_Floor.label>выход подземного конвейера</PRF_Conveyor_Connector_To_Floor.label>
+  <PRF_Conveyor_Connector_To_Floor.description>Выводит предметы с подземного конвейера на наземный. Если наземной ленты нет, предметы выгружаются на пол.</PRF_Conveyor_Connector_To_Floor.description>
+  <PRF_Conveyor_Connector_To_UG.label>вход подземного конвейера</PRF_Conveyor_Connector_To_UG.label>
+  <PRF_Conveyor_Connector_To_UG.description>Соединяет наземный конвейер с подземным и подаёт предметы в тоннель.</PRF_Conveyor_Connector_To_UG.description>
+  <PRF_Conveyor_Simple_I.label>конвейерная лента</PRF_Conveyor_Simple_I.label>
+  <PRF_Conveyor_Simple_I.description>Промышленная лента перемещает предметы в заданном направлении вместо поселенцев. На конце предметы выгружаются в хранилище, зону хранения или на свободный пол.\nДля поворота подведите конец одной ленты к боку другой.</PRF_Conveyor_Simple_I.description>
+  <PRF_Conveyor_Splitter_I.label>разветвитель конвейера</PRF_Conveyor_Splitter_I.label>
+  <PRF_Conveyor_Splitter_I.description>Простой ИИ направляет предметы с ленты по заданным фильтрам. Без фильтров разветвитель просто распределяет предметы. Направления в настройках — это выходы, их нужно включить.</PRF_Conveyor_Splitter_I.description>
+  <PRF_Conveyor_Splitter_UG.label>подземный разветвитель</PRF_Conveyor_Splitter_UG.label>
+  <PRF_Conveyor_Splitter_UG.description>Подземный разветвитель работает как наземный, освобождая место на поверхности.</PRF_Conveyor_Splitter_UG.description>
+  <PRF_Conveyor_Splitter_Wall.label>настенный разветвитель</PRF_Conveyor_Splitter_Wall.label>
+  <PRF_Conveyor_Splitter_Wall.description>Разветвитель, встроенный в стену. Соединяется с наземными лентами и работает как обычный разветвитель.</PRF_Conveyor_Splitter_Wall.description>
+  <PRF_Conveyor_UG_I.label>подземная лента</PRF_Conveyor_UG_I.label>
+  <PRF_Conveyor_UG_I.description>Перевозит предметы по тоннелю под стенами, машинами и другими лентами без соединения с ними.\nВход и выход нужны только для подключения к наземной ленте.</PRF_Conveyor_UG_I.description>
+  <PRF_Conveyor_Wall_I.label>настенная лента</PRF_Conveyor_Wall_I.label>
+  <PRF_Conveyor_Wall_I.description>Позволяет перемещать предметы сквозь стены или вдоль них. На конце ленты предметы выгружаются на пол, если там есть место.</PRF_Conveyor_Wall_I.description>
+  <PRF_GrowzonePuller_I.label>извлекатель для зоны выращивания</PRF_GrowzonePuller_I.label>
+  <PRF_GrowzonePuller_I.description>Забирает предметы из соседней зоны выращивания. Для работы должен примыкать к этой зоне.</PRF_GrowzonePuller_I.description>
+  <PRF_SimplePuller_I.label>извлекатель предметов Mk.I</PRF_SimplePuller_I.label>
+  <PRF_SimplePuller_I.description>Забирает предметы из белой клетки приёма и подаёт в жёлтую клетку выгрузки. Перед включением настройте фильтры.\nРаботает с зонами хранения, хранилищами, лентами всех типов, портами ввода-вывода и другими устройствами.</PRF_SimplePuller_I.description>
+  <PRF_SimplePuller_II.label>извлекатель предметов Mk.II</PRF_SimplePuller_II.label>
+  <PRF_SimplePuller_II.description>Улучшенный и более быстрый извлекатель забирает предметы из белой клетки и подаёт их в жёлтую. Может соединяться со многими устройствами.</PRF_SimplePuller_II.description>
+  <PRF_SimplePuller_II_Side.label>угловой извлекатель</PRF_SimplePuller_II_Side.label>
+  <PRF_SimplePuller_II_Side.description>Специальный извлекатель поворачивает поток предметов на 90 градусов. В остальном работает как обычный. Направление можно изменить после установки.</PRF_SimplePuller_II_Side.description>
+  <PRF_SimplePuller_II_Wall.label>настенный извлекатель</PRF_SimplePuller_II_Wall.label>
+  <PRF_SimplePuller_II_Wall.description>Заменяет сегмент стены и передаёт предметы из белой клетки приёма в жёлтую клетку выгрузки. Достаточно герметичен для морозильника и достаточно надёжен для тюрьмы.</PRF_SimplePuller_II_Wall.description>
+</LanguageData>

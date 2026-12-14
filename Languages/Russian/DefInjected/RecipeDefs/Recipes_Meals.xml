@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeNutrientPaste.label>приготовить питательную пасту</MakeNutrientPaste.label>
+  <MakeNutrientPaste.description>Извлечь питательные вещества из сырых продуктов и приготовить порцию питательной пасты.</MakeNutrientPaste.description>
+  <MakeNutrientPaste.jobString>Готовит питательную пасту.</MakeNutrientPaste.jobString>
+  <MakeNutrientPasteBulk.label>приготовить питательную пасту ×10</MakeNutrientPasteBulk.label>
+  <MakeNutrientPasteBulk.description>Извлечь питательные вещества из сырых продуктов и приготовить 10 порций питательной пасты.</MakeNutrientPasteBulk.description>
+  <MakeNutrientPasteBulk.jobString>Готовит партию питательной пасты.</MakeNutrientPasteBulk.jobString>
+</LanguageData>

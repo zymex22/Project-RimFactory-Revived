@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_MiniDroneColumn.label>無人機柱</PRF_MiniDroneColumn.label>
+  <PRF_MiniDroneColumn.description>柱子裡有兩架實用無人機，可打掃王座廳或餐廳、滅火、替火盆補充燃料，以及搬走地上的雜物。它也能支撐屋頂，外觀還不錯。</PRF_MiniDroneColumn.description>
+  <PRF_MiniHelper.label>工坊無人機站</PRF_MiniHelper.label>
+  <PRF_MiniHelper.description>小型工坊助手可在設定範圍內搬運物品、操作開關、滅火和清掃。範圍越大，耗電越多。</PRF_MiniHelper.description>
+</LanguageData>

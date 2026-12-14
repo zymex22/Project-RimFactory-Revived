@@ -16,4 +16,6 @@
   <TableRoboticMachining_Frame.description>为自动化建筑制作零件的工作台。</TableRoboticMachining_Frame.description>
 
 
+  <PRF_ResearchTerminal.label>工厂研究终端</PRF_ResearchTerminal.label>
+  <PRF_ResearchTerminal.description>类似多元分析仪，可连接高科技研究台并提供额外功能。\n它也可充当简易研究台，研究无须使用高科技研究台的项目。\n除了加快研究速度，高级工厂研究也需要此终端。</PRF_ResearchTerminal.description>
 </LanguageData>

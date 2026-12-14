@@ -1,34 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
-  <PRF_FactoryEntrepreneur.label>工厂企业家</PRF_FactoryEntrepreneur.label>
-  <PRF_FactoryEntrepreneur.description>一小群科学家被派去帮助一家新成立的工厂。
-
-带着装满新设备和物资的货物去那家工厂。
-
-在途中，他们的飞船撞上了流星雨，撞上了一颗远离原始目的地和家乡的裸体行星。
-
-现在他们必须在这里建一个临时工厂，收集资源回家。
-
-（测试版请发布任何错误或建议）</PRF_FactoryEntrepreneur.description>
-  <PRF_FactoryEntrepreneur.scenario.name>工厂企业家</PRF_FactoryEntrepreneur.scenario.name>
-  <PRF_FactoryEntrepreneur.scenario.summary>4名粗野的科学家-RimFactory项目经验。</PRF_FactoryEntrepreneur.scenario.summary>
-  <PRF_FactoryEntrepreneur.scenario.description>一小群科学家被派去帮助一家新成立的工厂。
-
-带着装满新设备和物资的货物去那家工厂。
-
-在途中，他们的飞船撞上了流星雨，撞上了一颗远离原始目的地和家乡的裸体行星。
-
-现在他们必须在这里建一个临时工厂，收集资源回家。
-
-（测试版请发布任何错误或建议）</PRF_FactoryEntrepreneur.scenario.description>
-<PRF_FactoryEntrepreneur.scenario.parts.11.text>一小群科学家被派去帮助一家新成立的工厂。
-
-带着装满新设备和物资的货物去那家工厂。
-
-在途中，他们撞上了一场流星雨，撞上了一颗赤裸的行星。
-
-现在他们必须在这里建一个临时工厂，收集资源回家。</PRF_FactoryEntrepreneur.scenario.parts.11.text>
-
-
+  <PRF_FactoryEntrepreneur.label>工厂创业者</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>一小队工程师受命支援一家新建工厂，飞船上装满了新设备和物资。途中他们遭到海盗袭击，被迫降落在附近的星球上。现在他们必须活下去，并建起一座新工厂。\n\n十天后，击落飞船的海盗会再次来袭。赶紧做好准备。</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.name>工厂创业者</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>一小队工程师受命支援一家新建工厂，飞船上装满了新设备和物资。途中他们遭到海盗袭击，被迫降落在附近的星球上。现在他们必须活下去，并建起一座新工厂。\n\n十天后，击落飞船的海盗会再次来袭。赶紧做好准备。</PRF_FactoryEntrepreneur.scenario.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>4 名迫降的科学家，体验 Project RimFactory</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>一小队工程师受命支援一家新建工厂，飞船上装满了新设备和物资。途中他们遭到海盗袭击，被迫降落在附近的星球上。现在他们必须活下去，并建起一座新工厂。\n\n十天后，击落飞船的海盗会再次来袭。赶紧做好准备。</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
 </LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_DeepQuarry_mkIII.label>脉冲钻机 Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>先进的自动采矿设备。采用低振动技术，不会引来虫族，只开采有价值的矿物，不产出岩块。</PRF_DeepQuarry_mkIII.description>
+  <PRF_MineShaft.label>矿井</PRF_MineShaft.label>
+  <PRF_MineShaft.description>早期矿井入口，可指定采矿工作，让殖民者进入山体开采目标资源。作业时也有小概率发现稀有物品或杂物。\n必须安装在山体的岩壁上。</PRF_MineShaft.description>
+</LanguageData>

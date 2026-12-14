@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_SALGodlyCrafting.label>высшее мастерство S.A.L</PRF_SALGodlyCrafting.label>
+  <PRF_SALGodlyCrafting.description>Упорные исследования открывают доступ к лучшим машинам. Этот уровень производства известен только самым передовым обществам, способным создать подобное чудо техники. Но какой ценой?</PRF_SALGodlyCrafting.description>
+  <PRF_SALResearchI.label>автономное производство S.A.L I</PRF_SALResearchI.label>
+  <PRF_SALResearchI.description>Позволяет программировать машины для выполнения квалифицированной работы.</PRF_SALResearchI.description>
+  <PRF_SALResearchI.discoveredLetterTitle>Автоматические роботы S.A.L</PRF_SALResearchI.discoveredLetterTitle>
+  <PRF_SALResearchI.discoveredLetterText>Вы открыли автоматических роботов S.A.L.\nУстановите робота у верстака на место, где обычно стоит рабочий, и робот возьмётся за задания на этом верстаке.\n\nНазвание S.A.L отсылает к оригинальному моду SAL, из которого вырос Project RimFactory.</PRF_SALResearchI.discoveredLetterText>
+  <PRF_SALResearchII.label>автономное производство S.A.L II</PRF_SALResearchII.label>
+  <PRF_SALResearchII.description>Усовершенствованное программирование автономных машин ускоряет работу, повышает точность и улучшает качество продукции.</PRF_SALResearchII.description>
+  <PRF_SALResearchIII.label>специализация S.A.L</PRF_SALResearchIII.label>
+  <PRF_SALResearchIII.description>Дальнейшее развитие программирования позволяет специализировать машины S.A.L для более эффективной работы.</PRF_SALResearchIII.description>
+  <PRF_SALResearchIV.label>искусство S.A.L I</PRF_SALResearchIV.label>
+  <PRF_SALResearchIV.description>Высокопроизводительные вычисления и нейросети позволяют машинам создавать вполне приличные произведения искусства.</PRF_SALResearchIV.description>
+  <PRF_SALResearchV.label>искусство S.A.L II</PRF_SALResearchV.label>
+  <PRF_SALResearchV.description>Разгон ускоряет нейросети и заметно улучшает качество произведений искусства, созданных машинами.</PRF_SALResearchV.description>
+  <PRF_SALResearchVI.label>разгон S.A.L I</PRF_SALResearchVI.label>
+  <PRF_SALResearchVI.description>Универсальные S.A.L часто работают медленно. Разгон их операционных систем ускоряет производство за счёт качества продукции.</PRF_SALResearchVI.description>
+  <PRF_SALResearchVII.label>автономная кухня S.A.L</PRF_SALResearchVII.label>
+  <PRF_SALResearchVII.description>Повышает ловкость и точность автоматов, чтобы они могли эффективно заменить поваров.</PRF_SALResearchVII.description>
+  <PRF_SALResearchVIII.label>разгон S.A.L II</PRF_SALResearchVIII.label>
+  <PRF_SALResearchVIII.description>Быстрые сервоприводы и улучшенная система машинного зрения ещё больше ускоряют этот S.A.L. Генри Форд гордился бы им.</PRF_SALResearchVIII.description>
+</LanguageData>

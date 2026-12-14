@@ -24,4 +24,8 @@
   <PRFComputronium.label>Компьютрониум</PRFComputronium.label>
   <PRFComputronium.description>Кластер электроники, способный выполнять несколько операций параллельной операции с плавающей запятой в секунду. Не содержащий ИИ сам по себе, он, вероятно, изготовлен для размещения искусственного суперинтеллекта.</PRFComputronium.description>
 
+  <PRF_ElectronicChip_II.label>продвинутое ядро ИИ</PRF_ElectronicChip_II.label>
+  <PRF_ElectronicChip_II.description>Передовой вычислительный блок с высокотехнологичным ИИ, применяется в сложных машинах и роботах.</PRF_ElectronicChip_II.description>
+  <PRF_ElectronicChip_III.label>кубитный процессор</PRF_ElectronicChip_III.label>
+  <PRF_ElectronicChip_III.description>Кубит — основная единица квантовой информации, аналог классического двоичного бита. Его можно реализовать двухуровневой квантовой системой, одной из простейших систем, проявляющих квантовые свойства.</PRF_ElectronicChip_III.description>
 </LanguageData>

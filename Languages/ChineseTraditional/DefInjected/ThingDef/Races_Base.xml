@@ -4,4 +4,5 @@
  <PRFDrone.label>無人機</PRFDrone.label>
  <PRFDrone.description>小型低空飛行的無人機。</PRFDrone.description>
 
+  <PRFDrone.tools.0.label>頭部</PRFDrone.tools.0.label>
 </LanguageData>

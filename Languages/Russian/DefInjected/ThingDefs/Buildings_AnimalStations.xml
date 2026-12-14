@@ -10,4 +10,8 @@
   <PRF_GenericAnimalHarvester.label>Универсальный комбайн для животных</PRF_GenericAnimalHarvester.label>
   <PRF_GenericAnimalHarvester.description>Более продвинутая версия дойщика/косаря, которая может собирать любой продукт у животного.</PRF_GenericAnimalHarvester.description>
 
+  <PRF_GenericAnimalHarvester_II.label>передовая установка сбора животноводческой продукции</PRF_GenericAnimalHarvester_II.label>
+  <PRF_GenericAnimalHarvester_II.description>Собирает различные продукты животноводства. Область приёма находится перед установкой и расширяется при повышении мощности. С RimFridge установка охлаждает пищу и предохраняет её от порчи.</PRF_GenericAnimalHarvester_II.description>
+  <PRF_Slaughterhouse.label>усовершенствованная бойня</PRF_Slaughterhouse.label>
+  <PRF_Slaughterhouse.description>Роботизированная бойня для забоя и разделки животных. Точно режет, собирает мясо и прочую продукцию и выгружает её по окончании работы.</PRF_Slaughterhouse.description>
 </LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.discoveredLetterTitle>自动采矿入门</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>改进型自动采石场</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>可以建造开采速度更快的自动采矿机。引发虫灾的概率保持不变。</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>深层采石场</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>可建造两类先进采矿机。一种只产出资源，不产出岩块。另一种可以指定要开采的资源。两类三级采矿机都能抑制振动，不会引来虫族。</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>螺旋钻机的研究已完成，解锁一级自动采矿机。\n它会逐步开采随机资源，也可能像原版钻机一样引发虫灾。\n\n二级采矿机采用同一原理，但速度更快，产出钢铁而非矿渣。\n\n三级采矿机有两种。一种随机开采稀有矿石，不产出岩块。另一种可指定目标矿石，主要产出该矿石，也偶尔挖到杂物或稀有矿石。\n\n可在模组设置中解除矿种限制，包括其他模组添加的矿石。</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>

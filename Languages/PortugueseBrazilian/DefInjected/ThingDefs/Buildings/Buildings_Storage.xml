@@ -13,7 +13,7 @@
     <PRF_SteelCrate_II.description>Uma caixa gigante que pode armazenar 64 pilhas. Os itens armazenados na caixa não se deterioram.</PRF_SteelCrate_II.description>
 
     <PRF_DigitalStorageUnit_I.label>unidade de armazenamento digital</PRF_DigitalStorageUnit_I.label>
-    <PRF_DigitalStorageUnit_I.description>Armazena até 768 pilhas. Consome 10 W de potência por pilha de itens. Quando sua colônia perder energia, os itens que já estiverem dentro estarão seguros, mas o prédio não poderá armazenar mais.</PRF_DigitalStorageUnit_I.description>
+    <PRF_DigitalStorageUnit_I.description>Unidade baseada na conversão entre matéria e energia. Por padrão, comporta 768 pilhas e consome 10 W por pilha armazenada. Se faltar energia, os itens guardados ficam seguros e a unidade deixa de aceitar novos itens. Evite danificá-la.</PRF_DigitalStorageUnit_I.description>
 
     <PRF_IOPort_I.label>Porta E/S</PRF_IOPort_I.label>
     <PRF_IOPort_I.description>(nível 3)\n Uma porta de conexão para suas plataformas de carga de armazenamento. Ele pode ser configurado para entrada / saída de qualquer plataforma remotamente em qualquer intervalo dentro do mapa.</PRF_IOPort_I.description>

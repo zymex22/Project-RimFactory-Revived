@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Floorspotlight.label>напольный прожектор</PRF_Floorspotlight.label>
+  <PRF_Floorspotlight.description>Электрический прожектор для помещений и улицы. После исследования цветного освещения доступны разные цвета.</PRF_Floorspotlight.description>
+  <PRF_IndustrialLamp.label>промышленный светильник</PRF_IndustrialLamp.label>
+  <PRF_IndustrialLamp.description>Мощная лампа для освещения большой площади, например цеха. Работает в помещении и на улице.\nПосле исследования цветного освещения можно менять цвет.</PRF_IndustrialLamp.description>
+  <PRF_SunWallLight.label>усовершенствованная настенная солнечная лампа</PRF_SunWallLight.label>
+  <PRF_SunWallLight.description>Промышленная настенная лампа. Даёт достаточно света для выращивания растений, но потребляет много энергии. Ночью автоматически выключается.</PRF_SunWallLight.description>
+  <PRF_WallLight.label>усовершенствованная настенная лампа</PRF_WallLight.label>
+  <PRF_WallLight.description>Настенная электрическая лампа даёт свет, нужный для работы и передвижения. Монтируется с разных сторон стены и удобна в тесных помещениях.\nПосле исследования цветного освещения можно менять цвет.</PRF_WallLight.description>
+  <PRF_SunWallLight.comps.4.offMessage>Выключена на время покоя растений</PRF_SunWallLight.comps.4.offMessage>
+</LanguageData>

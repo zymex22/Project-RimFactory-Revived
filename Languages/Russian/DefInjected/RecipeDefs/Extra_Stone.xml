@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Anorthosite.label>добывать анортозит</PRF_Excavate_Anorthosite.label>
+  <PRF_Excavate_Anorthosite.description>Добыча анортозита.</PRF_Excavate_Anorthosite.description>
+  <PRF_Excavate_Anorthosite.jobString>Добыча анортозита.</PRF_Excavate_Anorthosite.jobString>
+  <PRF_Excavate_Basalt.label>добывать базальт</PRF_Excavate_Basalt.label>
+  <PRF_Excavate_Basalt.description>Добыча базальта.</PRF_Excavate_Basalt.description>
+  <PRF_Excavate_Basalt.jobString>Добыча базальта.</PRF_Excavate_Basalt.jobString>
+  <PRF_Excavate_Blue_Schist.label>добывать голубой сланец</PRF_Excavate_Blue_Schist.label>
+  <PRF_Excavate_Blue_Schist.description>Добыча голубого сланца.</PRF_Excavate_Blue_Schist.description>
+  <PRF_Excavate_Blue_Schist.jobString>Добыча голубого сланца.</PRF_Excavate_Blue_Schist.jobString>
+  <PRF_Excavate_Chalk.label>добывать мел</PRF_Excavate_Chalk.label>
+  <PRF_Excavate_Chalk.description>Добыча мела.</PRF_Excavate_Chalk.description>
+  <PRF_Excavate_Chalk.jobString>Добыча мела.</PRF_Excavate_Chalk.jobString>
+  <PRF_Excavate_Charnockite.label>добывать чарнокит</PRF_Excavate_Charnockite.label>
+  <PRF_Excavate_Charnockite.description>Добыча чарнокита.</PRF_Excavate_Charnockite.description>
+  <PRF_Excavate_Charnockite.jobString>Добыча чарнокита.</PRF_Excavate_Charnockite.jobString>
+  <PRF_Excavate_Creole_Marble.label>добывать мрамор Creole</PRF_Excavate_Creole_Marble.label>
+  <PRF_Excavate_Creole_Marble.description>Добыча мрамора Creole.</PRF_Excavate_Creole_Marble.description>
+  <PRF_Excavate_Creole_Marble.jobString>Добыча мрамора Creole.</PRF_Excavate_Creole_Marble.jobString>
+  <PRF_Excavate_Dacite.label>добывать дацит</PRF_Excavate_Dacite.label>
+  <PRF_Excavate_Dacite.description>Добыча дацита.</PRF_Excavate_Dacite.description>
+  <PRF_Excavate_Dacite.jobString>Добыча дацита.</PRF_Excavate_Dacite.jobString>
+  <PRF_Excavate_Emperador_Dark.label>добывать мрамор Emperador Dark</PRF_Excavate_Emperador_Dark.label>
+  <PRF_Excavate_Emperador_Dark.description>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperador_Dark.description>
+  <PRF_Excavate_Emperador_Dark.jobString>Добыча мрамора Emperador Dark.</PRF_Excavate_Emperador_Dark.jobString>
+  <PRF_Excavate_Etowah_Marble.label>добывать мрамор Etowah</PRF_Excavate_Etowah_Marble.label>
+  <PRF_Excavate_Etowah_Marble.description>Добыча мрамора Etowah.</PRF_Excavate_Etowah_Marble.description>
+  <PRF_Excavate_Etowah_Marble.jobString>Добыча мрамора Etowah.</PRF_Excavate_Etowah_Marble.jobString>
+  <PRF_Excavate_Green_Schist.label>добывать зелёный сланец</PRF_Excavate_Green_Schist.label>
+  <PRF_Excavate_Green_Schist.description>Добыча зелёного сланца.</PRF_Excavate_Green_Schist.description>
+  <PRF_Excavate_Green_Schist.jobString>Добыча зелёного сланца.</PRF_Excavate_Green_Schist.jobString>
+  <PRF_Excavate_Jaspillite.label>добывать джеспилит</PRF_Excavate_Jaspillite.label>
+  <PRF_Excavate_Jaspillite.description>Добыча джеспилита.</PRF_Excavate_Jaspillite.description>
+  <PRF_Excavate_Jaspillite.jobString>Добыча джеспилита.</PRF_Excavate_Jaspillite.jobString>
+  <PRF_Excavate_Lepidolite.label>добывать лепидолит</PRF_Excavate_Lepidolite.label>
+  <PRF_Excavate_Lepidolite.description>Добыча лепидолита.</PRF_Excavate_Lepidolite.description>
+  <PRF_Excavate_Lepidolite.jobString>Добыча лепидолита.</PRF_Excavate_Lepidolite.jobString>
+  <PRF_Excavate_Lherzolite.label>добывать лерцолит</PRF_Excavate_Lherzolite.label>
+  <PRF_Excavate_Lherzolite.description>Добыча лерцолита.</PRF_Excavate_Lherzolite.description>
+  <PRF_Excavate_Lherzolite.jobString>Добыча лерцолита.</PRF_Excavate_Lherzolite.jobString>
+  <PRF_Excavate_Lignite.label>добывать бурый уголь</PRF_Excavate_Lignite.label>
+  <PRF_Excavate_Lignite.description>Добыча бурого угля.</PRF_Excavate_Lignite.description>
+  <PRF_Excavate_Lignite.jobString>Добыча бурого угля.</PRF_Excavate_Lignite.jobString>
+  <PRF_Excavate_Migmatite.label>добывать мигматит</PRF_Excavate_Migmatite.label>
+  <PRF_Excavate_Migmatite.description>Добыча мигматита.</PRF_Excavate_Migmatite.description>
+  <PRF_Excavate_Migmatite.jobString>Добыча мигматита.</PRF_Excavate_Migmatite.jobString>
+  <PRF_Excavate_Monzonite.label>добывать монцонит</PRF_Excavate_Monzonite.label>
+  <PRF_Excavate_Monzonite.description>Добыча монцонита.</PRF_Excavate_Monzonite.description>
+  <PRF_Excavate_Monzonite.jobString>Добыча монцонита.</PRF_Excavate_Monzonite.jobString>
+  <PRF_Excavate_Obsidian.label>добывать обсидиан</PRF_Excavate_Obsidian.label>
+  <PRF_Excavate_Obsidian.description>Добыча обсидиана.</PRF_Excavate_Obsidian.description>
+  <PRF_Excavate_Obsidian.jobString>Добыча обсидиана.</PRF_Excavate_Obsidian.jobString>
+  <PRF_Excavate_Rhyolite.label>добывать риолит</PRF_Excavate_Rhyolite.label>
+  <PRF_Excavate_Rhyolite.description>Добыча риолита.</PRF_Excavate_Rhyolite.description>
+  <PRF_Excavate_Rhyolite.jobString>Добыча риолита.</PRF_Excavate_Rhyolite.jobString>
+  <PRF_Excavate_Scoria.label>добывать вулканический шлак</PRF_Excavate_Scoria.label>
+  <PRF_Excavate_Scoria.description>Добыча вулканического шлака.</PRF_Excavate_Scoria.description>
+  <PRF_Excavate_Scoria.jobString>Добыча вулканического шлака.</PRF_Excavate_Scoria.jobString>
+  <PRF_Excavate_Serpentinite.label>добывать серпентинит</PRF_Excavate_Serpentinite.label>
+  <PRF_Excavate_Serpentinite.description>Добыча серпентинита.</PRF_Excavate_Serpentinite.description>
+  <PRF_Excavate_Serpentinite.jobString>Добыча серпентинита.</PRF_Excavate_Serpentinite.jobString>
+  <PRF_Excavate_Siltstone.label>добывать алевролит</PRF_Excavate_Siltstone.label>
+  <PRF_Excavate_Siltstone.description>Добыча алевролита.</PRF_Excavate_Siltstone.description>
+  <PRF_Excavate_Siltstone.jobString>Добыча алевролита.</PRF_Excavate_Siltstone.jobString>
+  <PRF_Excavate_Sovite.label>добывать Sovite</PRF_Excavate_Sovite.label>
+  <PRF_Excavate_Sovite.description>Добыча породы Sovite.</PRF_Excavate_Sovite.description>
+  <PRF_Excavate_Sovite.jobString>Добыча породы Sovite.</PRF_Excavate_Sovite.jobString>
+  <PRF_Excavate_Thometzekite.label>добывать Thometzekite</PRF_Excavate_Thometzekite.label>
+  <PRF_Excavate_Thometzekite.description>Добыча породы Thometzekite.</PRF_Excavate_Thometzekite.description>
+  <PRF_Excavate_Thometzekite.jobString>Добыча породы Thometzekite.</PRF_Excavate_Thometzekite.jobString>
+</LanguageData>

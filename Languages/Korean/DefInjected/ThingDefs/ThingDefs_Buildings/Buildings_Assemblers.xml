@@ -8,4 +8,8 @@
 
     <PRF_TypeTwoAssembler_I.label>적응형 조립기</PRF_TypeTwoAssembler_I.label>
     <PRF_TypeTwoAssembler_I.description>고급 인공지능 컴퓨터로 제어되는 자동 조립기.\n\n기초적인 신경망 연산을 통해 개별 공정을 스스로 학습하여 최적화를 수행합니다.\n컴퓨팅 자원의 한계로 메모리 용량이 부족할 경우, 사용하지 않는 오래된 최적화 알고리즘은 순차적으로 삭제됩니다.\n\n인접한 계획서 데이터베이스에 저장된 계획서를 참조하여 사용합니다.\n\n하얀 영역은 재료 탐색 범위, 파란 영역은 데이터베이스 전송 범위, 노란 영역은 결과물이 배출되는 구역입니다.</PRF_TypeTwoAssembler_I.description>
+  <PRF_TypeTwoAssembler_II.label>양자 조립기 (고품질형)</PRF_TypeTwoAssembler_II.label>
+  <PRF_TypeTwoAssembler_II.description>개량형 조립기입니다. 처음에는 작동이 매우 느리지만 생산품이 최악 대신 보통 품질부터 시작해 더 빠르게 개선됩니다. 제작법 데이터베이스 연결 범위도 매우 넓습니다.\n\n흰색 칸은 입력, 파란색 칸은 데이터베이스 연결, 노란색 칸은 출력을 나타냅니다.</PRF_TypeTwoAssembler_II.description>
+  <PRF_TypeTwoAssembler_III.label>양자 조립기 (오버클럭형)</PRF_TypeTwoAssembler_III.label>
+  <PRF_TypeTwoAssembler_III.description>고급 조립기로, 다른 조립기보다 빠른 속도로 시작해 더 높은 속도까지 올라갑니다. 생산품 품질은 낮지만 제작법 데이터베이스 연결 범위는 매우 넓습니다.\n\n흰색 칸은 입력, 파란색 칸은 데이터베이스 연결, 노란색 칸은 출력을 나타냅니다.</PRF_TypeTwoAssembler_III.description>
 </LanguageData>

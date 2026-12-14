@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
     <PRF_SelfCookerI.label>fogão industrial</PRF_SelfCookerI.label>
-    <PRF_SelfCookerI.description>Uma variedade de módulos de processamento de alimentos que podem descascar, picar, picar, misturar, cozinhar, cozinhar no vapor, grelhar e assar ingredientes em refeições mais ou menos deliciosas e outros produtos comestíveis.\n\nNunca estrague uma refeição novamente com sua solução completa para satisfazer todas as necessidades de sustento de sua colônia. Basta olhar para ele ir!\n\nSó cozinha alimentos simples, mas com um nível de cozimento de 8 na velocidade 1x\n\nCélula branca é inserida\nAmarela é a célula de saída</PRF_SelfCookerI.description>
+    <PRF_SelfCookerI.description>Fogão industrial que precisa de energia e ingredientes crus. Produz apenas alimentos simples, na velocidade padrão e com habilidade culinária 8.\n\nAs células brancas mostram a área de entrada dos ingredientes. A célula amarela é a saída.</PRF_SelfCookerI.description>
 
     <PRF_SelfCookerII.label>autocooker moderno</PRF_SelfCookerII.label>
     <PRF_SelfCookerII.description>Uma variedade aprimorada de módulos de processamento de alimentos que podem descascar, picar, picar, misturar, cozinhar, cozinhar no vapor, grelhar e assar ingredientes em refeições mais ou menos deliciosas e outros produtos comestíveis.\n\nNunca estrague uma refeição novamente com seu balcão único solução para satisfazer todas as necessidades de sustento da sua colônia. Basta olhar para ele ir!\n\n 1.5x velocidade\n 5 limpeza\n nível 12 de cozimento</PRF_SelfCookerII.description>

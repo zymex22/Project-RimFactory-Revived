@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>大型蓄电池</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>建造大型蓄电池以高效储存电力。第一级解锁 4k 蓄电池。</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>改进型蓄电池</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>建造容量更大的蓄电池以高效储存电力。第二级解锁 16k 和 64k 蓄电池。</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>高级蓄电池</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>突破储电技术的极限，建造可高效储存大量电力的 256k 蓄电池。</PRF_VeryLargeBatteries.description>
+</LanguageData>

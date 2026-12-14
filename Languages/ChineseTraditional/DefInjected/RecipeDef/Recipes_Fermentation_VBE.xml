@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Brew_VBE_Gin.label>製作琴酒 ×10</Brew_VBE_Gin.label>
+  <Brew_VBE_Gin.description>一次製作 10 份琴酒。</Brew_VBE_Gin.description>
+  <Brew_VBE_Gin.jobString>正在製作琴酒。</Brew_VBE_Gin.jobString>
+  <Brew_VBE_Soda.label>製作汽水 ×10</Brew_VBE_Soda.label>
+  <Brew_VBE_Soda.description>一次製作 10 份汽水。</Brew_VBE_Soda.description>
+  <Brew_VBE_Soda.jobString>正在製作汽水。</Brew_VBE_Soda.jobString>
+  <Brew_VBE_Tequila.label>製作龍舌蘭酒 ×10</Brew_VBE_Tequila.label>
+  <Brew_VBE_Tequila.description>一次製作 10 份龍舌蘭酒。</Brew_VBE_Tequila.description>
+  <Brew_VBE_Tequila.jobString>正在製作龍舌蘭酒。</Brew_VBE_Tequila.jobString>
+  <Brew_VBE_Vodka.label>製作伏特加 ×10</Brew_VBE_Vodka.label>
+  <Brew_VBE_Vodka.description>一次製作 10 份伏特加。</Brew_VBE_Vodka.description>
+  <Brew_VBE_Vodka.jobString>正在製作伏特加。</Brew_VBE_Vodka.jobString>
+  <Brew_VBE_Whiskey.label>製作威士忌 ×10</Brew_VBE_Whiskey.label>
+  <Brew_VBE_Whiskey.description>一次製作 10 份威士忌。</Brew_VBE_Whiskey.description>
+  <Brew_VBE_Whiskey.jobString>正在製作威士忌。</Brew_VBE_Whiskey.jobString>
+  <Brew_VBE_Cider.label>製作蘋果酒 ×10</Brew_VBE_Cider.label>
+  <Brew_VBE_Cider.description>一次製作 10 份蘋果酒。</Brew_VBE_Cider.description>
+  <Brew_VBE_Cider.jobString>正在製作蘋果酒。</Brew_VBE_Cider.jobString>
+  <Brew_VFEM_Wine.label>製作葡萄酒 ×10</Brew_VFEM_Wine.label>
+  <Brew_VFEM_Wine.description>一次製作 10 份葡萄酒。</Brew_VFEM_Wine.description>
+  <Brew_VFEM_Wine.jobString>正在製作葡萄酒。</Brew_VFEM_Wine.jobString>
+  <Brew_VFEV_Mead.label>製作蜂蜜酒 ×10</Brew_VFEV_Mead.label>
+  <Brew_VFEV_Mead.description>一次製作 10 份蜂蜜酒。</Brew_VFEV_Mead.description>
+  <Brew_VFEV_Mead.jobString>正在製作蜂蜜酒。</Brew_VFEV_Mead.jobString>
+  <Brew_VBE_Ambrandy.label>製作 Ambrandy ×10</Brew_VBE_Ambrandy.label>
+  <Brew_VBE_Ambrandy.description>一次製作 10 份 Ambrandy。</Brew_VBE_Ambrandy.description>
+  <Brew_VBE_Ambrandy.jobString>正在製作 Ambrandy。</Brew_VBE_Ambrandy.jobString>
+</LanguageData>

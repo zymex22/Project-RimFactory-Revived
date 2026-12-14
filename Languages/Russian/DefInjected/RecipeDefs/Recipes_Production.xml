@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_GraniteBlocksBulk.jobString>Распилка каменной глыбы на блоки.</PRF_GraniteBlocksBulk.jobString>
+  <PRF_LimestoneBlocksBulk.jobString>Распилка каменной глыбы на блоки.</PRF_LimestoneBlocksBulk.jobString>
+  <PRF_MarbleBlocksBulk.jobString>Распилка каменной глыбы на блоки.</PRF_MarbleBlocksBulk.jobString>
+  <PRF_SandstoneBlocksBulk.jobString>Распилка каменной глыбы на блоки.</PRF_SandstoneBlocksBulk.jobString>
+  <PRF_SlateBlocksBulk.jobString>Распилка каменной глыбы на блоки.</PRF_SlateBlocksBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.jobString>Распилка каменной глыбы на блоки.</PRF_StoneBlocksAnyBulk.jobString>
+  <PRF_GraniteBlocksBulk.label>нарезать блоки из гранита (партия)</PRF_GraniteBlocksBulk.label>
+  <PRF_GraniteBlocksBulk.description>Партия строительных блоков, выпиленная из глыб гранита.</PRF_GraniteBlocksBulk.description>
+  <PRF_LimestoneBlocksBulk.label>нарезать блоки из известняка (партия)</PRF_LimestoneBlocksBulk.label>
+  <PRF_LimestoneBlocksBulk.description>Партия строительных блоков, выпиленная из глыб известняка.</PRF_LimestoneBlocksBulk.description>
+  <PRF_MarbleBlocksBulk.label>нарезать блоки из мрамора (партия)</PRF_MarbleBlocksBulk.label>
+  <PRF_MarbleBlocksBulk.description>Партия строительных блоков, выпиленная из глыб мрамора.</PRF_MarbleBlocksBulk.description>
+  <PRF_SandstoneBlocksBulk.label>нарезать блоки из песчаника (партия)</PRF_SandstoneBlocksBulk.label>
+  <PRF_SandstoneBlocksBulk.description>Партия строительных блоков, выпиленная из глыб песчаника.</PRF_SandstoneBlocksBulk.description>
+  <PRF_SlateBlocksBulk.label>нарезать блоки из сланца (партия)</PRF_SlateBlocksBulk.label>
+  <PRF_SlateBlocksBulk.description>Партия строительных блоков, выпиленная из глыб сланца.</PRF_SlateBlocksBulk.description>
+  <PRF_MetalFromSlagBulk.label>переплавить шлак (партия)</PRF_MetalFromSlagBulk.label>
+  <PRF_MetalFromSlagBulk.description>Нагреть партию шлака и извлечь из неё пригодный металл мощными электромагнитами.</PRF_MetalFromSlagBulk.description>
+  <PRF_MetalFromSlagBulk.jobString>Выплавляет металл из шлака.</PRF_MetalFromSlagBulk.jobString>
+  <PRF_StoneBlocksAnyBulk.label>нарезать любые каменные блоки (партия)</PRF_StoneBlocksAnyBulk.label>
+  <PRF_StoneBlocksAnyBulk.description>Распилить партию каменных глыб на строительные блоки.</PRF_StoneBlocksAnyBulk.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BillTypeMiner_I.label>電漿鑽機</PRF_BillTypeMiner_I.label>
+  <PRF_BillTypeMiner_I.description>先進的太空科技讓自動採礦更精確。可以指定主要開採的礦石，也能調整功耗與速度。開採主要礦石時，偶爾會額外挖到稀有礦石或雜物。</PRF_BillTypeMiner_I.description>
+  <PRF_DeepQuarry_mkI.label>螺旋鑽機</PRF_DeepQuarry_mkI.label>
+  <PRF_DeepQuarry_mkI.description>早期自動採礦設備，持續從地下開採岩塊、材料及元件。大約每八小時產出一項隨機資源。\n\n警告：自動採礦作業可能引來蟲族。</PRF_DeepQuarry_mkI.description>
+  <PRF_DeepQuarry_mkIII.label>脈衝鑽機 Mk.II</PRF_DeepQuarry_mkIII.label>
+  <PRF_DeepQuarry_mkIII.description>先進的自動採礦設備。採用低振動技術，不會引來蟲族，只開採有價值的礦物，不產出岩塊。</PRF_DeepQuarry_mkIII.description>
+  <PRF_MineShaft.label>礦井</PRF_MineShaft.label>
+  <PRF_MineShaft.description>早期礦井入口，可指定採礦工作，讓殖民者進入山體開採目標資源。作業時有小機率發現稀有物品或雜物。\n必須安裝在山體岩壁上。</PRF_MineShaft.description>
+</LanguageData>

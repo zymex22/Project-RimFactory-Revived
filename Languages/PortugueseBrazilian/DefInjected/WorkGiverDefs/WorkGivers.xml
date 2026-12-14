@@ -3,4 +3,8 @@
     <DoBillsRoboticMachiningTable.label>fazer tarefas na mesa de usinagem robótica</DoBillsRoboticMachiningTable.label>
 
     <DoBillsPRF_MineShaft.label>fazer tarefas no poço da mina</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>minerar</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>minerando em</DoBillsPRF_MineShaft.gerund>
+  <DoBillsRoboticMachiningTable.verb>trabalhar</DoBillsRoboticMachiningTable.verb>
+  <DoBillsRoboticMachiningTable.gerund>trabalhando em</DoBillsRoboticMachiningTable.gerund>
 </LanguageData>

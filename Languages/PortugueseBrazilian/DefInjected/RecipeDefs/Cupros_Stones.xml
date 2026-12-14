@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>minerar andesito</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>Minere andesito.</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>Minerando andesito.</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Claystone.label>minerar argilito</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>Minere argilito.</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>Minerando argilito.</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>minerar diorito</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>Minere diorito.</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>Minerando diorito.</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Dunite.label>minerar dunito</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>Minere dunito.</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>Minerando dunito.</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>minerar gabro</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>Minere gabro.</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>Minerando gabro.</PRF_Excavate_Gabbro.jobString>
+  <PRF_Excavate_Gneiss.label>minerar gnaisse</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>Minere gnaisse.</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>Minerando gnaisse.</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>minerar pegmatito</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>Minere pegmatito.</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>Minerando pegmatito.</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>minerar quartzito</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>Minere quartzito.</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>Minerando quartzito.</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>minerar xisto</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>Minere xisto.</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>Minerando xisto.</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>minerar sienito</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>Minere sienito.</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>Minerando sienito.</PRF_Excavate_Syenite.jobString>
+</LanguageData>

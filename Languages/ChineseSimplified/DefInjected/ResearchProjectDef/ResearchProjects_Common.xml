@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_CoreTierO.label>齿轮传动原理</PRF_CoreTierO.label>
+  <PRF_CoreTierO.description>早期工业化技术，可改进资源采集，并把垃圾、原料或废金属加工成有用的产物。\n这些早期设备使用齿轮和滑槽，靠木材和煤炭驱动。</PRF_CoreTierO.description>
+  <PRF_CoreTierO.discoveredLetterTitle>早期自动化</PRF_CoreTierO.discoveredLetterTitle>
+  <PRF_CoreTierI.discoveredLetterTitle>真正的自动化开始了</PRF_CoreTierI.discoveredLetterTitle>
+  <PRF_CoreTierII.discoveredLetterTitle>机器学习</PRF_CoreTierII.discoveredLetterTitle>
+  <PRF_CoreTierIII.discoveredLetterTitle>二进制系统</PRF_CoreTierIII.discoveredLetterTitle>
+  <PRF_CoreTierIV.label>量子位技术</PRF_CoreTierIV.label>
+  <PRF_CoreTierIV.description>利用现实本身的量子特性，解决计算需求呈指数增长的问题。</PRF_CoreTierIV.description>
+  <PRF_CoreTierIV.discoveredLetterTitle>量子位技术：解锁第四级</PRF_CoreTierIV.discoveredLetterTitle>
+  <PRF_CoreTierIV.discoveredLetterText>量子位技术带来了先进计算和尖端设备。这是不是已经接近疯狂了？接下来会发生什么？¤%。\n欢迎在创意工坊页面或 Discord 提出建议。\n\n感谢游玩！</PRF_CoreTierIV.discoveredLetterText>
+  <PRF_CoreTierII.discoveredLetterText>18 世纪发展的数学模型推动了全球工业革命。齿轮传动和加压技术让煤炭和电力可以用于大规模加工基础材料。\n莫里茨·冯·雅可比在 1845 年用电动机驱动船只。1837 年，托马斯和艾米莉·达文波特在美国获得了首项电动机专利，机电技术的潜力由此受到关注。\n初步的编程技术能把工作清单存入配方数据库，再导入组装机。\n组装机和配方数据库周围的蓝色区域表示数据传输范围。</PRF_CoreTierII.discoveredLetterText>
+  <PRF_CoreTierIII.discoveredLetterText>改良机械技术可以制造更复杂的设备，例如完成任务越多就工作越快的自适应机器、只开采目标资源的智能钻机，以及第一批机械纳米集群设备。\n集群设备每秒会在范围内随机选择几个格子作业。</PRF_CoreTierIII.discoveredLetterText>
+  <PRF_CoreTierI.discoveredLetterText>莱昂哈德·欧拉发展了连接物理学、几何学和代数的数学体系。\n借助这些公式，可以自动生产石砖等基础材料和简单的艺术品。\n把材料放在白色输入区域。机器会按工作清单加工，并把成品放到可调整的绿色输出格。</PRF_CoreTierI.discoveredLetterText>
+  <PRF_CoreTierO.discoveredLetterText>欢迎游玩 Project RimFactory 测试版！\n\n我们邀请你踏上自动化之旅，从烧木材和煤炭的冶炼设备，一步步发展到由 AI 控制、能自我改进的组装机。\n\n基本用法：将材料放在白色输入区域，机器会取用它们。加工完成后，产物会放在黄色输出格。\n\n已知最古老的齿轮装置是安提基特拉机械。人们于 1901 年在一艘约公元前 50 年沉没的希腊船只中发现了它。约 30 个齿轮组成的系统用于预测日月食等天文现象，也可推算年历。19 世纪，欧洲的齿轮机械进一步发展。直到今天，工业中仍使用不依赖计算机的自动化设备。\n\n程序：spdskatr、Nobo、Abnerchen、Little White Mouse、Madara Uchiha、Sn1p3rr3c0n。\n美术：ShotgunFrenzy、Chicken Plucker、Xen、Scythe、totoBrother、"Unknown Alien"、Argon、spdskatr、Thornsworth。\n测试：Malkav、Extrien、Daemon976 及 Steam 志愿者。\n翻译：Natsu_Zirok、十里小飞、AbnerChen、Lucas559-noob。\n特别感谢已经离开我们的 Thornsworth 和 Nobo。\n愿自动化延续你们的心血。</PRF_CoreTierO.discoveredLetterText>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_EnhancedBatteries.label>электрические аккумуляторы</PRF_EnhancedBatteries.label>
+  <PRF_EnhancedBatteries.description>Позволяет строить ёмкие аккумуляторы. Первый уровень открывает аккумулятор 4k.</PRF_EnhancedBatteries.description>
+  <PRF_LargeBatteries.label>улучшенные аккумуляторы</PRF_LargeBatteries.label>
+  <PRF_LargeBatteries.description>Позволяет строить аккумуляторы повышенной ёмкости. Второй уровень открывает аккумуляторы 16k и 64k.</PRF_LargeBatteries.description>
+  <PRF_VeryLargeBatteries.label>передовые аккумуляторы</PRF_VeryLargeBatteries.label>
+  <PRF_VeryLargeBatteries.description>Открывает высокоэффективные аккумуляторы 256k для хранения больших объёмов энергии.</PRF_VeryLargeBatteries.description>
+</LanguageData>

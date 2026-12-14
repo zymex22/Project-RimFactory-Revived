@@ -3,8 +3,8 @@
 
   <!-- Tier 1 -->
 
-  <PRF_AutonomousMining.label>PRF: 自动采矿</PRF_AutonomousMining.label>
-  <PRF_AutonomousMining.description>可以建造从地底深处挖掘随机矿物和岩石的建筑。</PRF_AutonomousMining.description>
+  <PRF_AutonomousMining.label>自动采石场</PRF_AutonomousMining.label>
+  <PRF_AutonomousMining.description>可以建造从地下深处开采随机矿物和岩石的设备。多数自动采矿设备可能招来虫族。</PRF_AutonomousMining.description>
 
   <PRF_AutonomousMining_II.label>PRF: 自动采矿II型</PRF_AutonomousMining_II.label>
   <PRF_AutonomousMining_II.description>可以建造从地底深处挖掘随机矿物和岩石的建筑。</PRF_AutonomousMining_II.description>

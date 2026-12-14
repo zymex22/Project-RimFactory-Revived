@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_BasicDrones.label>無人機基礎知識</PRF_BasicDrones.label>
+  <PRF_BasicDrones.description>第一批無人飛行器出現在第一次世界大戰期間，以彈射器發射或透過無線電操控。如今無人機已用於多種日常工作。\n這項研究將無人機的基礎技能設定為 10 級。</PRF_BasicDrones.description>
+  <PRF_ImprovedDrones.label>改良型無人機引擎</PRF_ImprovedDrones.label>
+  <PRF_ImprovedDrones.description>改良後可使用更多無人機，也能更精細地控制它們的工作。\n無人機的基礎技能提升至 15 級。</PRF_ImprovedDrones.description>
+  <PRF_AdvancedDrones.label>進階無人機 AI</PRF_AdvancedDrones.label>
+  <PRF_AdvancedDrones.description>最佳化空氣動力外形、升級引擎與 AI 後，無人機能比大多數殖民者做得更好。\n無人機的基礎技能提升至 20 級。</PRF_AdvancedDrones.description>
+  <PRF_BasicDrones.discoveredLetterTitle>無人機目前達到 10 級</PRF_BasicDrones.discoveredLetterTitle>
+  <PRF_BasicDrones.discoveredLetterText>你已掌握無人機基礎知識，可以用無人機執行多項工作。\n無人機的基礎技能為 10 級，若無人機站有個別設定，則以該設定為準。</PRF_BasicDrones.discoveredLetterText>
+  <PRF_ImprovedDrones.discoveredLetterTitle>無人機目前達到 15 級</PRF_ImprovedDrones.discoveredLetterTitle>
+  <PRF_ImprovedDrones.discoveredLetterText>你為無人機升級了引擎和電池，讓它們工作得更有效率。\n無人機的基礎技能為 15 級，若無人機站有個別設定，則以該設定為準。</PRF_ImprovedDrones.discoveredLetterText>
+  <PRF_AdvancedDrones.discoveredLetterTitle>無人機目前達到 20 級</PRF_AdvancedDrones.discoveredLetterTitle>
+  <PRF_AdvancedDrones.discoveredLetterText>你為無人機裝上進階 AI 核心，讓它們的表現超越大多數人類。\n無人機的基礎技能為 20 級，若無人機站有個別設定，則以該設定為準。</PRF_AdvancedDrones.discoveredLetterText>
+</LanguageData>

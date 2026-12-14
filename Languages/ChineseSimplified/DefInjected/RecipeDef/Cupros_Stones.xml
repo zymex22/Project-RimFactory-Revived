@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Andesite.label>开采安山岩</PRF_Excavate_Andesite.label>
+  <PRF_Excavate_Andesite.description>开采安山岩。</PRF_Excavate_Andesite.description>
+  <PRF_Excavate_Andesite.jobString>正在开采安山岩。</PRF_Excavate_Andesite.jobString>
+  <PRF_Excavate_Claystone.label>开采黏土岩</PRF_Excavate_Claystone.label>
+  <PRF_Excavate_Claystone.description>开采黏土岩。</PRF_Excavate_Claystone.description>
+  <PRF_Excavate_Claystone.jobString>正在开采黏土岩。</PRF_Excavate_Claystone.jobString>
+  <PRF_Excavate_Diorite.label>开采闪长岩</PRF_Excavate_Diorite.label>
+  <PRF_Excavate_Diorite.description>开采闪长岩。</PRF_Excavate_Diorite.description>
+  <PRF_Excavate_Diorite.jobString>正在开采闪长岩。</PRF_Excavate_Diorite.jobString>
+  <PRF_Excavate_Dunite.label>开采纯橄榄岩</PRF_Excavate_Dunite.label>
+  <PRF_Excavate_Dunite.description>开采纯橄榄岩。</PRF_Excavate_Dunite.description>
+  <PRF_Excavate_Dunite.jobString>正在开采纯橄榄岩。</PRF_Excavate_Dunite.jobString>
+  <PRF_Excavate_Gabbro.label>开采辉长岩</PRF_Excavate_Gabbro.label>
+  <PRF_Excavate_Gabbro.description>开采辉长岩。</PRF_Excavate_Gabbro.description>
+  <PRF_Excavate_Gabbro.jobString>正在开采辉长岩。</PRF_Excavate_Gabbro.jobString>
+  <PRF_Excavate_Gneiss.label>开采片麻岩</PRF_Excavate_Gneiss.label>
+  <PRF_Excavate_Gneiss.description>开采片麻岩。</PRF_Excavate_Gneiss.description>
+  <PRF_Excavate_Gneiss.jobString>正在开采片麻岩。</PRF_Excavate_Gneiss.jobString>
+  <PRF_Excavate_Pegmatite.label>开采伟晶岩</PRF_Excavate_Pegmatite.label>
+  <PRF_Excavate_Pegmatite.description>开采伟晶岩。</PRF_Excavate_Pegmatite.description>
+  <PRF_Excavate_Pegmatite.jobString>正在开采伟晶岩。</PRF_Excavate_Pegmatite.jobString>
+  <PRF_Excavate_Quartzite.label>开采石英岩</PRF_Excavate_Quartzite.label>
+  <PRF_Excavate_Quartzite.description>开采石英岩。</PRF_Excavate_Quartzite.description>
+  <PRF_Excavate_Quartzite.jobString>正在开采石英岩。</PRF_Excavate_Quartzite.jobString>
+  <PRF_Excavate_Schist.label>开采片岩</PRF_Excavate_Schist.label>
+  <PRF_Excavate_Schist.description>开采片岩。</PRF_Excavate_Schist.description>
+  <PRF_Excavate_Schist.jobString>正在开采片岩。</PRF_Excavate_Schist.jobString>
+  <PRF_Excavate_Syenite.label>开采正长岩</PRF_Excavate_Syenite.label>
+  <PRF_Excavate_Syenite.description>开采正长岩。</PRF_Excavate_Syenite.description>
+  <PRF_Excavate_Syenite.jobString>正在开采正长岩。</PRF_Excavate_Syenite.jobString>
+</LanguageData>

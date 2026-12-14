@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Excavate_Granite.label>добывать гранит</PRF_Excavate_Granite.label>
+  <PRF_Excavate_Granite.description>Добыча гранита.</PRF_Excavate_Granite.description>
+  <PRF_Excavate_Granite.jobString>Добыча гранита.</PRF_Excavate_Granite.jobString>
+  <PRF_Excavate_Limestone.label>добывать известняк</PRF_Excavate_Limestone.label>
+  <PRF_Excavate_Limestone.description>Добыча известняка.</PRF_Excavate_Limestone.description>
+  <PRF_Excavate_Limestone.jobString>Добыча известняка.</PRF_Excavate_Limestone.jobString>
+  <PRF_Excavate_Marble.label>добывать мрамор</PRF_Excavate_Marble.label>
+  <PRF_Excavate_Marble.description>Добыча мрамора.</PRF_Excavate_Marble.description>
+  <PRF_Excavate_Marble.jobString>Добыча мрамора.</PRF_Excavate_Marble.jobString>
+  <PRF_Excavate_Sandstone.label>добывать песчаник</PRF_Excavate_Sandstone.label>
+  <PRF_Excavate_Sandstone.description>Добыча песчаника.</PRF_Excavate_Sandstone.description>
+  <PRF_Excavate_Sandstone.jobString>Добыча песчаника.</PRF_Excavate_Sandstone.jobString>
+  <PRF_Excavate_Slate.label>добывать сланец</PRF_Excavate_Slate.label>
+  <PRF_Excavate_Slate.description>Добыча сланца.</PRF_Excavate_Slate.description>
+  <PRF_Excavate_Slate.jobString>Добыча сланца.</PRF_Excavate_Slate.jobString>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_Conveyor_Simple_II.label>esteira transportadora rápida</PRF_Conveyor_Simple_II.label>
+  <PRF_Conveyor_Simple_II.description>Esteira aprimorada que transporta itens ao dobro da velocidade padrão. Descarrega em um depósito, em uma área de estoque ou em um espaço vazio.\nPara fazer uma curva, ligue a saída de uma esteira à lateral de outra.</PRF_Conveyor_Simple_II.description>
+  <PRF_Conveyor_Simple_III.label>esteira transportadora expressa</PRF_Conveyor_Simple_III.label>
+  <PRF_Conveyor_Simple_III.description>Esteira avançada que transporta itens ao triplo da velocidade padrão, ou uma vez e meia a velocidade da versão rápida. Descarrega em um depósito, em uma área de estoque ou em um espaço vazio.\nPara fazer uma curva, ligue a saída de uma esteira à lateral de outra.</PRF_Conveyor_Simple_III.description>
+</LanguageData>

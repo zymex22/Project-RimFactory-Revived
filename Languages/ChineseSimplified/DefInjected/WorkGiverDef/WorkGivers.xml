@@ -6,4 +6,7 @@
   <DoBillsRoboticMachiningTable.gerund>正在工作中</DoBillsRoboticMachiningTable.gerund>
 
 
+  <DoBillsPRF_MineShaft.label>在矿井作业</DoBillsPRF_MineShaft.label>
+  <DoBillsPRF_MineShaft.verb>采矿</DoBillsPRF_MineShaft.verb>
+  <DoBillsPRF_MineShaft.gerund>正在采矿</DoBillsPRF_MineShaft.gerund>
 </LanguageData>

@@ -10,7 +10,7 @@
   <PRF_DroneCultivator_I_Frame.description>耕种机可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_I_Frame.description>
 
   <PRF_DroneCultivator_II_sun.label>太阳灯耕作机</PRF_DroneCultivator_II_sun.label>
-  <PRF_DroneCultivator_II_sun.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun.description>
+  <PRF_DroneCultivator_II_sun.description>二型自动栽培机配备改良的无人机和太阳灯。无人机能把收成运往范围内的储存区、I/O 端口或储物箱。完成专门研究后，无人机的技能可提升至 20 级。</PRF_DroneCultivator_II_sun.description>
   <PRF_DroneCultivator_II_sun_Blueprint.label>太阳灯耕作机（蓝图）</PRF_DroneCultivator_II_sun_Blueprint.label>
   <PRF_DroneCultivator_II_sun_Frame.label>太阳灯耕作机（建造中）</PRF_DroneCultivator_II_sun_Frame.label>
   <PRF_DroneCultivator_II_sun_Frame.description>自带太阳灯的耕种机，可以在周围11个方格内自动种植和收获作物。 它不会受到任何属性修正的影响。</PRF_DroneCultivator_II_sun_Frame.description>
@@ -37,4 +37,12 @@
   <PRF_Sprinkler_I_Frame.description>一个大范围的洒水器，每次洒水增加植物生长一小时。 效果是可堆迭的，即使植物休息时也可以起作用。</PRF_Sprinkler_I_Frame.description>
 
 
+  <PRF_DroneCultivator_II.label>无人机栽培机 Mk.II</PRF_DroneCultivator_II.label>
+  <PRF_DroneCultivator_II.description>二型自动栽培机。改良的农业无人机让自动耕作更高效。它们会将作物运到范围内的储存区、I/O 端口或储物箱。</PRF_DroneCultivator_II.description>
+  <PRF_DroneCultivator_III.label>无人机栽培机 Mk.III</PRF_DroneCultivator_III.label>
+  <PRF_DroneCultivator_III.description>三型自动栽培机，配备先进无人机，可进一步提高耕作效率。无人机可将作物运到范围内的储存区、I/O 端口或储物箱。</PRF_DroneCultivator_III.description>
+  <PRF_OldTypeCultivator_Xl.label>纳米栽培机 Mk.II</PRF_OldTypeCultivator_Xl.label>
+  <PRF_OldTypeCultivator_Xl.description>先进的大型栽培机，使用工作机械纳米集群代替无人机。它们可在种植区或水培设备中播种、照料和收获，并将收成送到输出格。</PRF_OldTypeCultivator_Xl.description>
+  <PRF_Sprinkler_II.label>洒水器 Mk.II</PRF_Sprinkler_II.label>
+  <PRF_Sprinkler_II.description>改进的洒水器使用 AI 计算并为每株植物分配肥料。每轮喷洒可让受影响的植物提前生长 2 小时，效果可以叠加。</PRF_Sprinkler_II.description>
 </LanguageData>

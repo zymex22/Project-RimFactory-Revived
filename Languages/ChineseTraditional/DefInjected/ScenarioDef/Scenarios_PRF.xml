@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_FactoryEntrepreneur.label>工廠創業者</PRF_FactoryEntrepreneur.label>
+  <PRF_FactoryEntrepreneur.description>一小隊工程師受命支援一家新建工廠，太空船上載滿了新設備和物資。途中他們遭到海盜襲擊，被迫降落在附近的星球上。現在他們必須活下去，並建起一座新工廠。\n\n十天後，擊落太空船的海盜會再次來襲。趕緊做好準備。</PRF_FactoryEntrepreneur.description>
+  <PRF_FactoryEntrepreneur.scenario.name>工廠創業者</PRF_FactoryEntrepreneur.scenario.name>
+  <PRF_FactoryEntrepreneur.scenario.description>一小隊工程師受命支援一家新建工廠，太空船上載滿了新設備和物資。途中他們遭到海盜襲擊，被迫降落在附近的星球上。現在他們必須活下去，並建起一座新工廠。\n\n十天後，擊落太空船的海盜會再次來襲。趕緊做好準備。</PRF_FactoryEntrepreneur.scenario.description>
+  <PRF_FactoryEntrepreneur.scenario.summary>4 名迫降的科學家，體驗 Project RimFactory</PRF_FactoryEntrepreneur.scenario.summary>
+  <PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>一小隊工程師受命支援一家新建工廠，太空船上載滿了新設備和物資。途中他們遭到海盜襲擊，被迫降落在附近的星球上。現在他們必須活下去，並建起一座新工廠。\n\n十天後，擊落太空船的海盜會再次來襲。趕緊做好準備。</PRF_FactoryEntrepreneur.scenario.parts.GameStartDialog.text>
+</LanguageData>

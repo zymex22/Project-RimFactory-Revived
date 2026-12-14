@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRF_AutonomousMining.discoveredLetterTitle>Знакомство с автоматической добычей</PRF_AutonomousMining.discoveredLetterTitle>
+  <PRF_AutonomousMiningII.label>усовершенствованные автоматические карьеры</PRF_AutonomousMiningII.label>
+  <PRF_AutonomousMiningII.description>Позволяет строить более быстрые автоматические добытчики. Вероятность появления насекомых остаётся прежней.</PRF_AutonomousMiningII.description>
+  <PRF_AutonomousMiningIII.label>глубинные карьеры</PRF_AutonomousMiningIII.label>
+  <PRF_AutonomousMiningIII.description>Открывает два вида установок. Одна добывает только полезные ресурсы без каменных глыб. Другая позволяет выбрать нужный ресурс. Обе установки III уровня гасят вибрацию и не привлекают насекомых.</PRF_AutonomousMiningIII.description>
+  <PRF_AutonomousMining.discoveredLetterText>Вы исследовали шнековый бур и открыли автоматическую добычу I уровня.\nУстановка добывает случайные ресурсы и может вызвать появление насекомых, как обычный глубинный бур.\n\nДобытчик II уровня работает по тому же принципу, но быстрее и даёт сталь вместо шлака.\n\nНа III уровне два вида установок. Одна добывает случайные редкие руды и не выдаёт каменных глыб. Другой можно указать целевую руду. Иногда вместе с ней будут попадаться мусор и редкие руды.\n\nВ настройках мода можно снять ограничения по видам руды, в том числе для руд из других модов.</PRF_AutonomousMining.discoveredLetterText>
+</LanguageData>
