@@ -81,4 +81,28 @@
   <PRF_UTD_ModExtension_Skills_ReserchOverrides>技能取决于研究进度</PRF_UTD_ModExtension_Skills_ReserchOverrides>
   <PRF_UTD_ModExtension_Skills_ThisIsCapping>最高技能等级（取决于研究进度）：</PRF_UTD_ModExtension_Skills_ThisIsCapping>
   <PRF_UTD_ModExtension_Skills_ThisOverrides>基础技能：</PRF_UTD_ModExtension_Skills_ThisOverrides>
+  <PRF_DeepQuarry_mkI_HelpText>一级螺旋钻机每 8 小时产出一种随机资源，概率取决于资源在世界上的丰度。岩块比贵重矿物更常见。钻机可能引来虫族。</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>三级脉冲钻机 Mk.II 定期产出随机矿物，不会开采普通岩块或引来虫族。其他模组添加的矿物也可产出。若某模组添加的岩块出现在产物中，需要针对该模组的兼容补丁。</PRF_DeepQuarry_mkIII_HelpText>
+  <PRF_WoodCrate_I_HelpText>小型木制储物箱。</PRF_WoodCrate_I_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>将分流器的输入接上传送带，逐一启用输出方向并设置每个方向的筛选条件。例如让北侧只接收岩块，让东侧接收其余物品。允许所有类型时会拆分堆叠，未选中任何类型时会留住物品。</PRF_Conveyor_Splitter_I_HelpText>
+  <PRF_SimplePuller_I_HelpText>提取器可从传送带、储物箱、数字存储单元、储存区、货架和智能料斗取物。默认关闭，设置筛选后再启动。目标位置被堵住或拒收物品时，默认不会输出。\n\n白格为输入，黄格为输出。</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>从相邻种植区的地面提取物品。可在殖民者搬运之前取走刚收获的作物。</PRF_GrowzonePuller_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>第二代无人机栽培机照料作物、砍伐和搬运的速度更快。</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>第三代栽培机可容纳更多无人机，农业技能更高。无人机可种植、砍伐、收获，并将作物搬到范围内的储存区。</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>改进的一代纳米栽培机，作业速度是前代的五倍。</PRF_OldTypeCultivator_Xl_HelpText>
+  <PRF_AutoCrafterSimple_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n第一代设备的大部分工作技能为 5，烹饪为 4。没有艺术技能，作品品质较低。</PRF_AutoCrafterSimple_HelpText>
+  <PRF_AutoCrafter_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n第二代设备的大部分工作技能为 12，烹饪为 8。没有艺术技能，作品品质较低。</PRF_AutoCrafter_HelpText>
+  <PRF_TheArtMachine_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n艺术专用机的大部分工作技能为 3，手工为 7，艺术为 8。</PRF_TheArtMachine_HelpText>
+  <PRF_TheArtMaster_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n高级艺术专用机的大部分工作技能为 3，手工为 8，艺术为 18。</PRF_TheArtMaster_HelpText>
+  <PRF_OverclockedAutoAssembler_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n这台超频组装机的大部分工作技能只有 1，但速度很快。</PRF_OverclockedAutoAssembler_HelpText>
+  <PRF_OverclockedAutoAssemblerII_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n这台高阶超频设备的大部分工作技能只有 1，但制造速度极快。</PRF_OverclockedAutoAssemblerII_HelpText>
+  <PRF_SALAutoCooker_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n这台烹饪专用机的大部分工作技能为 5，烹饪技能为 12，可高效制作大量优质饭菜。</PRF_SALAutoCooker_HelpText>
+  <PRF_SALAutoMinerI_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n这台采矿专用机不擅长一般工作，但可按 12 级的采矿技能执行任务。</PRF_SALAutoMinerI_HelpText>
+  <PRF_GodlyCrafter_HelpText>S.A.L 自动设备可以代替殖民者操作工作台。将设备放在操作位置，朝向工作台，再接通电力。把原料放在设备旁，就能按该机型的技能等级加工，某些独立生产设备无法兼容的配方也可使用。\n\n旗舰设备能以 20 级技能完成非艺术工作，艺术技能为 18。凭它的速度，多做几十件艺术品也不费工夫。</PRF_GodlyCrafter_HelpText>
+  <PRF_SelfCookerII_HelpText>在工作清单选项卡按顺序添加工作，设置黄色输出格，备好原料并接通电力。若使用智能料斗，请允许机器取用被禁用的物品。\n\n自动烹饪机可执行技能要求不超过 12 级的电炉配方。</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>在工作清单选项卡按顺序添加工作，设置黄色输出格，备好原料并接通电力。若使用智能料斗，请允许机器取用被禁用的物品。\n\n此设备可执行电炉的全部配方，烹饪技能为 20。做出的饭菜不会引起食物中毒。</PRF_SelfCookerIII_HelpText>
+  <PRF_4k_Battery_HelpText>容量为 4,000 瓦日，充电效率为 50%。</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>容量为 16,000 瓦日，充电效率为 50%。</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>容量为 64,000 瓦日，充电效率为 90%。</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>容量为 256,000 瓦日，充电效率为 100%。</PRF_256k_Battery_HelpText>
 </LanguageData>

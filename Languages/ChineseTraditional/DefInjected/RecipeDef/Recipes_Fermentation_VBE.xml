@@ -27,4 +27,7 @@
   <Brew_VBE_Ambrandy.label>製作 Ambrandy ×10</Brew_VBE_Ambrandy.label>
   <Brew_VBE_Ambrandy.description>一次製作 10 份 Ambrandy。</Brew_VBE_Ambrandy.description>
   <Brew_VBE_Ambrandy.jobString>正在製作 Ambrandy。</Brew_VBE_Ambrandy.jobString>
+  <Brew_VBE_AmbrandyNormal.label>製作 Ambrandy ×10</Brew_VBE_AmbrandyNormal.label>
+  <Brew_VBE_AmbrandyNormal.description>一次製作 10 份 Ambrandy。</Brew_VBE_AmbrandyNormal.description>
+  <Brew_VBE_AmbrandyNormal.jobString>正在製作 Ambrandy。</Brew_VBE_AmbrandyNormal.jobString>
 </LanguageData>

@@ -9,7 +9,7 @@
   <PRF_Settings_C_Patches_Reachability_CanReach>Toggle the Advanced IO CanReach Patch</PRF_Settings_C_Patches_Reachability_CanReach>
   
   <PRF_Settings_GeneralOptions_Header>General Options</PRF_Settings_GeneralOptions_Header>
-  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Toggle the use of the Fuzzy Search algorithm for the storage item view\nIf Active Fuzzy Search will be used, otherwise it will use exact matches.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Use fuzzy matching in the storage item list. When disabled, the search finds items whose names contain the exact search text.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
   <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Use Fuzzy-Search for the storage item view</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
   
   <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Toggle the automatic placement of a cable when constructing a conveyor belt.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>

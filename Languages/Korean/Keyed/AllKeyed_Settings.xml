@@ -60,7 +60,7 @@
   <PRF_Settings_C_Patches_Reachability_CanReach>고급 입출력 포트의 접근성 패치</PRF_Settings_C_Patches_Reachability_CanReach>
   <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>이 패치를 켜면 디지털 저장 장치로 가는 길이 막혀 있어도 정착민이 고급 입출력 포트에서 물품을 꺼낼 수 있습니다.\n\n이 패치는 기본적으로 꺼져 있으며, 경우에 따라 순간적인 성능 저하가 생길 수 있습니다.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
   <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>보관 물품 목록에서 퍼지 검색 사용</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
-  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>보관 물품 목록에서 유사한 이름도 검색합니다. 끄면 정확히 일치하는 항목만 찾습니다.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>보관 물품 목록에서 유사한 이름도 검색합니다. 끄면 이름에 입력한 문자가 그대로 들어 있는 물품을 찾습니다.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
   <PRF_Settings_GeneralOptions_Header>일반 설정</PRF_Settings_GeneralOptions_Header>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable>컨베이어 벨트에 전선 자동 설치</PRF_Settings_GeneralOptions_PlaceConveyorCable>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>컨베이어 벨트를 지을 때 전선도 자동으로 설치합니다.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>

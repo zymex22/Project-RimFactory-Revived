@@ -27,4 +27,7 @@
   <Brew_VBE_Ambrandy.label>изготовить Ambrandy ×10</Brew_VBE_Ambrandy.label>
   <Brew_VBE_Ambrandy.description>Изготовить Ambrandy, 10 порций.</Brew_VBE_Ambrandy.description>
   <Brew_VBE_Ambrandy.jobString>Готовит Ambrandy.</Brew_VBE_Ambrandy.jobString>
+  <Brew_VBE_AmbrandyNormal.label>изготовить Ambrandy ×10</Brew_VBE_AmbrandyNormal.label>
+  <Brew_VBE_AmbrandyNormal.description>Изготовить Ambrandy, 10 порций.</Brew_VBE_AmbrandyNormal.description>
+  <Brew_VBE_AmbrandyNormal.jobString>Готовит Ambrandy.</Brew_VBE_AmbrandyNormal.jobString>
 </LanguageData>

@@ -56,4 +56,44 @@
   <PRF_UTD_ModExtension_Skills_ThisIsCapping>最高技能等級（取決於研究進度）：</PRF_UTD_ModExtension_Skills_ThisIsCapping>
   <PRF_UTD_ModExtension_Skills_ThisOverrides>基礎技能：</PRF_UTD_ModExtension_Skills_ThisOverrides>
   <PRF_DigitalStorageUnit_I_HelpText>數位儲存單元（DSU）會將儲存的物品集中在中央一格。預設容量為 768 疊，可在模組設定中調整。\n\n可以用「物品」分頁的搜尋欄查找物品。對物品按右鍵即可查看可用操作。「殖民者存取」按鈕可設定殖民者能否直接取用物品，或必須使用 I/O 連接埠。</PRF_DigitalStorageUnit_I_HelpText>
+  <PRF_Recycler_HelpText>將大多數武器和衣物回收成原料。及時清空輸出格，以免機器堵塞。</PRF_Recycler_HelpText>
+  <PRF_Slaughterhouse_HelpText>依年齡、性別或牲畜總數等設定自動宰殺。可搭配絞肉機及牲畜工作站，讓畜牧作業全自動化。</PRF_Slaughterhouse_HelpText>
+  <PRF_DeepQuarry_mkI_HelpText>一級螺旋鑽機每 8 小時產出一項隨機資源，機率取決於資源的世界分布。岩塊比貴重礦物常見。鑽機可能引來蟲族。</PRF_DeepQuarry_mkI_HelpText>
+  <PRF_DeepQuarry_mkIII_HelpText>三級脈衝鑽機 Mk.II 定期產出隨機礦物，不會開採普通岩塊，也不會引來蟲族。還能產出其他模組加入的礦物。若某個模組加入的岩塊出現在產物中，需要相容性修補。</PRF_DeepQuarry_mkIII_HelpText>
+  <PRF_BillTypeMiner_I_HelpText>三級電漿鑽機可依工作清單開採指定資源，不會引來蟲族。</PRF_BillTypeMiner_I_HelpText>
+  <PRF_SelfPrepper_HelpText>把生食材放在設備附近並新增工作。加工後的食材會放在黃色輸出格。</PRF_SelfPrepper_HelpText>
+  <PRF_MeatGrinder_HelpText>自動將屍體加工成肉、皮革等產物。每次只能放置一項產物，請及時清空輸出格。</PRF_MeatGrinder_HelpText>
+  <PRF_WoodCrate_I_HelpText>小型木製儲物箱。</PRF_WoodCrate_I_HelpText>
+  <PRF_SteelCrate_I_HelpText>小型鋼製儲物箱。</PRF_SteelCrate_I_HelpText>
+  <PRF_IOPort_IFridge_HelpText>運作方式與一般 I/O 連接埠相同。若與 RimFridge 連接後沒有反應，請檢查設定，並試著切換輸入與輸出模式。</PRF_IOPort_IFridge_HelpText>
+  <PRF_Conveyor_Simple_I_HelpText>輸送帶會自動接到其他輸送帶，但兩段不能正面相對。分流器可拆分物品堆疊並按篩選條件分配物品，需與輸送帶同在地下或地面。地面與地下輸送帶要透過出入口連接，提取器則不需要出入口。\n\n輸送帶會將物品卸入前方的空格、儲存設施或儲存區。可在設定中讓物品輸出到整個儲存區。輸送帶不會遵守儲存篩選條件，若需要篩選，請使用提取器。\n\n啟用滯留設定可在末端保留物品，讓組裝機取用。</PRF_Conveyor_Simple_I_HelpText>
+  <PRF_Conveyor_Wall_I_HelpText>牆內輸送帶可維持房間之間的隔熱。它可與一般輸送帶及各類提取器連接，也可直接向儲存設施卸貨。</PRF_Conveyor_Wall_I_HelpText>
+  <PRF_Conveyor_Splitter_I_HelpText>將分流器的輸入接上輸送帶，逐一啟用輸出方向並設定各方向的篩選條件。例如讓北側只接收岩塊，東側接收其餘物品。允許所有類型時會拆分堆疊，未選取任何類型時會保留物品。</PRF_Conveyor_Splitter_I_HelpText>
+  <PRF_SimplePuller_I_HelpText>提取器可從輸送帶、儲物箱、數位儲存單元、儲存區、貨架和智慧料斗取物。預設關閉，設定篩選後再啟動。目標位置被擋住或不接受物品時，預設不會輸出。\n\n白格是輸入，黃格是輸出。</PRF_SimplePuller_I_HelpText>
+  <PRF_GrowzonePuller_I_HelpText>從相鄰種植區地面提取物品。可在殖民者搬運前送出剛收穫的作物。</PRF_GrowzonePuller_I_HelpText>
+  <PRF_SimplePuller_II_HelpText>速度更快並有額外設定的二型提取器。</PRF_SimplePuller_II_HelpText>
+  <PRF_SimplePuller_II_Wall_HelpText>可嵌入牆壁的二型提取器。</PRF_SimplePuller_II_Wall_HelpText>
+  <PRF_SimplePuller_II_Side_HelpText>使輸出轉向 90 度。白格是輸入，黃格是輸出。安裝後可切換方向。</PRF_SimplePuller_II_Side_HelpText>
+  <PRF_DroneCultivator_I_HelpText>第一代農業無人機可照料植物，但不會把收成搬離種植區。</PRF_DroneCultivator_I_HelpText>
+  <PRF_DroneCultivator_II_HelpText>第二代無人機栽培機照料作物、砍伐和搬運的速度更快。</PRF_DroneCultivator_II_HelpText>
+  <PRF_DroneCultivator_III_HelpText>第三代栽培機可容納更多無人機，農業技能更高。無人機可種植、砍伐、收割，並將收成搬到範圍內的儲存區。</PRF_DroneCultivator_III_HelpText>
+  <PRF_OldTypeCultivator_I_HelpText>奈米栽培機不需要無人機，作業速度加倍。能播種、修剪、收割和維護水耕盆，並將收成送到範圍內的儲存區。</PRF_OldTypeCultivator_I_HelpText>
+  <PRF_OldTypeCultivator_Sun_HelpText>奈米栽培機帶有太陽燈，不需要無人機，作業速度加倍。可播種、修剪、收割、維護水耕盆，並將收成送到範圍內的儲存區。</PRF_OldTypeCultivator_Sun_HelpText>
+  <PRF_OldTypeCultivator_Xl_HelpText>改良的第一代奈米栽培機，作業速度是前一代的五倍。</PRF_OldTypeCultivator_Xl_HelpText>
+  <PRF_AutoCrafterSimple_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n第一代設備的大部分工作技能為 5，烹飪為 4。沒有藝術技能，作品品質較低。</PRF_AutoCrafterSimple_HelpText>
+  <PRF_AutoCrafter_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n第二代設備的大部分工作技能為 12，烹飪為 8。沒有藝術技能，作品品質較低。</PRF_AutoCrafter_HelpText>
+  <PRF_TheArtMachine_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n藝術專用機的大部分工作技能為 3，手工為 7，藝術為 8。</PRF_TheArtMachine_HelpText>
+  <PRF_TheArtMaster_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n高階藝術專用機的大部分工作技能為 3，手工為 8，藝術為 18。</PRF_TheArtMaster_HelpText>
+  <PRF_OverclockedAutoAssembler_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台超頻組裝機的大部分工作技能只有 1，但速度很快。</PRF_OverclockedAutoAssembler_HelpText>
+  <PRF_OverclockedAutoAssemblerII_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台高階超頻設備的大部分工作技能只有 1，但製造速度極快。</PRF_OverclockedAutoAssemblerII_HelpText>
+  <PRF_SALAutoCooker_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台烹飪專用機的大部分工作技能為 5，烹飪技能為 12，可有效地製作大量優質飯菜。</PRF_SALAutoCooker_HelpText>
+  <PRF_SALAutoMinerI_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n這台採礦專用機不擅長一般工作，但可用 12 級的採礦技能執行工作。</PRF_SALAutoMinerI_HelpText>
+  <PRF_GodlyCrafter_HelpText>S.A.L 自動設備可代替殖民者操作工作台。將設備放在操作位置、朝向工作台，然後接通電力。把原料放在設備旁，就能依機型的技能等級加工；部分獨立生產設備無法相容的配方也可使用。\n\n旗艦設備可用 20 級技能完成非藝術工作，藝術技能則是 18。憑它的速度，多製作幾十件藝術品也不費工夫。</PRF_GodlyCrafter_HelpText>
+  <PRF_SelfCookerII_HelpText>在工作清單分頁依序新增工作，設定黃色輸出格，備齊原料並接通電力。若使用智慧料斗，請允許機器取用被禁用的物品。\n\n自動廚具可執行技能需求不高於 12 級的電爐配方。</PRF_SelfCookerII_HelpText>
+  <PRF_SelfCookerIII_HelpText>在工作清單分頁依序新增工作，設定黃色輸出格，備齊原料並接通電力。若使用智慧料斗，請允許機器取用被禁用的物品。\n\n這台設備可執行電爐的所有配方，烹飪技能為 20。製作的飯菜不會造成食物中毒。</PRF_SelfCookerIII_HelpText>
+  <PRF_FermentingBarrel_HelpText>在工作清單分頁依序新增工作，設定黃色輸出格，備齊原料並接通電力。若使用智慧料斗，請允許機器取用被禁用的物品。\n\n發酵完成後，成品會出現在指定的黃色輸出格。</PRF_FermentingBarrel_HelpText>
+  <PRF_4k_Battery_HelpText>容量為 4,000 瓦日，充電效率為 50%。</PRF_4k_Battery_HelpText>
+  <PRF_16k_Battery_HelpText>容量為 16,000 瓦日，充電效率為 50%。</PRF_16k_Battery_HelpText>
+  <PRF_64k_Battery_HelpText>容量為 64,000 瓦日，充電效率為 90%。</PRF_64k_Battery_HelpText>
+  <PRF_256k_Battery_HelpText>容量為 256,000 瓦日，充電效率為 100%。</PRF_256k_Battery_HelpText>
 </LanguageData>

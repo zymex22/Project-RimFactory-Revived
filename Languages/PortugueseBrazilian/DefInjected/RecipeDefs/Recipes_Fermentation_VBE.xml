@@ -27,4 +27,7 @@
   <Brew_VBE_Ambrandy.label>produzir Ambrandy ×10</Brew_VBE_Ambrandy.label>
   <Brew_VBE_Ambrandy.description>Produza 10 unidades de Ambrandy.</Brew_VBE_Ambrandy.description>
   <Brew_VBE_Ambrandy.jobString>Produzindo Ambrandy.</Brew_VBE_Ambrandy.jobString>
+  <Brew_VBE_AmbrandyNormal.label>produzir Ambrandy ×10</Brew_VBE_AmbrandyNormal.label>
+  <Brew_VBE_AmbrandyNormal.description>Produza 10 unidades de Ambrandy.</Brew_VBE_AmbrandyNormal.description>
+  <Brew_VBE_AmbrandyNormal.jobString>Produzindo Ambrandy.</Brew_VBE_AmbrandyNormal.jobString>
 </LanguageData>

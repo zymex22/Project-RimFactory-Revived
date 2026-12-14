@@ -116,4 +116,11 @@
   <PRF_Toggle_ForbidOnPlacement>Переключить запрет при выгрузке</PRF_Toggle_ForbidOnPlacement>
   <PRF_Toggle_ForbidOnPlacementDesc>Включить или отключить запрет на использование предметов после выгрузки.</PRF_Toggle_ForbidOnPlacementDesc>
   <PRF_Warm_White>тёплый белый</PRF_Warm_White>
+  <PRF_None>нет</PRF_None>
+  <PRF_Blue>синий</PRF_Blue>
+  <PRF_Cool_White>холодный белый</PRF_Cool_White>
+  <PRF_Cyan>голубой</PRF_Cyan>
+  <PRF_Green>зелёный</PRF_Green>
+  <PRF_Red>красный</PRF_Red>
+  <PRF_Yellow>жёлтый</PRF_Yellow>
 </LanguageData>

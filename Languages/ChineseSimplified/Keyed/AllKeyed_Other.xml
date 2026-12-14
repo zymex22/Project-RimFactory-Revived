@@ -127,4 +127,5 @@
   <PRF_SettingsTab_RangeType_RectRange>居中方形</PRF_SettingsTab_RangeType_RectRange>
   <PRF_Toggle_ForbidOnPlacement>切换放置时禁用</PRF_Toggle_ForbidOnPlacement>
   <PRF_Toggle_ForbidOnPlacementDesc>切换是否在放置产物后将其设为禁用。</PRF_Toggle_ForbidOnPlacementDesc>
+  <PRF_None>无</PRF_None>
 </LanguageData>

@@ -115,4 +115,11 @@
   <PRF_Toggle_ForbidOnPlacement>切換放置時禁用</PRF_Toggle_ForbidOnPlacement>
   <PRF_Toggle_ForbidOnPlacementDesc>切換是否在放置產物後將其設為禁用。</PRF_Toggle_ForbidOnPlacementDesc>
   <PRF_Warm_White>暖白色</PRF_Warm_White>
+  <PRF_None>無</PRF_None>
+  <PRF_Blue>藍色</PRF_Blue>
+  <PRF_Cool_White>冷白色</PRF_Cool_White>
+  <PRF_Cyan>青色</PRF_Cyan>
+  <PRF_Green>綠色</PRF_Green>
+  <PRF_Red>紅色</PRF_Red>
+  <PRF_Yellow>黃色</PRF_Yellow>
 </LanguageData>

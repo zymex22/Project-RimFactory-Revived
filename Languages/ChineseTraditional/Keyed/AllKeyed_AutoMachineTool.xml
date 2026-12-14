@@ -65,4 +65,5 @@
   <PRF.Puller.takeSingleItemsHmm>每次提取一個物品</PRF.Puller.takeSingleItemsHmm>
   <PRF_DropFromConveyorDesc>將輸送帶上的物品卸到輸送帶以外的地面上。這個功能也適用於地下輸送帶，方便取出卡住的物品。</PRF_DropFromConveyorDesc>
   <PRF.AutoMachineTool.ProductLimitation.Description>產物數量達到上限時停止加工。可以選擇統計區域。請確認產物能放入該區域。</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.Priority>優先順序</PRF.AutoMachineTool.Priority>
 </LanguageData>

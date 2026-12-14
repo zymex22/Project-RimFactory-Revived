@@ -60,7 +60,7 @@
   <PRF_Settings_C_Patches_Reachability_CanReach>Ativar patch de acesso das portas avançadas de E/S</PRF_Settings_C_Patches_Reachability_CanReach>
   <PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>Ao ativar este patch, os peões podem acessar o conteúdo da unidade de armazenamento digital por portas avançadas de E/S, mesmo com o caminho para a unidade bloqueado.\n\nO patch vem desativado e pode causar quedas momentâneas de desempenho.\n\n(ProjectRimFactory.Common.HarmonyPatches.Patch_Reachability_CanReach:Postfix)</PRF_Settings_C_Patches_Reachability_CanReach_ToolTip>
   <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>Usar busca aproximada na lista de itens armazenados</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch>
-  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Ativa a busca aproximada na lista de itens armazenados. Quando desativada, a busca exige correspondências exatas.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
+  <PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>Usa busca aproximada na lista de itens armazenados. Quando desativada, busca itens cujo nome contém o texto digitado.</PRF_Settings_GeneralOptions_DSU_UseFuzzySearch_ToolTip>
   <PRF_Settings_GeneralOptions_Header>Opções gerais</PRF_Settings_GeneralOptions_Header>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable>Instalar cabos automaticamente com esteiras</PRF_Settings_GeneralOptions_PlaceConveyorCable>
   <PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>Instala um cabo automaticamente ao construir uma esteira.</PRF_Settings_GeneralOptions_PlaceConveyorCable_ToolTip>

@@ -65,4 +65,5 @@
   <PRF.Puller.takeSingleItemsHmm>Забирать по одному предмету</PRF.Puller.takeSingleItemsHmm>
   <PRF_DropFromConveyorDesc>Выгружает предмет с конвейера на землю за пределами конвейера. Работает и на подземных лентах, чтобы можно было достать застрявший предмет.</PRF_DropFromConveyorDesc>
   <PRF.AutoMachineTool.ProductLimitation.Description>Обработка останавливается при достижении лимита. Можно выбрать зону подсчёта. Убедитесь, что в неё можно выгружать продукцию.</PRF.AutoMachineTool.ProductLimitation.Description>
+  <PRF.AutoMachineTool.Priority>приоритет</PRF.AutoMachineTool.Priority>
 </LanguageData>
