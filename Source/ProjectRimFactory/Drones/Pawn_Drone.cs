@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.SAL3.Tools;
 using RimWorld;
 using Verse;
@@ -9,6 +9,8 @@ namespace ProjectRimFactory.Drones
     public class Pawn_Drone : Pawn
     {
         public Building_DroneStation BaseStation;
+        internal DroneGrowerSearch GrowerSearch { get; set; }
+        internal bool WorkSettingsInitialized { get; set; }
         
         private ModExtension_Skills skillSettings;
 
@@ -70,6 +72,8 @@ namespace ProjectRimFactory.Drones
 
         public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
         {
+            GrowerSearch?.Cancel();
+            GrowerSearch = null;
             base.DeSpawn(mode);
             BaseStation?.Notify_DroneMayBeLost(this);
         }

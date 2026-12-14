@@ -1,8 +1,9 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Reflection.Emit;
 using HarmonyLib;
 using ProjectRimFactory.Drones;
 using RimWorld;
+using Verse;
 
 namespace ProjectRimFactory.Common.HarmonyPatches;
 
@@ -10,6 +11,14 @@ namespace ProjectRimFactory.Common.HarmonyPatches;
 [HarmonyPatch (typeof(JobGiver_Work), "PawnCanUseWorkGiver")]
 public class Patch_JobGiver_Work_PawnCanUseWorkGiver
 {
+    // Keep a lower-priority giver from claiming the drone while the current grower still has cells to search.
+    private static bool Prefix(Pawn pawn, ref bool __result)
+    {
+        if (DroneGrowerAttempt.For(pawn)?.PausedAt == null) return true;
+        __result = false;
+        return false;
+    }
+
     static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
     {
         bool foundMissingRequiredCapacity = false;

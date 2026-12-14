@@ -263,6 +263,26 @@ namespace ProjectRimFactory.Drones
         private CompPowerTrader compPowerTrader;
 
         private int additionJobSearchTickDelay;
+        private bool launchPending;
+
+        internal bool CanSearchForJobs => Spawned && !lockdown && compPowerTrader?.PowerOn != false;
+        internal virtual SearchProgress BeforeDroneLaunch() => SearchProgress.Found;
+
+        internal virtual Job FindDroneJob(Pawn pawn, bool launching, out SearchProgress progress)
+        {
+            var job = TryGiveJob(pawn);
+            progress = job == null ? SearchProgress.Exhausted : SearchProgress.Found;
+            return job;
+        }
+
+        private void FinishEmptySearch()
+        {
+            launchPending = false;
+            if (additionJobSearchTickDelay < 300)
+            {
+                additionJobSearchTickDelay = (additionJobSearchTickDelay + 1) * 2;
+            }
+        }
 
 
         protected override void Tick()
@@ -285,33 +305,33 @@ namespace ProjectRimFactory.Drones
             
             if (this.IsHashIntervalTick(60)) RefreshCoverage();
 
-            //Check if we should search for a Job
-            if (!this.IsHashIntervalTick(60 + additionJobSearchTickDelay) || DronesLeft <= 0 || lockdown || compPowerTrader?.PowerOn == false) return;
-            
+            if (!CanSearchForJobs || DronesLeft <= 0
+                || !this.IsHashIntervalTick(launchPending ? 8 : 60 + additionJobSearchTickDelay)) return;
+
+            var readiness = BeforeDroneLaunch();
+            launchPending = readiness == SearchProgress.Pending;
+            if (launchPending) return;
+            if (readiness == SearchProgress.Exhausted)
+            {
+                FinishEmptySearch();
+                return;
+            }
+
             var drone = MakeDrone();
             GenSpawn.Spawn(drone, Position, Map);
-
-            var job = TryGiveJob(drone);
-
+            var job = FindDroneJob(drone, true, out var progress);
             if (job != null)
             {
-                additionJobSearchTickDelay = 0; //Reset to 0 - found a job -> may find more
-                job.playerForced = true; // Allow higher Danger for the Job
-                //MakeDrone takes about 1ms
-                    
+                additionJobSearchTickDelay = 0;
+                job.playerForced = true;
                 drone.jobs.StartJob(job);
+                return;
             }
-            else
-            {
-                drone.Destroy();
-                Notify_DroneGained();
-                //Add delay (limit to 300) effective limit is 510
-                if (additionJobSearchTickDelay < 300)
-                {
-                    //Exponential delay
-                    additionJobSearchTickDelay = (additionJobSearchTickDelay + 1) * 2;
-                }
-            }
+
+            drone.Destroy();
+            Notify_DroneGained();
+            launchPending = progress == SearchProgress.Pending;
+            if (!launchPending) FinishEmptySearch();
         }
 
         public void Notify_DroneMayBeLost(Pawn_Drone drone)
