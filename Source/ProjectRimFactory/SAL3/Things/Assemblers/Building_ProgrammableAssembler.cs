@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.AutoMachineTool;
+using ProjectRimFactory.AutoMachineTool;
 using ProjectRimFactory.Common;
 using ProjectRimFactory.Common.HarmonyPatches;
 using ProjectRimFactory.SAL3.Exposables;
@@ -285,10 +285,15 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
 
         protected bool Active => compPowerTrader?.PowerOn != false && compRefuelable?.HasFuel != false && compFlick?.SwitchIsOn != false;
 
-        private IEnumerable<Thing> AllAccessibleThings => from t in AllThingsInArea
-                                                            where (AllowForbidden || !t.IsForbidden(Faction))
-                                                            where (!Map.reservationManager.AllReservedThings().Contains(t))
-                                                            select t;
+        private IEnumerable<Thing> AllAccessibleThings
+        {
+            get
+            {
+                var reserved = Map.reservationManager.AllReservedThings().ToHashSet();
+                return AllThingsInArea.Distinct().Where(t => !reserved.Contains(t) &&
+                    (AllowForbidden || !t.IsForbidden(Faction)));
+            }
+        }
 
         private IEnumerable<Thing> AllThingsInArea
         {
@@ -413,7 +418,7 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
         // TryGetNextBill returns a new BillReport to start if one is available
         protected BillReport TryGetNextBill()
         {
-            var allThings = AllAccessibleThings;
+            List<Thing> allThings = null;
             var allBills = AllBillsShouldDoNow;
             
             foreach (var bill in allBills)
@@ -422,13 +427,21 @@ namespace ProjectRimFactory.SAL3.Things.Assemblers
                 {
                     return new BillReport(bill, []);
                 }
+                allThings ??= AllAccessibleThings.ToList();
                 var allAccessibleAllowedThings = allThings.Where(x => bill.IsFixedOrAllowedIngredient(x)).ToList();
 
                 if (allAccessibleAllowedThings.Count <= 0 && bill.ingredientFilter.AllowedThingDefs.Any()) continue;
-                if (TryFindBestBillIngredientsInSet(allAccessibleAllowedThings, bill, out var chosen))
+                if (!TryFindBestBillIngredientsInSet(allAccessibleAllowedThings, bill, out var chosen)) continue;
+                if (!billStack.Bills.Contains(bill) || !bill.ShouldDoNow()) continue;
+                if (!IngredientAmounts.CanTake(chosen, entry => entry.Thing, entry => entry.Count, thing =>
+                    !thing.Destroyed && thing.MapHeld == Map && (thing.Spawned || thing.ParentHolder is Building)
+                    && (AllowForbidden || !thing.IsForbidden(Faction)) && bill.IsFixedOrAllowedIngredient(thing)
+                    && !Map.reservationManager.IsReserved(thing) ? thing.stackCount : 0))
                 {
-                    return new BillReport(bill, (from ta in chosen select ta.Thing.SplitOff(ta.Count)).ToList());
+                    continue;
                 }
+                return new BillReport(bill, chosen.Where(entry => entry.Count > 0)
+                    .Select(entry => entry.Thing.SplitOff(entry.Count)).ToList());
             }
             return null;
         }

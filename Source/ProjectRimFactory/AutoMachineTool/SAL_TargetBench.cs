@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using ProjectRimFactory.SAL3;
 using ProjectRimFactory.SAL3.Tools;
 using RimWorld;
@@ -288,7 +288,7 @@ namespace ProjectRimFactory.AutoMachineTool
         /// <param name="bill"></param>
         /// <param name="consumable"></param>
         /// <returns></returns>
-        private List<ThingAmount> Ingredients(Bill bill, List<Thing> consumable)
+        private List<ThingAmount> Ingredients(Bill bill, List<Thing> consumable, HashSet<Thing> reserved)
         {
             var initial = consumable
                 //                .Where(c => bill.IsFixedOrAllowedIngredient(c))
@@ -316,7 +316,7 @@ namespace ProjectRimFactory.AutoMachineTool
                     foreach (var amount in things.consumable)
                     {
                         var thing = amount.thing;
-                        if (i.filter.Allows(thing) && (bill.ingredientFilter.Allows(thing) || i.IsFixedIngredient) && !map.reservationManager.AllReservedThings().Contains(thing))
+                        if (i.filter.Allows(thing) && (bill.ingredientFilter.Allows(thing) || i.IsFixedIngredient) && !reserved.Contains(thing))
                         {
                             remain -= bill.recipe.IngredientValueGetter.ValuePerUnitOf(thing.def) * amount.count;
                             var consumption = amount.count;
@@ -369,9 +369,11 @@ namespace ProjectRimFactory.AutoMachineTool
             return [];
         }
 
-        private Bill GetNextBill(List<Thing> consumable, out List<ThingAmount> billIngredients)
+        private Bill GetNextBill(out List<ThingAmount> billIngredients)
         {
             billIngredients = [];
+            List<Thing> consumable = null;
+            HashSet<Thing> reserved = null;
             //Return null as Workbench is not ready
             if (!my_workTable.CurrentlyUsableForBills()) return null;
             foreach (var nextBill in my_workTable.billStack)
@@ -386,8 +388,9 @@ namespace ProjectRimFactory.AutoMachineTool
                     billIngredients = null;
                     return nextBill;
                 }
-                if (consumable == null) continue;
-                billIngredients = Ingredients(nextBill, consumable);
+                consumable ??= Consumable();
+                reserved ??= map.reservationManager.AllReservedThings().ToHashSet();
+                billIngredients = Ingredients(nextBill, consumable, reserved);
                 if (billIngredients.Count > 0) return nextBill;
 
             }
@@ -415,10 +418,13 @@ namespace ProjectRimFactory.AutoMachineTool
         public override bool TryStartWork(out float workAmount)
         {
             workAmount = 0;
-            var consumable = Consumable();
 
-            var nextBill = GetNextBill(consumable, out var things);
-            if (nextBill == null) return false;
+
+            var nextBill = GetNextBill(out var things);
+            if (nextBill == null || !my_workTable.billStack.Bills.Contains(nextBill) || !nextBill.ShouldDoNow()) return false;
+            if (things != null && !IngredientAmounts.CanTake(things, entry => entry.thing, entry => entry.count, thing =>
+                !thing.Destroyed && thing.MapHeld == map && (thing.Spawned || thing.ParentHolder is Building)
+                && !map.reservationManager.IsReserved(thing) ? thing.stackCount : 0)) return false;
             bill = nextBill;
 
             ingredients = things?.Where(t => t.count > 0).Select(t => t.thing.SplitOff(t.count))?.ToList() ?? [];
