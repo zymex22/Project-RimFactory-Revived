@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-    <BuildingsAutomation.label>automation(제보바람)</BuildingsAutomation.label>
+    <BuildingsAutomation.label>자동화</BuildingsAutomation.label>
     <CorpsesDrone.label>드론 잔해</CorpsesDrone.label>
 </Defs>

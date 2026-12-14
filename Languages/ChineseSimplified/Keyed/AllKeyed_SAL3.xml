@@ -3,7 +3,7 @@
   <SALMessage_NoDataDiskFound>请先把数据磁带放在附近。</SALMessage_NoDataDiskFound>
   <SearchingForIngredients>寻找配方中...</SearchingForIngredients>
   <SAL3_BillReport>当前清单： {0} ({1} 剩余工作量)</SAL3_BillReport>
-  <SAL3_Products>等待放置的产品： {0}</SAL3_Products>
+  <SAL3_Products>等待放置的产物：{0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>没有找到配方</SALMessage_NoRecipes>
   <SALDataStartEncoding>导出配方...</SALDataStartEncoding>
   <SALDataStartEncoding_Desc>从附近的工作台中导出新的配方。</SALDataStartEncoding_Desc>

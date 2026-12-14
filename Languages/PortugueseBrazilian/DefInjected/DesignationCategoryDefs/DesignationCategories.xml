@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
-    <Industrial.description>Esteiras e máquinas industriais</Industrial.description>
-  <Automation.label>Automação</Automation.label>
+  <Industrial.label>Industrial</Industrial.label>
+  <Industrial.description>Estruturas e máquinas de transporte industrial.</Industrial.description>
 </LanguageData>

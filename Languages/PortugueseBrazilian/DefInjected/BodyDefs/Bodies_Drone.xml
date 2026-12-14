@@ -9,11 +9,11 @@
   <PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>sensor auditivo direito</PRFDrone.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
   <!--Left Sholder-->
   <PRFDrone.corePart.parts.left_arm_joint.customLabel>ombro esquerdo</PRFDrone.corePart.parts.left_arm_joint.customLabel>
-  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>mão esquerda</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>braço esquerdo</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.customLabel>
   <PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>garra esquerda</PRFDrone.corePart.parts.left_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
   <!--Right Sholder-->
   <PRFDrone.corePart.parts.right_arm_joint.customLabel>ombro direito</PRFDrone.corePart.parts.right_arm_joint.customLabel>
-  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>mão direita</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
+  <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>braço direito</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.customLabel>
   <PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>garra direita</PRFDrone.corePart.parts.right_arm_joint.parts.MechanicalArm.parts.MechanicalHand.customLabel>
   <!--Propellers-->
   <PRFDrone.corePart.parts.left_propeller.customLabel>hélice esquerda</PRFDrone.corePart.parts.left_propeller.customLabel>

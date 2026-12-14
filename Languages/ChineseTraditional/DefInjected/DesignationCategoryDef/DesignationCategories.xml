@@ -1,7 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Automation.label>自動化</Automation.label>
+  <Industrial.label>工業</Industrial.label>
+  <Industrial.description>工業傳送帶及其相關建築與機器。</Industrial.description>
 
 
 </LanguageData>

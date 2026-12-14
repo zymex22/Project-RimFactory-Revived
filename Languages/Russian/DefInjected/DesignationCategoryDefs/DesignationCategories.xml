@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-  <Automation.label>Автоматика</Automation.label>
+  <Industrial.label>Промышленность</Industrial.label>
+  <Industrial.description>Промышленные конвейеры, сооружения и машины.</Industrial.description>
 
 </LanguageData>

@@ -28,8 +28,8 @@ Mesmo que o destino de saída esteja na zona de armazenamento, o produto acabado
   <PRF.AutoMachineTool.SupplyPower.TabName>Energia</PRF.AutoMachineTool.SupplyPower.TabName>
   <PRF.AutoMachineTool.SupplyPower.Description>Defina o uso de energia. Mais potência = velocidade de trabalho mais rápida</PRF.AutoMachineTool.SupplyPower.Description>
   <PRF.AutoMachineTool.SupplyPower.DescriptionForRange>Defina o uso de energia. Mais potência = Maior alcance</PRF.AutoMachineTool.SupplyPower.DescriptionForRange>
-  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Aumentar a potência (velocidade)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
-  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Aumentar a potência (alcance)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>Potência adicional para aumentar a velocidade ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForSpeed>
+  <PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>Potência adicional para ampliar o alcance ({0} W)</PRF.AutoMachineTool.SupplyPower.ValueLabelForRange>
   <PRF.AutoMachineTool.SupplyPower.SunLampText>Lâmpada solar (potência: 2000)</PRF.AutoMachineTool.SupplyPower.SunLampText>
   
   <!-- LimitationTab -->

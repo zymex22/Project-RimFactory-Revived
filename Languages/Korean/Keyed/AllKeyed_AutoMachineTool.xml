@@ -106,9 +106,6 @@ Even if the output destination is in the stockpiling zone, the finished product 
   <PRF.Conveyor.IsEndOfLineSetting>벨트의 마지막 지점인가요?</PRF.Conveyor.IsEndOfLineSetting>
   <PRF.Conveyor.IsEndOfLineSetting.Desc>체크할 경우 해당 벨트에서 모든 물건이 멈추게 됩니다.\n\n해제할 경우 다음 지점에 위치한 컨베이어로 물건을 옮기거나 바닥에 내려놓게 됩니다.</PRF.Conveyor.IsEndOfLineSetting.Desc>
   <PRF.Conveyor.IsAtEndOfLine>마지막 지점</PRF.Conveyor.IsAtEndOfLine>  <!-- 1 line for Inspect Window -->
-  <PRF.Conveyor.IsEndOfLineSetting>Holding Belt</PRF.Conveyor.IsEndOfLineSetting>
-  <PRF.Conveyor.IsEndOfLineSetting.Desc>Is this belt the end of its line or unloading into a assembler?  If checked, it will hold onto items until something takes them.  If unchecked, it will send items on to the next conveyor or dump them on the ground (if there is room).</PRF.Conveyor.IsEndOfLineSetting.Desc>
-  <PRF.Conveyor.IsAtEndOfLine>End of Conveyor Line</PRF.Conveyor.IsAtEndOfLine>  <!-- 1 line for Inspect Window -->
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>매우 높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.VeryHigh>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.High>높음</PRF.AutoMachineTool.Conveyor.DirectionPriority.High>
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>보통</PRF.AutoMachineTool.Conveyor.DirectionPriority.Normal>

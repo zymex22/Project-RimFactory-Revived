@@ -64,7 +64,7 @@
   <AtomicReconstructionTab_Progress>Progress:</AtomicReconstructionTab_Progress>
   <AtomicReconstructionTab_Speed>Speed multiplier: {0} (EMC consumption modifier: {1}x)</AtomicReconstructionTab_Speed>
 
-  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\Congratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all these EMC?</PRF_ArchoCipher_BankOverflow>
+  <PRF_ArchoCipher_BankOverflow>The AI chip from your EMC duplicator has sent you a message:\n\nCongratulations! You have achieved the maximum balance of EMC in your duplicator. The real question is: What are you going to do with all these EMC?</PRF_ArchoCipher_BankOverflow>
 
   <PRF_SettingsTab_RangeType_Label>Change zone type</PRF_SettingsTab_RangeType_Label>
   <PRF_SettingsTab_RangeType_CircleRange>Circle type</PRF_SettingsTab_RangeType_CircleRange>
@@ -104,7 +104,7 @@
   <PRFNoBoundStorageUnit>No bound storage unit.</PRFNoBoundStorageUnit>
   <PRFBoundStorageUnitNotAvailableForIO>Bound storage unit is not available for item transfer.</PRFBoundStorageUnitNotAvailableForIO>
   <SuccessfullyDepositedPaperclips>Successfully deposited {0} EMC.</SuccessfullyDepositedPaperclips>
-  <SuccessfullyWithdrawnPaperclips>Succesfully withdrawn {0} EMC.</SuccessfullyWithdrawnPaperclips>
+  <SuccessfullyWithdrawnPaperclips>Successfully withdrew {0} EMC.</SuccessfullyWithdrawnPaperclips>
 
   <PRFDroneStation_NumberOfDrones>Stored drones: {0}</PRFDroneStation_NumberOfDrones>
   <PRFDroneName>Drone</PRFDroneName>

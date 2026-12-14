@@ -3,7 +3,7 @@
   <SALMessage_NoDataDiskFound>Coloque primeiro um disco de dados próximo.</SALMessage_NoDataDiskFound>
   <SearchingForIngredients>Procurando ingredientes ...</SearchingForIngredients>
   <SAL3_BillReport>Tarefa atual: {0} ({1} trabalho restante)</SAL3_BillReport>
-  <SAL3_Products>Produtos esperando para serem colocados: {0}</SAL3_Products>
+  <SAL3_Products>Produtos aguardando colocação: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Nenhuma receita encontrada.</SALMessage_NoRecipes>
   <SALDataStartEncoding>Importar receita ...</SALDataStartEncoding>
   <SALDataStartEncoding_Desc>Importe uma nova receita de mesas de trabalho próximas.</SALDataStartEncoding_Desc>

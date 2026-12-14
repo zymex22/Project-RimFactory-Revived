@@ -3,7 +3,7 @@
   <SALMessage_NoDataDiskFound>Сначала поместите диск с данными рядом.</SALMessage_NoDataDiskFound>
   <SearchingForIngredients>Поиск ингридиентов...</SearchingForIngredients>
   <SAL3_BillReport>Текущий счет: {0} (Работы осталось: {1})</SAL3_BillReport>
-  <SAL3_Products>Продукты, ожидающие размещения: {0}</SAL3_Products>
+  <SAL3_Products>Продукция, ожидающая размещения: {0}/{1}</SAL3_Products>
   <SALMessage_NoRecipes>Рецепты не найдены.</SALMessage_NoRecipes>
   <SALDataStartEncoding>Добавить рецепт...</SALDataStartEncoding>
   <SALDataStartEncoding_Desc>Добавление нового рецепта из близлежащих рабочих столов.</SALDataStartEncoding_Desc>
