@@ -1,0 +1,29 @@
+name: PR checks
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Build the mod
+        run: dotnet build Source/ProjectRimFactory/ProjectRimFactory.csproj --configuration Release --output "$RUNNER_TEMP/rimfactory-build"
+
+      - name: Run tests
+        run: dotnet test Source/ProjectRimFactory.Tests/ProjectRimFactory.Tests.csproj --configuration Release
+
+      - name: Check that tracked files are unchanged
+        run: git diff --exit-code HEAD
