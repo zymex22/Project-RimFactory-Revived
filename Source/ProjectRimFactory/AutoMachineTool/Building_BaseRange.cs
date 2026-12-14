@@ -1,4 +1,4 @@
-﻿using ProjectRimFactory.Common;
+using ProjectRimFactory.Common;
 using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
@@ -45,65 +45,40 @@ namespace ProjectRimFactory.AutoMachineTool
         [Unsaved]
         private bool nextTargetCells = false;
 
-        [Unsaved]
-        private HashSet<IntVec3> allTargetCellsCache;
+        private readonly record struct RangeKey(IntVec3 Position, Rot4 Rotation, ThingDef Def,
+            float Distance, IRangeCells Shape, int GroupSize);
 
-        [Unsaved]
+        private readonly GeometryCache<RangeKey, IntVec3> targetCells = new();
         private List<List<IntVec3>> splittedTargetCells;
-
-        [Unsaved]
-        private int splittedTargetCellsIndex = 0;
+        private int splittedTargetCellsIndex;
 
         public IEnumerable<IntVec3> GetAllTargetCells()
         {
             CacheTargetCells();
-            return PowerWorkSetting.GetRangeCells()?.ToHashSet() ?? [];
+            return targetCells.Cells;
         }
 
         private void CacheTargetCells()
         {
-            if (allTargetCellsCache != null) return;
-            allTargetCellsCache = PowerWorkSetting.GetRangeCells()?.ToHashSet() ?? [];
-            if (targetEnumrationCount > 0)
-            {
-                splittedTargetCells = allTargetCellsCache.ToList().Grouped(targetEnumrationCount);
-            }
-        }
+            var setting = PowerWorkSetting;
+            var shape = setting.RangeSetting ? setting.RangeShape : null;
+            var key = new RangeKey(Position, setting.RangeTypeRot, def, setting.GetRange(), shape, targetEnumrationCount);
+            bool builtInShape = shape == null || shape.GetType() == typeof(RectRange)
+                || shape.GetType() == typeof(CircleRange) || shape.GetType() == typeof(FacingRectRange);
+            bool keyChanged = !targetCells.Matches(key);
+            if (setting.GetType() == typeof(CompPowerWorkSetting) && builtInShape && !keyChanged) return;
 
-        private List<IntVec3> GetCurrentSplittedTargetCells()
-        {
-            CacheTargetCells();
-            if (splittedTargetCellsIndex >= splittedTargetCells.Count)
-            {
-                splittedTargetCellsIndex = 0;
-            }
-            return splittedTargetCells[splittedTargetCellsIndex];
+            bool cellsChanged = targetCells.Set(key, setting.GetRangeCells()?.Distinct() ?? []);
+            if (!cellsChanged && !keyChanged) return;
+            splittedTargetCells = targetEnumrationCount > 0 && targetCells.Cells.Count > targetEnumrationCount
+                ? targetCells.Cells.Grouped(targetEnumrationCount) : null;
+            splittedTargetCellsIndex = 0;
         }
 
         private void NextSplittedTargetCells()
         {
-            splittedTargetCellsIndex++;
-            if (splittedTargetCellsIndex >= splittedTargetCells.Count)
-            {
-                splittedTargetCellsIndex = 0;
-            }
-        }
-
-        private void ClearAllTargetCellCache()
-        {
-            if (IsActive())
-            {
-                allTargetCellsCache = null;
-            }
-            if (Spawned)
-            {
-            }
-        }
-
-        protected override void ClearActions()
-        {
-            base.ClearActions();
-            MapManager.RemoveAfterAction(ClearAllTargetCellCache);
+            if (splittedTargetCells == null) return;
+            splittedTargetCellsIndex = (splittedTargetCellsIndex + 1) % splittedTargetCells.Count;
         }
 
         public override void ExposeData()
@@ -141,7 +116,7 @@ namespace ProjectRimFactory.AutoMachineTool
                 };
                 g.props = newProp;
             });
-            allTargetCellsCache = null;
+            targetCells.Clear();
             ChangeGlow();
         }
 
@@ -153,10 +128,10 @@ namespace ProjectRimFactory.AutoMachineTool
 
         protected virtual IEnumerable<IntVec3> GetTargetCells()
         {
-            if (!SplitTargetCells) return GetAllTargetCells();
+            CacheTargetCells();
+            if (splittedTargetCells == null) return targetCells.Cells;
             nextTargetCells = true;
-            return GetCurrentSplittedTargetCells();
-
+            return splittedTargetCells[splittedTargetCellsIndex];
         }
 
 #if DEBUG
@@ -166,7 +141,8 @@ namespace ProjectRimFactory.AutoMachineTool
 
             if (Find.Selector.FirstSelectedObject == this && this.SplitTargetCells)
             {
-                GenDraw.DrawFieldEdges(this.GetCurrentSplittedTargetCells(), Color.red);
+                CacheTargetCells();
+                GenDraw.DrawFieldEdges(splittedTargetCells?[splittedTargetCellsIndex] ?? targetCells.Cells, Color.red);
             }
         }
 #endif
@@ -174,13 +150,12 @@ namespace ProjectRimFactory.AutoMachineTool
         protected override void Ready()
         {
             base.Ready();
-            if (State == WorkingState.Ready && SplitTargetCells && nextTargetCells)
+            if (State == WorkingState.Ready && nextTargetCells)
             {
                 NextSplittedTargetCells();
                 nextTargetCells = false;
             }
         }
 
-        private bool SplitTargetCells => targetEnumrationCount > 0 && GetAllTargetCells().Count() > targetEnumrationCount;
     }
 }
