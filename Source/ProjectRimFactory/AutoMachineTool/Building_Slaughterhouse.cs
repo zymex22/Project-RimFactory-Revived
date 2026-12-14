@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -57,32 +57,29 @@ namespace ProjectRimFactory.AutoMachineTool
             base.Reset();
         }
         
-        // TODO take another look at this. this seems to get all pawns for Slaughter from the entire map
         private HashSet<Pawn> ShouldSlaughterPawns()
         {
-            var mapPawns = Map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer);
-            return slaughterSettings.Values.Where(s => s.doSlaughter).SelectMany(s =>
+            var groups = new Dictionary<(ThingDef Def, Gender Gender, bool Adult), List<Pawn>>();
+            foreach (var pawn in Map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer))
             {
-                var pawns = mapPawns.Where(p => p.def == s.def);
-                Func<Pawn, bool> where = (p) =>
-                {
-                    var result = true;
-                    if (!s.hasBonds) result = p.relations.GetFirstDirectRelationPawn(PawnRelationDefOf.Bond) == null;
-                    if (result && !s.pregnancy) result = p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.Pregnant, true) == null;
-                    if (result && !s.trained) result = !p.training.HasLearned(TrainableDefOf.Obedience);
-                    return result;
-                };
-                Func<IEnumerable<Pawn>, bool, IOrderedEnumerable<Pawn>> orderBy = (e, adult) =>
-                {
-                    if (adult) return e.OrderByDescending(p => p.ageTracker.AgeChronologicalTicks);
-                    else return e.OrderBy(p => p.ageTracker.AgeChronologicalTicks);
-                };
-                return new[] { new { Gender = Gender.Male, Adult = true }, new { Gender = Gender.Female, Adult = true }, new { Gender = Gender.Male, Adult = false }, new { Gender = Gender.Female, Adult = false }, new { Gender = Gender.None, Adult = false }, new { Gender = Gender.None, Adult = true } }
-                    .Select(a => new { Group = a, Pawns = pawns.Where(p => p.gender == a.Gender && p.IsAdult() == a.Adult) })
-                    .Select(g => new { Group = g.Group, Pawns = g.Pawns, SlaughterCount = g.Pawns.Count() - s.KeepCount(g.Group.Gender, g.Group.Adult) })
-                    .Where(g => g.SlaughterCount > 0)
-                    .SelectMany(g => orderBy(g.Pawns.Where(where), g.Group.Adult).Take(g.SlaughterCount));
-            }).ToHashSet();
+                if (!slaughterSettings.TryGetValue(pawn.def, out var settings) || !settings.doSlaughter) continue;
+                var key = (pawn.def, pawn.gender, pawn.IsAdult());
+                if (!groups.TryGetValue(key, out var animals)) groups.Add(key, animals = new());
+                animals.Add(pawn);
+            }
+
+            var result = new HashSet<Pawn>();
+            foreach (var (group, animals) in groups)
+            {
+                var settings = slaughterSettings[group.Def];
+                result.UnionWith(PopulationQuota.Select(animals, settings.KeepCount(group.Gender, group.Adult),
+                    group.Adult, pawn =>
+                        (settings.hasBonds || pawn.relations.GetFirstDirectRelationPawn(PawnRelationDefOf.Bond) == null)
+                        && (settings.pregnancy || pawn.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.Pregnant, true) == null)
+                        && (settings.trained || !pawn.training.HasLearned(TrainableDefOf.Obedience)),
+                    pawn => pawn.ageTracker.AgeChronologicalTicks));
+            }
+            return result;
         }
 
         protected override bool WorkInterruption(Pawn working)
@@ -98,8 +95,8 @@ namespace ProjectRimFactory.AutoMachineTool
                 .SelectMany(c => c.GetThingList(Map))
                 .Where(t => t.def.category == ThingCategory.Pawn)
                 .SelectMany(t => Option(t as Pawn))
-                .Where(p => slaughterSettings.ContainsKey(p.def));
-            if (!tmp.FirstOption().HasValue)
+                .Where(p => slaughterSettings.ContainsKey(p.def)).ToList();
+            if (tmp.Count == 0)
             {
                 return false;
             }
