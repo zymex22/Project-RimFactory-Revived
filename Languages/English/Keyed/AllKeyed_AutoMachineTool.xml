@@ -120,7 +120,6 @@
   <PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>low</PRF.AutoMachineTool.Conveyor.DirectionPriority.Low>
   <!-- FilterTab(BeltConveyor) -->
   <PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>Filter</PRF.AutoMachineTool.Conveyor.OutputItemFilter.TabName>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the filter for items in the output direction. direction</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>
-  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
+  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>Set the filter for each output direction. Right-click an arrow to turn it on or off.</PRF.AutoMachineTool.Conveyor.OutputItemFilter.Description>  <PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>(Disconnected)</PRF.AutoMachineTool.Conveyor.OutputItemFilter.NothingOutputDestination>
   <PRF.AutoMachineTool.Conveyor.FilterCopyFrom>Select copy from</PRF.AutoMachineTool.Conveyor.FilterCopyFrom>
 </LanguageData>
