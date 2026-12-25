@@ -231,51 +231,17 @@
     </Patch>
   </Row>
 
-  <!-- Grouping -->
+  <!-- Grouping (new multi grouping instead of each type by it self, i should have done this long time ago.. /zymex)-->
   <Row Class="ProjectRimFactory.Common.PatchItem">
     <key>turn.off.grouping</key>
     <label>PRF.Settings.TurnOffGrouping.Label</label>
     <description>PRF.Settings.TurnOffGrouping.Desc</description>
     <Patch>
+      <!-- Universal: hits every building in a PRF_ dropdown group, also when the group is set on a base def -->
+      <!-- PRF_FloorIconGroup is left out on purpose, it would add 21 floor signs to the menu -->
       <Operation Class="PatchOperationRemove">
         <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_StoneWorks"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_Recycler"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_MetalRefinery"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_Sprinkler_I"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_RecipeDatabase"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_Slaughterhouse"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_IOPort_I"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_MeatGrinder"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_FermentingBarrel"]/designatorDropdown</xpath>
-      </Operation>
-      <Operation Class="PatchOperationRemove">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="PRF_SelfPrepper"]/designatorDropdown</xpath>
+        <xpath>/Defs/ThingDef[starts-with(designatorDropdown, "PRF_") and designatorDropdown != "PRF_FloorIconGroup"]/designatorDropdown</xpath>
       </Operation>
     </Patch>
   </Row>
