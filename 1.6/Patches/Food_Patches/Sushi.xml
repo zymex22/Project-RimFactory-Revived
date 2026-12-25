@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
+  <!-- Vanilla Cooking Expanded - Sushi -->
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Vanilla Cooking Expanded - Sushi</li>
@@ -8,41 +9,22 @@
     <match Class="PatchOperationSequence">
       <success>Always</success>
       <operations>
+        <!-- T2 cooker: only simple and fine sushi, added by name, so higher tiers give more options -->
+        <!-- T3 Spacer Cooker gets all sushi from VCE_SushiPrepTable in Vanilla_Cooking_Expanded.xml -->
         <li Class="PatchOperationAdd">
-          <xpath>/Defs/ThingDef[defName = "PRF_SelfCookerII"]/recipes</xpath>
-			<value>
-				<li>VCE_CookChirashizushiSimple</li>
-				<li>VCE_CookChirashizushiSimpleBulk</li>
-				<li>VCE_CookNorimakiSimple</li>
-				<li>VCE_CookNorimakiSimpleBulk</li>
-				<li>VCE_CookUramakiFine</li>
-				<li>VCE_CookUramakiFineBulk</li>
-				<li>VCE_CookNigiriFine</li>
-				<li>VCE_CookNigiriFineBulk</li>
+          <xpath>/Defs/ThingDef[defName="PRF_SelfCookerII"]/recipes</xpath>
+          <value>
+            <li>VCE_CookSushi_Simple</li>
+            <li>VCE_CookSushi_Simple_Bulk</li>
+            <li>VCE_CookSushi_Fine</li>
+            <li>VCE_CookSushi_Fine_Bulk</li>
           </value>
         </li>
+        <!-- Food prepper: human surimi -->
         <li Class="PatchOperationAdd">
-          <xpath>/Defs/ThingDef[defName = "PRF_SelfCookerIII"]/recipes</xpath>
-			<value>
-				<li>VCE_CookChirashizushiSimple</li>
-				<li>VCE_CookChirashizushiSimpleBulk</li>
-				<li>VCE_CookNorimakiSimple</li>
-				<li>VCE_CookNorimakiSimpleBulk</li>
-				<li>VCE_CookUramakiFine</li>
-				<li>VCE_CookUramakiFineBulk</li>
-				<li>VCE_CookNigiriFine</li>
-				<li>VCE_CookNigiriFineBulk</li>
-				<li>VCE_CookTemakiLavish</li>
-				<li>VCE_CookTemakiLavishBulk</li>
-				<li>VCE_CookFutomakiLavish</li>
-				<li>VCE_CookFutomakiLavishBulk</li>
-				<li>VCE_CookOshizushiiGourmet</li>
-          </value>
-        </li>
-        <li Class="PatchOperationAdd">
-          <xpath>/Defs/ThingDef[defName = "SelfPrepper"]/recipes</xpath>
-			<value>
-				<li>VCE_MakeHumanSurimi</li>
+          <xpath>/Defs/ThingDef[defName="PRF_SelfPrepper"]/recipes</xpath>
+          <value>
+            <li>VCE_MakeHumanSurimi</li>
           </value>
         </li>
       </operations>
