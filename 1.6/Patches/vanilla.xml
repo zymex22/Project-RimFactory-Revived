@@ -11,9 +11,10 @@
   </Operation> -->
 
   <!--================================ add linkable for factory research linkable ====================================== -->
+  <!-- Universal: hits every research bench that can link to a MultiAnalyzer, vanilla or modded -->
 
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="HiTechResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
+    <xpath>/Defs/ThingDef[not(defName="PRF_ResearchTerminal")]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities[li="MultiAnalyzer" and not(li="PRF_ResearchTerminal")]</xpath>
     <value>
       <li>PRF_ResearchTerminal</li>
     </value>
