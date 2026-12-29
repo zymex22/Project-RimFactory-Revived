@@ -3,28 +3,38 @@
 
 	<Operation Class="PatchOperationFindMod">
 		<mods>
-			<li>FishIndustry</li>
+			<li>FishIndustry</li>					<!-- Old name/versions -->
+			<li>FishIndustry (Continued)</li>		<!-- Name in 1.6+1.7 -->
 		</mods>
-		<match Class="PatchOperationSequence">
-			<success>Always</success>
-			<operations>
-				<li Class="PatchOperationAdd">
-					<xpath>/Defs/ThingDef[defName = "PRF_T1_Aquaculture"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
-					<value>
-						<Seasnake Weight="0.1" Count="2" />
-						<Blueblade Weight="0.1" Count="2" />
-					</value>
-				</li>
-				<li Class="PatchOperationAdd">
-					<xpath>/Defs/ThingDef[defName = "PRF_T2_Aquaculture"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
-					<value>
-						<Sduiggles Weight="0.2" Count="2" />
-						<Mashgon Weight="0.1" Count="2" />
-						<Tailteeth Weight="0.1" Count="2" />
-						<Oyster Weight="0.1" Count="2" />
-					</value>
-				</li>
-			</operations>
+		<match Class="PatchOperationFindMod">
+			<!-- FishIndustry removes its own fish when Odyssey is active, so we only add them without Odyssey -->
+			<mods>
+				<li>Odyssey</li>
+			</mods>
+			<nomatch Class="PatchOperationSequence">
+				<success>Always</success>
+				<operations>
+					<!-- The fish are live animals, not items, so we use their meat (Meat_ + defName) -->
+					<!-- ============== T1 Aquaculture (freshwater) =============== -->
+					<li Class="PatchOperationAdd">
+						<xpath>/Defs/ThingDef[defName = "PRF_T1_Aquaculture"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
+						<value>
+							<Meat_Seasnake Weight="0.1" Count="10" />
+							<Meat_Blueblade Weight="0.1" Count="10" />
+						</value>
+					</li>
+					<!-- ============== T2 Aquaculture (saltwater) =============== -->
+					<li Class="PatchOperationAdd">
+						<xpath>/Defs/ThingDef[defName = "PRF_T2_Aquaculture"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
+						<value>
+							<Meat_Sduiggles Weight="0.2" Count="15" />
+							<Meat_Mashgon Weight="0.1" Count="15" />
+							<Meat_Tailteeth Weight="0.1" Count="15" />
+							<Oyster Weight="0.1" Count="2" />		<!-- Oyster is a normal item -->
+						</value>
+					</li>
+				</operations>
+			</nomatch>
 		</match>
 	</Operation>
 
