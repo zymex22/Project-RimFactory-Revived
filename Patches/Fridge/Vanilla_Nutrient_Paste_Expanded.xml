@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- Vanilla Nutrient Paste Expanded: PRF hoppers can feed the paste grinder -->
+  <!-- Should be in the Fridge folder, so it run after the fridge I/O port is added (MUST) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Nutrient Paste Expanded</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PRF_SmartHopper" or defName="PRF_IOPort_I" or defName="PRF_IOPort_IFridge"]/comps</xpath>
+      <value>
+        <li Class="VNPE.CompProperties_RegisterToGrinder" />
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
